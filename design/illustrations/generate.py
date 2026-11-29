@@ -514,13 +514,94 @@ def product_yazilim():
     return svg('Yazılım hizmetleri: alınlıklı sütunlar arasında kod penceresi ve yapı taşları', b)
 
 
+# ---------- Auth (2026-11-30): sign-in / sign-up page art for lanista-platform ----------
+def door_leaf(x, top, base, w=28):
+    """An opened door leaf hinged on the left jamb of an arch opening (seen edge-on, slightly turned)."""
+    out = f'<path d="M{x} {top} L{x + w} {top + 12} V{base - 4} L{x} {base} Z" fill="{SHADE}" {S}/>'
+    out += f'<path d="M{x} {top} L{x + w} {top + 12} V{base - 4} L{x} {base} Z" fill="url(#h)"/>'
+    for t in (.3, .7):
+        y = top + (base - top) * t
+        out += f'<line x1="{x + 6}" y1="{y + 2:.0f}" x2="{x + w - 6}" y2="{y + 6:.0f}" {S1}/>'
+    out += f'<circle cx="{x + w - 6}" cy="{(top + base) / 2 + 8:.0f}" r="2.5" fill="{INK}"/>'
+    return out
+
+
+def login_panel(x, y, w, h):
+    """Abstract sign-in form: two field boxes and a blue button, no text."""
+    out = L.window(x, y, w, h)
+    fy = y + 26
+    for i in range(2):
+        out += f'<rect x="{x + 10}" y="{fy + i * 20}" width="{w - 20}" height="12" rx="3" fill="#fff" {S1}/>'
+        out += L.bar(x + 15, fy + i * 20 + 6, (18, 26)[i], INK, .45, 2)
+    out += f'<rect x="{x + 10}" y="{fy + 44}" width="{w - 20}" height="13" rx="3" fill="{BLUE}"/>'
+    return out
+
+
+def key(x, y, sw=S):
+    """A plain iron key lying on its side, bow at (x, y)."""
+    return (f'<circle cx="{x}" cy="{y}" r="10" fill="{STONE}" {sw}/><circle cx="{x}" cy="{y}" r="4" fill="#fff" {S1}/>'
+            f'<path d="M{x + 10} {y} H{x + 52} M{x + 40} {y} V{y + 8} M{x + 49} {y} V{y + 7}" fill="none" {sw}/>')
+
+
+def auth_signin():
+    """Giriş: the arch's door stands open; inside the opening waits the sign-in form, a key on the ground."""
+    b = ground() + plinth() + mosaic() + arch()
+    b += door_leaf(178, 150, 281)
+    b += login_panel(214, 166, 80, 96)
+    b += key(398, 300)
+    return svg("Kemerli eşik: Lanista'ya giriş, açık kapının ardında giriş formu", b)
+
+
+def auth_signup():
+    """Kayıt: first courses of the piers laid on the plinth (red cornerstone), the arch still a blueprint, the new ledger open."""
+    b = ground() + plinth() + mosaic()
+    # blueprint of the arch to come (dashed, software blue)
+    dash = f'fill="none" stroke="{BLUE}" stroke-width="1.25" stroke-dasharray="4 3" stroke-linecap="round"'
+    b += f'<path d="M150 236 V150 A90 90 0 0 1 330 150 V214 M176 236 V150 A64 64 0 0 1 304 150 V214" {dash}/>'
+    b += keystone_shape(240, 150, 90, 64).replace(f'fill="{RED}" {S}', dash)
+    # first courses: left pier starts with the red cornerstone, right pier one course, a block being lowered
+    b += f'<rect x="150" y="260" width="26" height="22" fill="{RED}" {S}/>'
+    b += f'<rect x="150" y="238" width="26" height="22" fill="{STONE}" {S}/>'
+    b += f'<rect x="304" y="260" width="26" height="22" fill="{STONE}" {S}/><rect x="322" y="260" width="7" height="22" fill="url(#h)"/>'
+    b += f'<line x1="317" y1="112" x2="317" y2="212" {S1}/><path d="M309 212 h16" {S1}/>'
+    b += f'<rect x="304" y="216" width="26" height="22" fill="{STONE}" {S}/><rect x="322" y="216" width="7" height="22" fill="url(#h)"/>'
+    b += f'<path d="M313 244 l4 6 l4 -6" fill="none" stroke="{BLUE}" stroke-width="1.5" stroke-linecap="round"/>'
+    # the new business ledger, open on a lectern between the piers
+    b += f'<path d="M226 282 L232 254 H248 L254 282 Z" fill="{STONE}" {S}/>'
+    b += f'<path d="M240 214 Q218 206 194 210 V252 Q218 248 240 256 Z" fill="#fff" {S}/>'
+    b += f'<path d="M240 214 Q262 206 286 210 V252 Q262 248 240 256 Z" fill="#fff" {S}/>'
+    b += L.text_lines(202, 222, (28, 20, 26, 16), gap=8, sw=1.5)
+    for i in range(3):
+        y = 220 + i * 10
+        b += f'<rect x="{248}" y="{y - 3}" width="6" height="6" rx="1.5" fill="{BLUE if i == 0 else "#fff"}" stroke="{BLUE}" stroke-width="1.25"/>'
+        b += L.bar(258, y, 20 - (i % 2) * 6, INK, .45, 1.5)
+    # trowel and waiting blocks, left
+    b += f'<rect x="52" y="290" width="34" height="22" fill="{STONE}" {S}/><rect x="64" y="268" width="34" height="22" fill="{STONE}" {S}/>'
+    b += f'<path d="M394 306 L426 290 L432 304 Z" fill="{STONE}" {S}/><line x1="429" y1="297" x2="444" y2="287" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+    return svg('İlk taş: kırmızı temel taşıyla başlayan kemer ve açılan işletme defteri', b)
+
+
+def auth_efatura():
+    """Giriş (e-Fatura): the open arch door frames the approved invoice; the phone shows the sign-in form."""
+    b = ground() + plinth() + mosaic() + arch()
+    b += door_leaf(178, 150, 281)
+    b += P.invoice(214, 156, 78, 104, seal=False)
+    b += tick(236, 240, 9, 2.25)
+    b += L.phone(384, 212, 52, 100)
+    for i in range(2):
+        b += f'<rect x="391" y="{232 + i * 16}" width="38" height="10" rx="2.5" fill="#fff" {S1}/>'
+    b += f'<rect x="391" y="{266}" width="38" height="11" rx="2.5" fill="{BLUE}"/>'
+    return svg("Kemerli eşik: Lanista e-Fatura'ya giriş, açık kapının ardında onaylı fatura ve telefon", b)
+
+
 SETS = {'product-ledger': product_ledger, 'product-hardware': product_hardware, 'product-till': product_till,
         'product-e-fatura': product_efatura, 'product-kontor': product_kontor, 'product-kopru': product_kopru,
         'product-on-muhasebe': product_onmuhasebe, 'product-toptan-satis': product_toptan, 'product-oto-servis': product_otoservis,
         'product-lastik-oteli': product_lastik, 'product-oto-galeri': product_galeri, 'product-emlak': product_emlak,
         'product-e-donusum-gecis': product_gecis, 'product-yazilim-hizmetleri': product_yazilim,
         'process-research': research, 'process-design': design, 'process-build': build,
-        'process-test': test, 'process-deploy': deploy, 'process-support': support}
+        'process-test': test, 'process-deploy': deploy, 'process-support': support,
+        'auth-signin': auth_signin, 'auth-signup': auth_signup, 'auth-efatura': auth_efatura}
 for name, fn in SETS.items():
     open(os.path.join(OUT, f'{name}.svg'), 'w').write(fn())
 print('ok', len(SETS))
