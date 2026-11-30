@@ -84,7 +84,7 @@
         "question": "Is e-invoicing charged separately?"
       },
       {
-        "answer": "The cash, bank and staff screens are ready, and we are opening them to businesses through early access. Apply and we'll set up your account with you.",
+        "answer": "Right away. Pick a package and press Buy; your account opens as soon as you sign up.",
         "question": "When can I start using it?"
       }
     ],
@@ -160,7 +160,7 @@
     "seo_description": "Pre-accounting for small businesses in Turkey: accounts, cash and bank, income and expenses, salaries and advances. e-Invoice module available.",
     "seo_title": "Pre-Accounting Software | Lanista Pre-Accounting",
     "slug": "on-muhasebe",
-    "status": "pilot",
+    "status": "live",
     "tagline": "Accounts, cash and bank, income and expenses, salaries and advances. Use it on its own or as a module in your sector app."
   },
   "66d93b136c0d": {
@@ -844,8 +844,8 @@
     "einvoice_note": "e-Invoice module available",
     "faq": [
       {
-        "answer": "The app is being developed with selected hardware stores. Apply and we'll call you for setup when your turn comes.",
-        "question": "What does early access mean?"
+        "answer": "Pick a package and press Buy; your account opens as soon as you sign up.",
+        "question": "How do I get started?"
       },
       {
         "answer": "Yes. We import your product, price and customer lists from Excel together during setup.",
@@ -916,15 +916,15 @@
     "seo_description": "For hardware and building supply stores in Turkey: sell by metre, kilo or piece, stock, price lists, contractor accounts, delivery signatures and e-invoicing.",
     "seo_title": "Hardware Store Software | Lanista Hardware Store",
     "slug": "nalbur",
-    "status": "pilot",
+    "status": "live",
     "tagline": "Sell by the metre, kilo or piece, with stock and price lists. Tradesperson and contractor accounts site by site, with signed deliveries."
   },
   "f8e9fe4817b0": {
     "einvoice_note": "e-Invoice module available",
     "faq": [
       {
-        "answer": "The groundwork is ready: accounts, sales, plates and e-invoicing are used every day in Lanista Auto Parts. When you apply, we set up the workshop screens for your business and usually open your account within 1–2 business days.",
-        "question": "What does early access mean?"
+        "answer": "Right away. Pick a package and press Buy; your account opens as soon as you sign up. Accounts, sales, plates and e-invoicing are used every day in Lanista Auto Parts.",
+        "question": "When can I start using it?"
       },
       {
         "answer": "Yes. Parts on the work order become sales; if you also sell spare parts, you can work from the same accounts as Lanista Auto Parts.",
@@ -997,8 +997,7 @@
     "seo_description": "For car repair shops in Turkey: check-in by plate, work orders, sale on delivery, service reminders and e-invoicing. Period invoices and withholding for fleets.",
     "seo_title": "Car Repair Shop Software | Lanista Auto Service",
     "slug": "oto-servis",
-    "status": "pilot",
-    "status_note": "Ready in 1–2 days",
+    "status": "live",
     "tagline": "Check cars in by plate, open a work order, close the sale on delivery. Customers due for a service get a reminder."
   }
 }
