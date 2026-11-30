@@ -1,20 +1,4 @@
 {
-  "06f604c81143": {
-    "billing": "yearly",
-    "featured": true,
-    "includes": [
-      "Setup and customer list import",
-      "One year of use, maintenance and updates",
-      "Access from every device in your shop",
-      "Phone and WhatsApp support"
-    ],
-    "name": "Annual Plan",
-    "note": "Does not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again. May be updated each year in line with TÜFE/ÜFE (Turkish inflation indices).",
-    "order": 1,
-    "price_try": 15000,
-    "product": "69576769b108",
-    "vat_rate": 20
-  },
   "1636ef5a3d68": {
     "billing": "yearly",
     "featured": false,

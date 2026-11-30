@@ -1,20 +1,4 @@
 {
-  "06f604c81143": {
-    "billing": "yearly",
-    "featured": true,
-    "includes": [
-      "Kurulum ve müşteri listesinin aktarımı",
-      "Bir yıl kullanım, bakım ve güncellemeler",
-      "Dükkândaki tüm cihazlardan erişim",
-      "Telefon ve WhatsApp desteği"
-    ],
-    "name": "Yıllık Paket",
-    "note": "Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz. Her yıl TÜFE/ÜFE'ye göre güncellenebilir.",
-    "order": 1,
-    "price_try": 15000,
-    "product": "69576769b108",
-    "vat_rate": 20
-  },
   "1636ef5a3d68": {
     "billing": "yearly",
     "featured": false,
