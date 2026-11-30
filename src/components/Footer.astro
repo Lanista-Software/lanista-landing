@@ -40,7 +40,8 @@ function socialName(icon = '', link = '') {
   return key ? SOCIAL_NAMES[key] : new URL(link).hostname
 }
 const heading = 'mb-4 font-space text-sm font-bold text-heading-text'
-const linkCls = 'text-sm text-body-text transition-colors hover:text-primary-600'
+// min-h-[24px] in px: WCAG 2.5.8 target size (the root font is 14px on phones, so rem falls short).
+const linkCls = 'inline-flex min-h-[24px] items-center text-sm text-body-text transition-colors hover:text-primary-600'
 ---
 
 <footer class="border-t border-border-color bg-white">
@@ -66,7 +67,7 @@ const linkCls = 'text-sm text-body-text transition-colors hover:text-primary-600
 
       <nav aria-labelledby="footer-products">
         <h2 id="footer-products" class={heading}>{s('products.title')}</h2>
-        <ul class="space-y-2.5">
+        <ul class="space-y-1.5">
           {products.map(p => (
             <li><a href={p.href} class={linkCls}>{p.label}</a>{p.status && <span class="text-xs text-label-text"> · {p.status}</span>}</li>
           ))}
@@ -75,22 +76,22 @@ const linkCls = 'text-sm text-body-text transition-colors hover:text-primary-600
 
       <nav aria-labelledby="footer-services">
         <h2 id="footer-services" class={heading}>{s('footer.services')}</h2>
-        <ul class="space-y-2.5">
+        <ul class="space-y-1.5">
           {services.map(l => <li><a href={l.href} class={linkCls}>{l.label}</a></li>)}
-          <li><a href={routePath('services', locale)} class="text-sm font-medium text-primary-600 hover:underline">{s('footer.all_services')}</a></li>
+          <li><a href={routePath('services', locale)} class="inline-flex min-h-[24px] items-center text-sm font-medium text-primary-600 hover:underline">{s('footer.all_services')}</a></li>
         </ul>
       </nav>
 
       <nav aria-labelledby="footer-corporate">
         <h2 id="footer-corporate" class={heading}>{s('footer.corporate')}</h2>
-        <ul class="space-y-2.5">
+        <ul class="space-y-1.5">
           {corporate.map(l => <li><a href={l.href} class={linkCls}>{l.label}</a></li>)}
         </ul>
       </nav>
 
       <nav aria-labelledby="footer-legal">
         <h2 id="footer-legal" class={heading}>{s('footer.legal')}</h2>
-        <ul class="space-y-2.5">
+        <ul class="space-y-1.5">
           {legal.map(l => <li><a href={l.href} class={linkCls}>{l.label}</a></li>)}
           <li><button type="button" data-cookie-preferences class={`${linkCls} underline-offset-4 hover:underline`}>{s('footer.cookie_prefs')}</button></li>
         </ul>

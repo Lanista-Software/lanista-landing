@@ -8,13 +8,13 @@ Kaynak: iç ürün tablosu (kullanıcı, 2026-11-25). Sitedeki karşılığı Co
 | Lanista Kontör | Aralık 2026 | soon + "Aralık 2026", `launch_date` 2026-12-01 | e-donusum | /urunler/kontor/ |
 | Lanista Köprü | Planlı | soon + "Planlı" | e-donusum | /urunler/kopru/ |
 | e-Dönüşüm geçiş hizmeti | Hazır | live, `link_to: e-donusum` | e-donusum | /e-donusum/ (yalnız TR) |
-| Lanista Ön Muhasebe | Kısmen hazır, Aralık başı | soon + "Aralık 2026", `launch_date` 2026-12-01 | isletme | /urunler/on-muhasebe/ |
+| Lanista Ön Muhasebe | Hazır (2026-11-30) | live, Satın al → `kayit?urun=on_muhasebe` | isletme | /urunler/on-muhasebe/ |
 | Lanista Yedek Parça (eski Hesap Takip) | Hazır | live | isletme | /urunler/yedek-parca/ |
-| Lanista Oto Servis | Erken erişim | pilot ("Erken erişim") | isletme | /urunler/oto-servis/ |
+| Lanista Oto Servis | Hazır (2026-11-30) | live, Satın al → `kayit?urun=oto_servis` | isletme | /urunler/oto-servis/ |
 | Lanista Lastik Oteli | Hazır | live | isletme | /urunler/lastik-oteli/ |
 | Lanista Oto Galeri | Erken erişim | pilot | isletme | /urunler/oto-galeri/ |
 | Lanista Emlak | Erken erişim | pilot | isletme | /urunler/emlak/ |
-| Lanista Nalbur (eski Nalbur Takip) | Erken erişim | pilot | isletme | /urunler/nalbur/ |
+| Lanista Nalbur (eski Nalbur Takip) | Hazır (2026-11-30) | live, Satın al → `kayit?urun=nalbur` | isletme | /urunler/nalbur/ |
 | Lanista Toptan Satış | Erken erişim | pilot | isletme | /urunler/toptan-satis/ |
 | Lanista Yazılım hizmetleri | Hazır | live, `link_to: services` | hizmet | /hizmetler/ |
 

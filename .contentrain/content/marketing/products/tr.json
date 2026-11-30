@@ -82,11 +82,11 @@
         "question": "Mali müşavirimin işi değişir mi?"
       },
       {
-        "answer": "e-Fatura satın alırken eklenen bir modüldür; her belge kontör kullanır. Fiyatını fatura sayınıza göre birlikte belirleriz.",
+        "answer": "e-Faturalı paket yıllık 7.500 TL'dir (KDV hariç), yılda 300 hediye kontör içerir; daha fazla belge için kontör paketleri eklenebilir.",
         "question": "e-Fatura için ayrı ücret var mı?"
       },
       {
-        "answer": "Kasa, banka ve personel ekranları hazır; erken erişimle işletmelere açıyoruz. Başvurun, hesabınızı birlikte kuralım.",
+        "answer": "Hemen. Paketinizi seçip Satın al'a basın; hesabınız kayıtla birlikte açılır.",
         "question": "Ne zaman kullanabilirim?"
       }
     ],
@@ -164,7 +164,7 @@
     "seo_description": "Küçük işletmeler için ön muhasebe: cari, kasa ve banka, gelir-gider, maaş ve avans takibi. e-Fatura modülü eklenebilir. Tek başına ya da modül olarak.",
     "seo_title": "Ön Muhasebe Programı | Lanista Ön Muhasebe",
     "slug": "on-muhasebe",
-    "status": "pilot",
+    "status": "live",
     "tagline": "Cari, kasa ve banka, gelir ve gider, maaş ve avans. Tek başına ya da sektör uygulamanıza modül olarak açılır."
   },
   "66d93b136c0d": {
@@ -860,8 +860,8 @@
     "einvoice_note": "e-Fatura modülü eklenebilir",
     "faq": [
       {
-        "answer": "Uygulama seçili nalbur ve hırdavatçılarla birlikte geliştiriliyor. Başvurun; sıra size geldiğinde arayıp kurulumu yapalım.",
-        "question": "Erken erişim ne demek?"
+        "answer": "Paketinizi seçip Satın al'a basın; hesabınız kayıtla birlikte hemen açılır.",
+        "question": "Nasıl başlarım?"
       },
       {
         "answer": "Evet. Excel'deki ürün, fiyat ve müşteri listenizi kurulumda birlikte aktarırız.",
@@ -934,15 +934,15 @@
     "seo_description": "Nalbur, hırdavat ve yapı marketler için metre, kilo, adetle satış, stok, fiyat listesi, usta ve şantiye carisi, teslim imzası ve e-Fatura.",
     "seo_title": "Nalbur ve Hırdavat Programı | Lanista Nalbur",
     "slug": "nalbur",
-    "status": "pilot",
+    "status": "live",
     "tagline": "Metre, kilo ya da adetle satış, stok, fiyat listesi. Usta ve müteahhit hesabı şantiye şantiye; kim neyi teslim aldı imzasıyla kayıtlı."
   },
   "f8e9fe4817b0": {
     "einvoice_note": "e-Fatura modülü eklenebilir",
     "faq": [
       {
-        "answer": "Altyapı hazır: cari, satış, plaka ve e-Fatura Lanista Yedek Parça'da her gün kullanılıyor. Başvurduğunuzda servis ekranlarını işinize göre ayarlayıp genellikle 1–2 iş gününde kullanıma açarız.",
-        "question": "Erken erişim ne demek?"
+        "answer": "Hemen. Paketinizi seçip Satın al'a basın; hesabınız kayıtla birlikte açılır. Cari, satış, plaka ve e-Fatura Lanista Yedek Parça'da her gün kullanılıyor.",
+        "question": "Ne zaman kullanabilirim?"
       },
       {
         "answer": "Evet. İş emrindeki parçalar satışa döner; yedek parça satışı da yapıyorsanız Lanista Yedek Parça ile aynı cariler üzerinden çalışırsınız.",
@@ -1017,8 +1017,7 @@
     "seo_description": "Oto servisler için plakayla araç kabulü, iş emri, teslimde satış, bakım hatırlatma ve e-Fatura. Kurum ve filo işinde dönem faturası ve tevkifat.",
     "seo_title": "Oto Servis Programı | Lanista Oto Servis",
     "slug": "oto-servis",
-    "status": "pilot",
-    "status_note": "1–2 iş gününde hazır",
+    "status": "live",
     "tagline": "Aracı plakayla kabul edin, iş emrini açın, teslimde satışı kapatın. Bakım zamanı gelen müşteriye hatırlatma gider."
   }
 }
