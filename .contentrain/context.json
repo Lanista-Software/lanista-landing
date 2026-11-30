@@ -1,22 +1,28 @@
 {
   "lastOperation": {
     "entries": [
-      "f0aca951b8a9",
-      "f8e9fe4817b0",
-      "57a440641db8",
-      "f0aca951b8a9",
-      "f8e9fe4817b0",
-      "57a440641db8"
+      "1636ef5a3d68",
+      "1cccea456458",
+      "387203a1d077",
+      "80a40a718a73",
+      "9e2893d432b9",
+      "d4fe0b6616b2",
+      "1636ef5a3d68",
+      "1cccea456458",
+      "387203a1d077",
+      "80a40a718a73",
+      "9e2893d432b9",
+      "d4fe0b6616b2"
     ],
     "locale": "tr",
-    "model": "products",
+    "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-11-30T08:05:02.793Z",
+    "timestamp": "2026-11-30T08:05:09.573Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 287,
-    "lastSync": "2026-11-30T08:05:02.793Z",
+    "lastSync": "2026-11-30T08:05:09.573Z",
     "locales": [
       "tr",
       "en"
