@@ -1,14 +1,22 @@
 {
   "lastOperation": {
+    "entries": [
+      "f0aca951b8a9",
+      "f8e9fe4817b0",
+      "57a440641db8",
+      "f0aca951b8a9",
+      "f8e9fe4817b0",
+      "57a440641db8"
+    ],
     "locale": "tr",
-    "model": "plans",
+    "model": "products",
     "source": "mcp-local",
-    "timestamp": "2026-11-30T00:18:42.258Z",
-    "tool": "contentrain_content_delete"
+    "timestamp": "2026-11-30T08:05:02.793Z",
+    "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 287,
-    "lastSync": "2026-11-30T00:18:42.258Z",
+    "lastSync": "2026-11-30T08:05:02.793Z",
     "locales": [
       "tr",
       "en"
