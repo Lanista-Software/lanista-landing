@@ -1,6 +1,7 @@
 {
   "1636ef5a3d68": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=oto_servis",
     "featured": false,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
@@ -17,6 +18,7 @@
   },
   "1cccea456458": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=oto_servis",
     "featured": true,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
@@ -35,6 +37,7 @@
   },
   "387203a1d077": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=nalbur",
     "featured": false,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
@@ -100,6 +103,7 @@
   },
   "80a40a718a73": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=on_muhasebe",
     "featured": false,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
@@ -116,6 +120,7 @@
   },
   "9e2893d432b9": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=nalbur",
     "featured": true,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
@@ -250,6 +255,7 @@
   },
   "d4fe0b6616b2": {
     "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=on_muhasebe",
     "featured": true,
     "includes": [
       "Kurulum gerekmez; tarayıcıdan ve telefondan",
