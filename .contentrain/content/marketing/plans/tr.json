@@ -1,18 +1,69 @@
 {
-  "06f604c81143": {
+  "1636ef5a3d68": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği"
+    ],
+    "name": "Bulutta · Temel",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 1,
+    "price_try": 7200,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "1cccea456458": {
     "billing": "yearly",
     "featured": true,
     "includes": [
-      "Kurulum ve müşteri listesinin aktarımı",
-      "Bir yıl kullanım, bakım ve güncellemeler",
-      "Dükkândaki tüm cihazlardan erişim",
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği",
+      "e-Fatura ve e-Arşiv",
+      "Yılda 300 hediye kontör"
+    ],
+    "name": "Bulutta · e-Faturalı",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 2,
+    "price_try": 10800,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "387203a1d077": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
       "Telefon ve WhatsApp desteği"
     ],
-    "name": "Yıllık Paket",
-    "note": "Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz. Her yıl TÜFE/ÜFE'ye göre güncellenebilir.",
+    "name": "Bulutta · Temel",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 15000,
-    "product": "69576769b108",
+    "price_try": 6000,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "38eedd63add9": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura",
+    "featured": true,
+    "includes": [
+      "e-Fatura, e-Arşiv ve diğer e-belgeler",
+      "Yılda 500 hediye kontör",
+      "2 kullanıcı",
+      "Telefon ve WhatsApp desteği"
+    ],
+    "name": "Yıllık",
+    "note": "Ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 1,
+    "price_try": 4800,
+    "product": "d64d9430d051",
     "vat_rate": 20
   },
   "52f4e338a982": {
@@ -24,76 +75,142 @@
       "Dükkândaki tüm cihazlardan erişim",
       "Telefon ve WhatsApp desteği"
     ],
-    "name": "Kurulum + 1 yıl kullanım",
+    "name": "Kendi sunucunuzda · Kurulum + 1 yıl",
     "note": "3 yıl ve üzeri kullanacaklar için daha ucuz: 3 yılda toplam 40.000 TL + KDV. Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.",
-    "order": 2,
+    "order": 3,
     "price_try": 25000,
     "product": "69576769b108",
     "vat_rate": 20
   },
-  "a1c0f7e20001": {
+  "6b68043ffa52": {
     "billing": "one_time",
-    "credits": 1000,
+    "credits": 10000,
+    "featured": false,
     "includes": [
-      "Ayda yaklaşık 40 belgeye kadar",
+      "Ayda yaklaşık 417 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
-    "name": "1.000 kontör",
-    "note": "ÖNİZLEME: yer tutucu fiyat, iç fiyat listesiyle değiştirilecek.",
+    "name": "10.000 kontör",
+    "order": 5,
+    "price_try": 19500,
+    "product": "0ef633950872",
+    "validity_months": 24,
+    "vat_rate": 20
+  },
+  "80a40a718a73": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği"
+    ],
+    "name": "Bulutta · Temel",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 5250,
+    "price_try": 4800,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "9e2893d432b9": {
+    "billing": "yearly",
+    "featured": true,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği",
+      "e-Fatura ve e-Arşiv",
+      "Yılda 300 hediye kontör"
+    ],
+    "name": "Bulutta · e-Faturalı",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 2,
+    "price_try": 9000,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "a1c0f7e20001": {
+    "billing": "one_time",
+    "credits": 100,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 4 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "100 kontör",
+    "order": 1,
+    "price_try": 400,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20002": {
     "billing": "one_time",
-    "credits": 2500,
-    "featured": true,
+    "credits": 500,
+    "featured": false,
     "includes": [
-      "Ayda yaklaşık 100 belgeye kadar",
+      "Ayda yaklaşık 21 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
-    "name": "2.500 kontör",
-    "note": "ÖNİZLEME: yer tutucu fiyat, iç fiyat listesiyle değiştirilecek.",
+    "name": "500 kontör",
     "order": 2,
-    "price_try": 12000,
+    "price_try": 1750,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20003": {
     "billing": "one_time",
-    "credits": 5000,
+    "credits": 1000,
+    "featured": true,
     "includes": [
-      "Ayda yaklaşık 200 belgeye kadar",
+      "Ayda yaklaşık 42 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
-    "name": "5.000 kontör",
-    "note": "ÖNİZLEME: yer tutucu fiyat, iç fiyat listesiyle değiştirilecek.",
+    "name": "1.000 kontör",
     "order": 3,
-    "price_try": 21000,
+    "price_try": 2900,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20004": {
     "billing": "one_time",
-    "credits": 10000,
+    "credits": 5000,
+    "featured": false,
     "includes": [
-      "Ayda yaklaşık 400 belgeye kadar",
+      "Ayda yaklaşık 208 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
-      "Daha yüksek adet için özel teklif"
+      "Kontör azalınca uyarı"
     ],
-    "name": "10.000 kontör",
-    "note": "ÖNİZLEME: yer tutucu fiyat, iç fiyat listesiyle değiştirilecek.",
+    "name": "5.000 kontör",
     "order": 4,
-    "price_try": 33600,
+    "price_try": 11000,
     "product": "0ef633950872",
     "validity_months": 24,
+    "vat_rate": 20
+  },
+  "a210b08c2d96": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=yedek_parca",
+    "featured": false,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği"
+    ],
+    "name": "Bulutta · Temel",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 1,
+    "price_try": 6000,
+    "product": "69576769b108",
     "vat_rate": 20
   },
   "a26de14ac86e": {
@@ -103,9 +220,9 @@
       "Bakım ve güncellemeler",
       "Destek"
     ],
-    "name": "Yıllık yenileme (Kurulum + 1 yıl sonrası)",
+    "name": "Kendi sunucunuzda · Yıllık yenileme",
     "note": "İkinci yıldan itibaren. Her yıl TÜFE/ÜFE'ye göre güncellenir. Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.",
-    "order": 3,
+    "order": 4,
     "price_try": 7500,
     "product": "69576769b108",
     "vat_rate": 20
@@ -118,7 +235,53 @@
     ],
     "name": "SMS paketi",
     "note": "Fiyata dahil değildir, ayrıca satılır.",
-    "order": 4,
+    "order": 5,
+    "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "d33514d7a56e": {
+    "billing": "one_time",
+    "featured": false,
+    "name": "Daha büyük paketler",
+    "note": "20.000, 50.000 ve 100.000 kontörlük paketler için bizimle iletişime geçin.",
+    "order": 6,
+    "product": "0ef633950872",
+    "vat_rate": 20
+  },
+  "d4fe0b6616b2": {
+    "billing": "yearly",
+    "featured": true,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği",
+      "e-Fatura ve e-Arşiv",
+      "Yılda 300 hediye kontör"
+    ],
+    "name": "Bulutta · e-Faturalı",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 2,
+    "price_try": 7500,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "ef017e1a2ae6": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=yedek_parca",
+    "featured": true,
+    "includes": [
+      "Kurulum gerekmez; tarayıcıdan ve telefondan",
+      "5 kullanıcı",
+      "Bakım, güncellemeler ve yedekleme",
+      "Telefon ve WhatsApp desteği",
+      "e-Fatura ve e-Arşiv",
+      "Yılda 300 hediye kontör"
+    ],
+    "name": "Bulutta · e-Faturalı",
+    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "order": 2,
+    "price_try": 9000,
     "product": "69576769b108",
     "vat_rate": 20
   }

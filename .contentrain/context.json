@@ -1,18 +1,14 @@
 {
   "lastOperation": {
-    "entries": [
-      "tr",
-      "en"
-    ],
     "locale": "tr",
-    "model": "ui",
+    "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-11-27T17:52:00.141Z",
-    "tool": "contentrain_content_save"
+    "timestamp": "2026-11-30T00:18:42.258Z",
+    "tool": "contentrain_content_delete"
   },
   "stats": {
-    "entries": 268,
-    "lastSync": "2026-11-27T17:52:00.141Z",
+    "entries": 287,
+    "lastSync": "2026-11-30T00:18:42.258Z",
     "locales": [
       "tr",
       "en"
