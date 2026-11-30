@@ -15,6 +15,73 @@
     "product": "69576769b108",
     "vat_rate": 20
   },
+  "1636ef5a3d68": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support"
+    ],
+    "name": "Cloud · Basic",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 1,
+    "price_try": 7200,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "1cccea456458": {
+    "billing": "yearly",
+    "featured": true,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support",
+      "e-Fatura and e-Arşiv",
+      "300 free credits a year"
+    ],
+    "name": "Cloud · with e-Fatura",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 2,
+    "price_try": 10800,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "387203a1d077": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support"
+    ],
+    "name": "Cloud · Basic",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 1,
+    "price_try": 6000,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "38eedd63add9": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura",
+    "featured": true,
+    "includes": [
+      "e-Fatura, e-Arşiv and other e-documents",
+      "500 free credits a year",
+      "2 users",
+      "Phone and WhatsApp support"
+    ],
+    "name": "Annual",
+    "note": "Extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 1,
+    "price_try": 4800,
+    "product": "d64d9430d051",
+    "vat_rate": 20
+  },
   "52f4e338a982": {
     "billing": "one_time",
     "featured": false,
@@ -24,76 +91,142 @@
       "Access from every device in your shop",
       "Phone and WhatsApp support"
     ],
-    "name": "Setup + 1 year of use",
+    "name": "On your own server · Setup + 1 year",
     "note": "Cheaper if you use it for 3 years or more: TRY 40,000 + VAT in total over 3 years. Does not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.",
-    "order": 2,
+    "order": 3,
     "price_try": 25000,
     "product": "69576769b108",
     "vat_rate": 20
   },
-  "a1c0f7e20001": {
+  "6b68043ffa52": {
     "billing": "one_time",
-    "credits": 1000,
+    "credits": 10000,
+    "featured": false,
     "includes": [
-      "Up to about 40 documents a month",
+      "Up to about 417 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
       "Low balance alert"
     ],
-    "name": "1,000 credits",
-    "note": "PREVIEW: placeholder price, to be replaced with the internal price list.",
+    "name": "10,000 credits",
+    "order": 5,
+    "price_try": 19500,
+    "product": "0ef633950872",
+    "validity_months": 24,
+    "vat_rate": 20
+  },
+  "80a40a718a73": {
+    "billing": "yearly",
+    "featured": false,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support"
+    ],
+    "name": "Cloud · Basic",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
     "order": 1,
-    "price_try": 5250,
+    "price_try": 4800,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "9e2893d432b9": {
+    "billing": "yearly",
+    "featured": true,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support",
+      "e-Fatura and e-Arşiv",
+      "300 free credits a year"
+    ],
+    "name": "Cloud · with e-Fatura",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 2,
+    "price_try": 9000,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "a1c0f7e20001": {
+    "billing": "one_time",
+    "credits": 100,
+    "featured": false,
+    "includes": [
+      "Up to about 4 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low balance alert"
+    ],
+    "name": "100 credits",
+    "order": 1,
+    "price_try": 400,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20002": {
     "billing": "one_time",
-    "credits": 2500,
-    "featured": true,
+    "credits": 500,
+    "featured": false,
     "includes": [
-      "Up to about 100 documents a month",
+      "Up to about 21 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
       "Low balance alert"
     ],
-    "name": "2,500 credits",
-    "note": "PREVIEW: placeholder price, to be replaced with the internal price list.",
+    "name": "500 credits",
     "order": 2,
-    "price_try": 12000,
+    "price_try": 1750,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20003": {
     "billing": "one_time",
-    "credits": 5000,
+    "credits": 1000,
+    "featured": true,
     "includes": [
-      "Up to about 200 documents a month",
+      "Up to about 42 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
       "Low balance alert"
     ],
-    "name": "5,000 credits",
-    "note": "PREVIEW: placeholder price, to be replaced with the internal price list.",
+    "name": "1,000 credits",
     "order": 3,
-    "price_try": 21000,
+    "price_try": 2900,
     "product": "0ef633950872",
     "validity_months": 24,
     "vat_rate": 20
   },
   "a1c0f7e20004": {
     "billing": "one_time",
-    "credits": 10000,
+    "credits": 5000,
+    "featured": false,
     "includes": [
-      "Up to about 400 documents a month",
+      "Up to about 208 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Custom quote for higher volumes"
+      "Low balance alert"
     ],
-    "name": "10,000 credits",
-    "note": "PREVIEW: placeholder price, to be replaced with the internal price list.",
+    "name": "5,000 credits",
     "order": 4,
-    "price_try": 33600,
+    "price_try": 11000,
     "product": "0ef633950872",
     "validity_months": 24,
+    "vat_rate": 20
+  },
+  "a210b08c2d96": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=yedek_parca",
+    "featured": false,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support"
+    ],
+    "name": "Cloud · Basic",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 1,
+    "price_try": 6000,
+    "product": "69576769b108",
     "vat_rate": 20
   },
   "a26de14ac86e": {
@@ -103,9 +236,9 @@
       "Maintenance and updates",
       "Support"
     ],
-    "name": "Annual renewal (after Setup + 1 year)",
+    "name": "On your own server · Annual renewal",
     "note": "From the second year onwards. Updated each year in line with TÜFE/ÜFE (Turkish inflation indices). Does not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.",
-    "order": 3,
+    "order": 4,
     "price_try": 7500,
     "product": "69576769b108",
     "vat_rate": 20
@@ -118,7 +251,53 @@
     ],
     "name": "SMS pack",
     "note": "Not included in the price; sold separately.",
-    "order": 4,
+    "order": 5,
+    "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "d33514d7a56e": {
+    "billing": "one_time",
+    "featured": false,
+    "name": "Larger packs",
+    "note": "For 20,000, 50,000 and 100,000 credit packs, contact us.",
+    "order": 6,
+    "product": "0ef633950872",
+    "vat_rate": 20
+  },
+  "d4fe0b6616b2": {
+    "billing": "yearly",
+    "featured": true,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support",
+      "e-Fatura and e-Arşiv",
+      "300 free credits a year"
+    ],
+    "name": "Cloud · with e-Fatura",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 2,
+    "price_try": 7500,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "ef017e1a2ae6": {
+    "billing": "yearly",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=yedek_parca",
+    "featured": true,
+    "includes": [
+      "No installation; from the browser and your phone",
+      "5 users",
+      "Maintenance, updates and backups",
+      "Phone and WhatsApp support",
+      "e-Fatura and e-Arşiv",
+      "300 free credits a year"
+    ],
+    "name": "Cloud · with e-Fatura",
+    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "order": 2,
+    "price_try": 9000,
     "product": "69576769b108",
     "vat_rate": 20
   }
