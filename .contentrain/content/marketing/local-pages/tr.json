@@ -36,6 +36,14 @@
         "question": "Van'da web sitesi yaptırmak ne kadar sürer?"
       },
       {
+        "answer": "Web, mobil, e-Fatura ve işletme yazılımını aynı ekip yapıyor ve işi başka bir firmaya devretmiyoruz. Van'da kendi ürünlerimizi sahada kullanan işletmeler var; kurulum ve eğitimi yerinde veriyoruz. Aynı ekiple Türkiye geneli ve yurt dışı projelerinde de çalışıyoruz.",
+        "question": "Van'daki yazılım firmalarından sizi ayıran ne?"
+      },
+      {
+        "answer": "Evet. iOS ve Android uygulamayı tek kod tabanıyla (React Native) geliştiriyor, App Store ve Google Play yayınını da biz yapıyoruz. Kapsamı ofisimizde ya da işletmenizde birlikte çıkarıp yazılı fiyat veriyoruz.",
+        "question": "Van'da mobil uygulama yaptırmak mümkün mü?"
+      },
+      {
         "answer": "Evet. Ofisimiz Van Teknokent'te (Tuşba). Telefonla ya da iletişim formundan randevu alıp gelebilirsiniz; isterseniz biz de işletmenize geliriz.",
         "question": "Ofisinize gelip yüz yüze görüşebilir miyiz?"
       },
@@ -58,10 +66,10 @@
     ],
     "hero_illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/63fbb95d-5714-4593-ab00-62cbd7f31047.svg",
     "hero_text": "2019'dan beri Van Teknokent'teyiz. Van'daki işletmelerle yüz yüze çalışıyor; e-fatura ve e-arşiv geçişi, web sitesi, e-ticaret, mobil uygulama ve işletmeye özel yazılımı kendi ekibimizle kuruyoruz.",
-    "hero_title": "Van'da yazılım şirketi: web, mobil ve işletmenize özel yazılım",
+    "hero_title": "Van'da yazılım firması: web tasarım, mobil uygulama, e-Fatura ve işletmenize özel yazılım",
     "local_business": true,
-    "meta_description": "Van Teknokent'ten e-fatura ve e-arşiv geçişi, web sitesi, e-ticaret, mobil uygulama ve özel yazılım. Van merkez ve ilçelerde yerinde kurulum ve eğitim.",
-    "meta_title": "Van Yazılım Şirketi | Web, Mobil ve Özel Yazılım | Lanista",
+    "meta_description": "Van Teknokent'te yazılım firması: web tasarım, e-ticaret, mobil uygulama, e-Fatura geçişi ve esnaf programları. Van merkez ve ilçelerde yerinde kurulum.",
+    "meta_title": "Van Yazılım Firması | Web Tasarım, Mobil, e-Fatura | Lanista",
     "order": 1,
     "sections": [
       {
@@ -69,12 +77,16 @@
         "title": "Van'daki işletmeler için ne yapıyoruz?"
       },
       {
+        "body": "Kurumsal tanıtım sitesi, katalog sitesi, randevu ya da rezervasyon sayfası ve e-ticaret sitesi yapıyoruz. Tasarım hazır şablondan değil, işletmenizin içeriğine göre çıkar. Alan adı, barındırma, kurumsal e-posta, Google İşletme Profili bağlantısı, KVKK ve çerez metinleri, Google'da görünür olmak için teknik SEO kurulumu teslimatın parçasıdır. Görüşmeyi Van Teknokent'teki ofisimizde ya da işletmenizde yaparız; yayından sonra içerik güncellemesi ve bakım için aynı ekiple çalışırsınız.",
+        "title": "Van'da web tasarım ve web sitesi"
+      },
+      {
         "body": "e-Faturaya yeni geçecek ya da sağlayıcısını değiştirmek isteyen Van'daki işletmelere başvurudan ilk faturaya kadar yerinde eşlik ediyoruz. e-İmza ve mali mühür temini, GİB başvurusu, hesap açılışı, fatura şablonu ve eğitim bizden. Logo, Mikro, Akınsoft ya da Paraşüt kullanıyorsanız programınızı değiştirmeden bağlantıyı kurarız. GİB onaylı özel entegratör altyapısıyla hizmet veriyoruz.",
         "title": "Van'da e-fatura, e-arşiv ve e-defter geçişi"
       },
       {
-        "body": "Veresiye defterini, faturayı ya da usta hesabını telefona taşımak isteyen esnaf için sektöre özel hazır uygulamalarımız var: oto yedek parçacılar için Lanista Yedek Parça, lastikçiler için Lanista Lastik Oteli, e-Faturaya geçen esnaf için Lanista e-Fatura. Oto servis, nalbur, emlak ve toptancılar için uygulamalarımız erken erişimde. Van içindeki işletmelerde kurulumu ve eğitimi dükkânda yapıyoruz.",
-        "title": "Defterle yürüyen işletmeler için hazır ürünler"
+        "body": "Veresiye defterini, faturayı ya da usta hesabını telefona taşımak isteyen esnaf için sektöre özel hazır uygulamalarımız var. Oto yedek parçacılar için Lanista Yedek Parça, lastikçiler için Lanista Lastik Oteli, e-Faturaya geçen esnaf için Lanista e-Fatura kullanımda. Oto servis, nalbur, emlak, oto galeri, toptancı ve ön muhasebe uygulamalarımız pilot aşamasında. Lanista Yedek Parça, Van'da iki şubeli bir oto yedek parça işletmesinde her gün kullanılıyor. Van'daki işletmelerde kurulumu ve eğitimi dükkânda yapıyoruz.",
+        "title": "Van'daki esnaf için hazır programlar"
       },
       {
         "body": "İpekyolu, Tuşba ve Edremit'teki işletmelerin yanı sıra Erciş, Gevaş, Muradiye, Özalp, Başkale, Çaldıran, Saray, Gürpınar, Çatak ve Bahçesaray'daki işletmelere de kurulum ve eğitim için geliyoruz. Ziyaret gününü telefonla birlikte planlıyoruz; acil olmayan destek işlerini uzaktan, ekran paylaşımıyla çözüyoruz.",
