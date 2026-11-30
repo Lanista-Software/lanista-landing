@@ -1,18 +1,34 @@
 {
   "lastOperation": {
     "entries": [
-      "tr",
-      "en"
+      "a210b08c2d96",
+      "ef017e1a2ae6",
+      "52f4e338a982",
+      "a26de14ac86e",
+      "be65fb7e0825",
+      "387203a1d077",
+      "9e2893d432b9",
+      "1636ef5a3d68",
+      "1cccea456458",
+      "80a40a718a73",
+      "d4fe0b6616b2",
+      "38eedd63add9",
+      "a1c0f7e20001",
+      "a1c0f7e20002",
+      "a1c0f7e20003",
+      "a1c0f7e20004",
+      "6b68043ffa52",
+      "d33514d7a56e"
     ],
     "locale": "tr",
-    "model": "ui",
+    "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-11-27T17:52:00.141Z",
+    "timestamp": "2026-11-30T00:18:29.880Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
-    "entries": 268,
-    "lastSync": "2026-11-27T17:52:00.141Z",
+    "entries": 279,
+    "lastSync": "2026-11-30T00:18:29.880Z",
     "locales": [
       "tr",
       "en"
