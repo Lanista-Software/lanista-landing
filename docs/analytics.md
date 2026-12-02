@@ -18,7 +18,7 @@
 
 Ürün slug'ları 2026-11-25'te değişti: `hesap-takip` → `yedek-parca`, `nalbur-takip` → `nalbur` (raporlarda eski değerler eski tarihlerde kalır). Yeni `cta_name` değerleri: `menu_product`, `menu_featured` (header menüsü), `product_early_access` (erken erişim butonu).
 
-`cta_name` değerleri: `hero_primary`, `hero_secondary`, `header_contact`, `header_login` (panel girişi), `header_signup` (panel kaydı, 14 gün deneme), `home_services`, `home_process`, `local_contact`, `cta_block`, `product_demo`, `product_waitlist`, `product_prices`, `see_live_project`, `solution_form` (e-Dönüşüm sayfasındaki "maliyet analizi" butonu, `product=e-donusum`), `guide_card` (rehber kartı, `product`=rehber slug'ı), `guide_cta` (rehber sonundaki maliyet analizi butonu), `product_guide` (ürün sayfasındaki rehber kartı, `product`=rehber slug'ı).
+`cta_name` değerleri: `hero_primary`, `hero_secondary`, `header_contact`, `header_login` (panel girişi), `header_signup` (panel kaydı, 14 gün deneme), `home_services`, `home_process`, `local_contact`, `cta_block`, `product_demo`, `product_waitlist`, `product_prices`, `see_live_project`, `solution_form` (e-Dönüşüm sayfasındaki "maliyet analizi" butonu, `product=e-donusum`), `guide_card` (rehber kartı, `product`=rehber slug'ı), `guide_cta` (rehber sonundaki maliyet analizi butonu), `guide_cta_top` (rehber özetinin altındaki maliyet analizi butonu, 2026-12-01), `guide_product` (rehberden Lanista e-Fatura ürün sayfasına link), `product_guide` (ürün sayfasındaki rehber kartı, `product`=rehber slug'ı).
 
 Her sayfa görüntülemede ayrıca:
 - `content_group`: home, product, service, works, process, contact, legal, local, solution (/e-donusum/), guide (/rehber/), company, not_found
@@ -28,7 +28,7 @@ GA'nın kendi ölçtükleri (geliştirilmiş ölçüm): sayfa görüntüleme, ka
 
 ## Panel ayarları
 
-Durum (2026-11-21): 1–3 numaralı adımlar Admin API ile yapıldı (önemli etkinlikler, 11 özel boyut, 14 ay saklama). 4 ve 5 panelden elle yapılır.
+Durum (2026-11-29): 1–3 numaralı adımlar Admin API ile yapıldı (önemli etkinlikler, 11 özel boyut, 14 ay saklama); 4 (Search Console bağlantısı) kullanıcı tarafından panelden yapıldı. 5 isteğe bağlı, yapılmadı.
 
 API erişimi: `ga-admin@lanista-parca-katalog.iam.gserviceaccount.com` servis hesabı mülkte Düzenleyici; anahtar dosyası yok, kimliğe bürünme ile token alınır:
 
@@ -39,6 +39,38 @@ gcloud auth print-access-token --impersonate-service-account=ga-admin@lanista-pa
 Aynı servis hesabı Search Console'da (`sc-domain:lanista.com.tr`) Kısıtlı kullanıcı: `--scopes=https://www.googleapis.com/auth/webmasters.readonly` ile site haritası, arama performansı ve URL denetimi okunur. GA verisi için `analytics.readonly` (Data API).
 
 (gcloud'un varsayılan giriş uygulaması `analytics.edit` iznini artık vermiyor; bu yüzden servis hesabı.)
+
+### Hızlı durum raporu (API)
+
+`--scopes` uyarısına ("may not work as expected") rağmen flag gereklidir: onsuz alınan token GA'da "insufficient authentication scopes" hatası verir. GA için `analytics.readonly`, Search Console için `webmasters.readonly` ile ayrı token al.
+
+**zsh tuzağı:** `"…/$P:runReport"` yazma; zsh `$P:r` ifadesini değişken düzenleyicisi sayar ve URL bozulur (yanıt JSON değil HTML 404 olur, `jq` "Invalid numeric literal" verir). Değişkeni süslü parantezle yaz: `"${U}:runReport"`.
+
+```sh
+SA=ga-admin@lanista-parca-katalog.iam.gserviceaccount.com
+T=$(gcloud auth print-access-token --impersonate-service-account=$SA --scopes=https://www.googleapis.com/auth/analytics.readonly 2>/dev/null)
+TS=$(gcloud auth print-access-token --impersonate-service-account=$SA --scopes=https://www.googleapis.com/auth/webmasters.readonly 2>/dev/null)
+U="https://analyticsdata.googleapis.com/v1beta/properties/252432555"
+run(){ curl -s -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/json" "${U}:runReport" -d "$1"; }
+
+# GA: son 14 gün günlük kullanıcı / oturum / görüntüleme / önemli etkinlik
+run '{"dateRanges":[{"startDate":"14daysAgo","endDate":"today"}],"dimensions":[{"name":"date"}],"metrics":[{"name":"activeUsers"},{"name":"sessions"},{"name":"screenPageViews"},{"name":"keyEvents"}],"orderBys":[{"dimension":{"dimensionName":"date"}}]}' \
+  | jq -c '.rows[]? | [.dimensionValues[0].value, (.metricValues|map(.value))]'
+
+# GA: 7 gün CTA tıklamaları (Buton boyutu)
+run '{"dateRanges":[{"startDate":"7daysAgo","endDate":"today"}],"dimensions":[{"name":"customEvent:cta_name"}],"metrics":[{"name":"eventCount"}],"dimensionFilter":{"filter":{"fieldName":"eventName","stringFilter":{"value":"cta_click"}}}}' \
+  | jq -c '.rows[]? | [.dimensionValues[0].value, .metricValues[0].value]'
+
+# Search Console: günlük tıklama / gösterim (veri 2–3 gün gecikmeli)
+S="https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Alanista.com.tr"
+curl -s -X POST -H "Authorization: Bearer $TS" -H "Content-Type: application/json" "${S}/searchAnalytics/query" \
+  -d '{"startDate":"2026-11-16","endDate":"2026-11-30","dimensions":["date"]}' \
+  | jq -c '.rows[]? | [.keys[0], .clicks, .impressions, .position]'
+```
+
+Sorgu ve sayfa kırılımı için `dimensions` değerini `["query"]` ya da `["page"]` yap. Site haritası durumu: `curl -s -H "Authorization: Bearer $TS" "${S}/sitemaps"`.
+
+GA yalnızca çerez onayı veren ziyaretçileri sayar; Search Console organik tıklamaları GA'daki organik oturumlardan yüksek görünür, bu beklenen durumdur.
 
 ### Yapılacaklar listesi
 
@@ -62,7 +94,7 @@ Aynı servis hesabı Search Console'da (`sc-domain:lanista.com.tr`) Kısıtlı k
    Boyutlar oluşturulduktan sonraki verilere uygulanır; geriye dönük çalışmaz.
 3. **Veri saklama** (Yönetici → Veri toplama ve değişiklik → Veri saklama): 14 ay.
 4. **Search Console bağlantısı** (Yönetici → Ürün bağlantıları → Search Console): arama sorguları GA raporlarında görünür.
-5. **Dahili trafik** (isteğe bağlı): ofis IP'si "internal" olarak tanımlanıp filtre etkinleştirilir.
+5. **Dahili trafik:** Sabit IP olmadığı için IP kuralı yok. Ekip cihazlarında herhangi bir sayfa bir kez `?dahili=1` ile açılır (geri almak: `?dahili=0`); o tarayıcının GA isabetleri `traffic_type=internal` alır. Panelde Yönetici → Veri filtreleri → "Internal Traffic" filtresi **Etkin** yapılır (2026-12-01).
 
 ## Okunacak raporlar
 

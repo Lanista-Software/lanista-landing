@@ -33,3 +33,6 @@ logs
 # Claude Code local settings
 .claude/settings.local.json
 design/ludus/out/
+
+# Ham analiz verisi (scripts/rapor.sh çıktısı)
+reports/

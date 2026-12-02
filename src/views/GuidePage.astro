@@ -90,6 +90,15 @@ const jsonLd = [
         </aside>
       )}
 
+      <aside class="mb-10 flex flex-col gap-4 rounded-2xl border border-border-color bg-white p-6 sm:flex-row sm:items-center sm:justify-between" aria-labelledby="guide-inline-cta">
+        <span>
+          <span id="guide-inline-cta" class="block font-space font-bold text-heading-text">{s('guides.inline_title')}</span>
+          <span class="mt-1 block text-sm leading-relaxed">{s('guides.inline_text')}</span>
+          <a href="/urunler/e-fatura/" class="link mt-2 inline-block text-sm" data-track="cta_click" data-track-cta_name="guide_product" data-track-product={guide.slug}>{s('guides.inline_product')}</a>
+        </span>
+        <a href={ctaHref} class="btn btn-danger shrink-0" data-track="cta_click" data-track-cta_name="guide_cta_top" data-track-product={guide.slug}>{s('guides.cta_button')}</a>
+      </aside>
+
       <div class="guide-prose prose prose-slate max-w-none prose-headings:scroll-mt-28 prose-headings:font-space prose-headings:text-heading-text prose-a:text-primary-600 prose-table:text-sm prose-th:bg-secondary-50 prose-th:px-3 prose-td:px-3" set:html={html} />
 
       {faq.length > 0 && (

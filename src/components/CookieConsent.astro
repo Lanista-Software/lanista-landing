@@ -36,6 +36,24 @@ function read() {
     return null
   }
 }
+/**
+ * Team devices: open any page once with ?dahili=1 (undo with ?dahili=0).
+ * The flag stays in this browser and tags GA hits traffic_type=internal,
+ * which the GA "Internal Traffic" data filter drops (no static IP needed).
+ */
+function isInternal(): boolean {
+  try {
+    const flag = new URLSearchParams(location.search).get('dahili')
+    if (flag === '1')
+      localStorage.setItem('lanista_internal', '1')
+    else if (flag === '0')
+      localStorage.removeItem('lanista_internal')
+    return localStorage.getItem('lanista_internal') === '1'
+  }
+  catch {
+    return false
+  }
+}
 function loadAnalytics() {
   const id = box?.dataset.gaId
   if (!id || (window as any).__gaLoaded)
@@ -50,7 +68,7 @@ function loadAnalytics() {
   }
   w.gtag('js', new Date())
   const contentGroup = document.querySelector<HTMLElement>('[data-content-group]')?.dataset.contentGroup
-  w.gtag('config', id, { anonymize_ip: true, content_group: contentGroup, site_language: document.documentElement.lang })
+  w.gtag('config', id, { anonymize_ip: true, content_group: contentGroup, site_language: document.documentElement.lang, ...(isInternal() ? { traffic_type: 'internal' } : {}) })
   const sc = document.createElement('script')
   sc.async = true
   sc.src = `https://www.googletagmanager.com/gtag/js?id=${id}`

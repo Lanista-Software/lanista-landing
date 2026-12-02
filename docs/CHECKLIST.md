@@ -171,7 +171,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [x] Performans iyileştirmesi: ikon fontu (165 KB) + 23 KB kullanılmayan CSS kaldırıldı (satır içi SVG `Icon`), CSS HTML'e gömüldü, Studio CDN preconnect
 - [x] Performans yeniden ölçüm: ana sayfa 78→82, ürün 69→87 (FCP 3,3→1,1 sn); A11y/BP/SEO 100
 - [x] Yayın `main` dalından (Netlify); PR akışı gerekmedi
-- [~] Search Console: sitemap gönderildi, durum "Başarılı" (2026-11-18); `https://lanista.com.tr/sitemap-index.xml` gönder, eski sitemap'leri kaldır, birkaç hafta izle (İngilizce sıralamalar 301 ile taşınamıyor) — kullanıcı
+- [x] Search Console: yalnız `sitemap-index.xml` kayıtlı (eski haritalar yok), 0 hata/uyarı, son okuma 2026-11-23 (API ile doğrulandı 2026-11-29); eski /tr/ ve /services/ adresleri 301 ile zamanla düşecek
 - [ ] ETBİS kaydı (kullanıcı, e-Devlet)
 
 ## 9. Ürün portföyü ve mega menü (2026-11-25, bkz. `docs/urun-portfoyu.md`)
@@ -200,7 +200,17 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [x] Yedek Parça ekran görüntüsü alt metinleri ve etiketleri (hesap-takip → yedek-parca); ana sayfa "Demo isteyin" linki
 - [x] Rehber meta başlık/açıklamaları arama sorgularına göre (e-Fatura ve e-Arşiv farkı, geçiş sınırı/limiti, kontör, entegratör değiştirme) + "nasıl anlaşılır" SSS
 - [x] Türkçe ürün sayfalarında "e-Fatura rehberleri" iç link bloğu (`product_guide`)
-- [ ] Search Console'da dizine ekleme isteği: /urunler/yedek-parca/, /urunler/on-muhasebe/, /urunler/oto-servis/ … (kullanıcı; Chrome eklentisi bağlı değildi)
-- [ ] GA4 ↔ Search Console bağlantısı (kullanıcı, panel)
+- [x] Ürün, rehber ve e-Dönüşüm sayfaları dizinde (URL denetimi, 2026-11-29: 18/18 "Gönderildi ve dizine eklendi", Google kanonikali = kendisi); ayrıca istek gerekmedi
+- [x] GA4 ↔ Search Console bağlantısı (kullanıcı panelden yaptı; 2026-11-29 bildirildi)
 - [ ] e-Fatura ve Lastik Oteli için gerçek ekran görüntüleri (demo veri)
 - [ ] Eski `products/data.json` (Hesap/Nalbur/Kasa Takip) ve Kasa Takip Studio görsellerini silme onayı
+
+## 12. Performans incelemesi ve Van önceliği (2026-12-01)
+Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her şey için Van ile ilgili aramalarda en üstte çıkmak. Ama il dışından gelen trafiği kaybetmek istemem; Türkiye'ye ve dünyaya dijital hizmet veriyoruz."
+- [x] `scripts/rapor.sh`: GA4 + Search Console ham verisini `reports/<tarih>/` altına yazar (Mac'te gcloud oturumuyla çalışır)
+- [x] Rehber meta başlık/açıklamaları 2. tur (6–8. sırada TO ~%0; `| Lanista` eki kaldırıldı, sorgu ifadeleri öne alındı)
+- [x] Rehber özetinin altına CTA kutusu: maliyet analizi (`guide_cta_top`) + Lanista e-Fatura linki (`guide_product`)
+- [x] `/van-yazilim/` güçlendirildi: başlık "Van Yazılım Firması | Web Tasarım, Mobil, e-Fatura", "Van'da web tasarım" bölümü, esnaf programları güncel liste, 2 yeni SSS
+- [ ] Van spoke sayfaları (yalnız gerçek Van kanıtı olanlar): kullanıcıdan Van referansları bekleniyor
+- [x] GA dahili trafik: sabit IP yok → `?dahili=1` tarayıcı işareti (`traffic_type=internal`, CookieConsent.astro); panelde "Internal Traffic" veri filtresini Etkin yapmak kullanıcıda
+- [ ] Ulusal sayfalarda "Van" başlığa girmez; Van sinyali hub, Google İşletme Profili ve şema ile verilir
