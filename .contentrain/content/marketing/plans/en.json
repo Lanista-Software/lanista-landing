@@ -10,7 +10,7 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 1,
     "price_try": 10800,
     "product": "f8e9fe4817b0",
@@ -29,7 +29,7 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 2,
     "price_try": 14400,
     "product": "f8e9fe4817b0",
@@ -46,7 +46,7 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 1,
     "price_try": 9900,
     "product": "f0aca951b8a9",
@@ -63,7 +63,7 @@
       "Phone and WhatsApp support"
     ],
     "name": "Annual",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 1,
     "price_try": 2900,
     "product": "d64d9430d051",
@@ -112,7 +112,7 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 1,
     "price_try": 6300,
     "product": "57a440641db8",
@@ -131,7 +131,7 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 2,
     "price_try": 13500,
     "product": "f0aca951b8a9",
@@ -292,7 +292,7 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 1,
     "price_try": 8700,
     "product": "69576769b108",
@@ -398,7 +398,7 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 2,
     "price_try": 9900,
     "product": "57a440641db8",
@@ -417,7 +417,7 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
+    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
     "order": 2,
     "price_try": 12300,
     "product": "69576769b108",
