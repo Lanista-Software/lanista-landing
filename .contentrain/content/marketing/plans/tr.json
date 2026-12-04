@@ -10,9 +10,9 @@
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Bulutta · Temel",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 7200,
+    "price_try": 10800,
     "product": "f8e9fe4817b0",
     "vat_rate": 20
   },
@@ -29,9 +29,9 @@
       "Yılda 300 hediye kontör"
     ],
     "name": "Bulutta · e-Faturalı",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 2,
-    "price_try": 10800,
+    "price_try": 14400,
     "product": "f8e9fe4817b0",
     "vat_rate": 20
   },
@@ -46,9 +46,9 @@
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Bulutta · Temel",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 6000,
+    "price_try": 9900,
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
@@ -58,14 +58,14 @@
     "featured": true,
     "includes": [
       "e-Fatura, e-Arşiv ve diğer e-belgeler",
-      "Yılda 500 hediye kontör",
+      "Yılda 200 hediye kontör",
       "2 kullanıcı",
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Yıllık",
-    "note": "Ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 4800,
+    "price_try": 2900,
     "product": "d64d9430d051",
     "vat_rate": 20
   },
@@ -79,9 +79,9 @@
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Kendi sunucunuzda · Kurulum + 1 yıl",
-    "note": "3 yıl ve üzeri kullanacaklar için daha ucuz: 3 yılda toplam 40.000 TL + KDV. Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.",
+    "note": "3 yıl kullanımın toplamı 48.000 TL (kurulum + iki yıllık yenileme). Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.",
     "order": 3,
-    "price_try": 25000,
+    "price_try": 30000,
     "product": "69576769b108",
     "vat_rate": 20
   },
@@ -90,15 +90,15 @@
     "credits": 10000,
     "featured": false,
     "includes": [
-      "Ayda yaklaşık 417 belgeye kadar",
+      "Ayda yaklaşık 833 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
     "name": "10.000 kontör",
-    "order": 5,
-    "price_try": 19500,
+    "order": 7,
+    "price_try": 21000,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "80a40a718a73": {
@@ -112,9 +112,9 @@
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Bulutta · Temel",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 4800,
+    "price_try": 6300,
     "product": "57a440641db8",
     "vat_rate": 20
   },
@@ -131,9 +131,9 @@
       "Yılda 300 hediye kontör"
     ],
     "name": "Bulutta · e-Faturalı",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 2,
-    "price_try": 9000,
+    "price_try": 13500,
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
@@ -142,15 +142,15 @@
     "credits": 100,
     "featured": false,
     "includes": [
-      "Ayda yaklaşık 4 belgeye kadar",
+      "Ayda yaklaşık 8 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
     "name": "100 kontör",
     "order": 1,
-    "price_try": 400,
+    "price_try": 480,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20002": {
@@ -158,15 +158,15 @@
     "credits": 500,
     "featured": false,
     "includes": [
-      "Ayda yaklaşık 21 belgeye kadar",
+      "Ayda yaklaşık 42 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
     "name": "500 kontör",
-    "order": 2,
-    "price_try": 1750,
+    "order": 3,
+    "price_try": 1900,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20003": {
@@ -174,15 +174,15 @@
     "credits": 1000,
     "featured": true,
     "includes": [
-      "Ayda yaklaşık 42 belgeye kadar",
+      "Ayda yaklaşık 83 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
     "name": "1.000 kontör",
-    "order": 3,
-    "price_try": 2900,
+    "order": 4,
+    "price_try": 3000,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20004": {
@@ -190,15 +190,95 @@
     "credits": 5000,
     "featured": false,
     "includes": [
-      "Ayda yaklaşık 208 belgeye kadar",
+      "Ayda yaklaşık 417 belgeye kadar",
       "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
       "Kontör azalınca uyarı"
     ],
     "name": "5.000 kontör",
-    "order": 4,
-    "price_try": 11000,
+    "order": 6,
+    "price_try": 11500,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20005": {
+    "billing": "one_time",
+    "credits": 250,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 21 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "250 kontör",
+    "order": 2,
+    "price_try": 1100,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20006": {
+    "billing": "one_time",
+    "credits": 2500,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 208 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "2.500 kontör",
+    "order": 5,
+    "price_try": 6500,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20007": {
+    "billing": "one_time",
+    "credits": 20000,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 1.667 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "20.000 kontör",
+    "order": 8,
+    "price_try": 34000,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20008": {
+    "billing": "one_time",
+    "credits": 50000,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 4.167 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "50.000 kontör",
+    "order": 9,
+    "price_try": 70000,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20009": {
+    "billing": "one_time",
+    "credits": 100000,
+    "featured": false,
+    "includes": [
+      "Ayda yaklaşık 8.333 belgeye kadar",
+      "e-Fatura, e-Arşiv ve diğer e-belgelerde ortak",
+      "Kontör azalınca uyarı"
+    ],
+    "name": "100.000 kontör",
+    "order": 10,
+    "price_try": 120000,
+    "product": "0ef633950872",
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a210b08c2d96": {
@@ -212,9 +292,9 @@
       "Telefon ve WhatsApp desteği"
     ],
     "name": "Bulutta · Temel",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 1,
-    "price_try": 6000,
+    "price_try": 8700,
     "product": "69576769b108",
     "vat_rate": 20
   },
@@ -228,28 +308,80 @@
     "name": "Kendi sunucunuzda · Yıllık yenileme",
     "note": "İkinci yıldan itibaren. Her yıl TÜFE/ÜFE'ye göre güncellenir. Kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.",
     "order": 4,
-    "price_try": 7500,
+    "price_try": 9000,
     "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "b7e1a0c20001": {
+    "billing": "yearly",
+    "name": "Eklentiler",
+    "note": "Stok 1.800 TL · Tezgâh satışı 1.800 TL · Ön Muhasebe 3.600 TL · Şube ve Depo 3.600 TL (Stok ile). Yıllık, kurulum başına.",
+    "order": 6,
+    "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "b7e1a0c20002": {
+    "billing": "yearly",
+    "name": "Eklentiler",
+    "note": "Ön Muhasebe 3.600 TL · Şube ve Depo 3.600 TL. Yıllık, kurulum başına.",
+    "order": 6,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "b7e1a0c20003": {
+    "billing": "yearly",
+    "name": "Eklentiler",
+    "note": "Ön Muhasebe 3.600 TL · Tezgâh satışı 1.800 TL · Şube ve Depo 3.600 TL. Yıllık, kurulum başına.",
+    "order": 6,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "b7e1a0c20004": {
+    "billing": "yearly",
+    "name": "Eklentiler",
+    "note": "Stok 1.800 TL · Şube ve Depo 3.600 TL (Stok ile). Yıllık, kurulum başına.",
+    "order": 6,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "b7e1a0c20005": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS modülü 1.800 TL, tek seferlik, 1.000 SMS hediye. Paketler: 1.000 SMS 420 TL · 3.000 SMS 1.050 TL · 5.000 SMS 1.260 TL · 10.000 SMS 2.300 TL.",
+    "order": 7,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "b7e1a0c20006": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS modülü 1.800 TL, tek seferlik, 1.000 SMS hediye. Paketler: 1.000 SMS 420 TL · 3.000 SMS 1.050 TL · 5.000 SMS 1.260 TL · 10.000 SMS 2.300 TL.",
+    "order": 7,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "b7e1a0c20007": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS modülü 1.800 TL, tek seferlik, 1.000 SMS hediye. Paketler: 1.000 SMS 420 TL · 3.000 SMS 1.050 TL · 5.000 SMS 1.260 TL · 10.000 SMS 2.300 TL.",
+    "order": 7,
+    "product": "57a440641db8",
     "vat_rate": 20
   },
   "be65fb7e0825": {
     "billing": "one_time",
-    "includes": [
-      "Vadesi geçen hatırlatma SMS'leri",
-      "Ürünün ortak gönderici adıyla gönderim"
-    ],
-    "name": "SMS paketi",
-    "note": "Fiyata dahil değildir, ayrıca satılır.",
-    "order": 5,
+    "name": "SMS",
+    "note": "SMS modülü 1.800 TL, tek seferlik, 1.000 SMS hediye. Paketler: 1.000 SMS 420 TL · 3.000 SMS 1.050 TL · 5.000 SMS 1.260 TL · 10.000 SMS 2.300 TL.",
+    "order": 7,
     "product": "69576769b108",
     "vat_rate": 20
   },
   "d33514d7a56e": {
     "billing": "one_time",
     "featured": false,
-    "name": "Daha büyük paketler",
-    "note": "20.000, 50.000 ve 100.000 kontörlük paketler için bizimle iletişime geçin.",
-    "order": 6,
+    "name": "100.000 kontörün üzeri",
+    "note": "100.000 kontörün üzerindeki alımlar için bize yazın; fiyatı alım miktarına göre birlikte belirleriz.",
+    "order": 11,
     "product": "0ef633950872",
     "vat_rate": 20
   },
@@ -266,9 +398,9 @@
       "Yılda 300 hediye kontör"
     ],
     "name": "Bulutta · e-Faturalı",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 2,
-    "price_try": 7500,
+    "price_try": 9900,
     "product": "57a440641db8",
     "vat_rate": 20
   },
@@ -285,9 +417,9 @@
       "Yılda 300 hediye kontör"
     ],
     "name": "Bulutta · e-Faturalı",
-    "note": "Şube ve Depo eklentisi 3.000 TL/yıl, ek kullanıcı 600 TL/yıl (KDV hariç). Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
+    "note": "Ek kullanıcı 720 TL/yıl. Kendiliğinden yenilenmez; süre bitmeden hatırlatırız.",
     "order": 2,
-    "price_try": 9000,
+    "price_try": 12300,
     "product": "69576769b108",
     "vat_rate": 20
   }
