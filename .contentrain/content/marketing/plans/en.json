@@ -10,9 +10,9 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 1,
-    "price_try": 7200,
+    "price_try": 10800,
     "product": "f8e9fe4817b0",
     "vat_rate": 20
   },
@@ -29,9 +29,9 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 2,
-    "price_try": 10800,
+    "price_try": 14400,
     "product": "f8e9fe4817b0",
     "vat_rate": 20
   },
@@ -46,9 +46,9 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 1,
-    "price_try": 6000,
+    "price_try": 9900,
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
@@ -58,14 +58,14 @@
     "featured": true,
     "includes": [
       "e-Fatura, e-Arşiv and other e-documents",
-      "500 free credits a year",
+      "200 free credits a year",
       "2 users",
       "Phone and WhatsApp support"
     ],
     "name": "Annual",
-    "note": "Extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 1,
-    "price_try": 4800,
+    "price_try": 2900,
     "product": "d64d9430d051",
     "vat_rate": 20
   },
@@ -79,9 +79,9 @@
       "Phone and WhatsApp support"
     ],
     "name": "On your own server · Setup + 1 year",
-    "note": "Cheaper if you use it for 3 years or more: TRY 40,000 + VAT in total over 3 years. Does not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.",
+    "note": "Three years in total come to 48,000 TL (setup + two yearly renewals). Does not renew automatically. We remind you before it ends; pay again if you want to continue.",
     "order": 3,
-    "price_try": 25000,
+    "price_try": 30000,
     "product": "69576769b108",
     "vat_rate": 20
   },
@@ -90,15 +90,15 @@
     "credits": 10000,
     "featured": false,
     "includes": [
-      "Up to about 417 documents a month",
+      "Up to about 833 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Low balance alert"
+      "Low-balance alert"
     ],
     "name": "10,000 credits",
-    "order": 5,
-    "price_try": 19500,
+    "order": 7,
+    "price_try": 21000,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "80a40a718a73": {
@@ -112,9 +112,9 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 1,
-    "price_try": 4800,
+    "price_try": 6300,
     "product": "57a440641db8",
     "vat_rate": 20
   },
@@ -131,9 +131,9 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 2,
-    "price_try": 9000,
+    "price_try": 13500,
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
@@ -142,15 +142,15 @@
     "credits": 100,
     "featured": false,
     "includes": [
-      "Up to about 4 documents a month",
+      "Up to about 8 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Low balance alert"
+      "Low-balance alert"
     ],
     "name": "100 credits",
     "order": 1,
-    "price_try": 400,
+    "price_try": 480,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20002": {
@@ -158,15 +158,15 @@
     "credits": 500,
     "featured": false,
     "includes": [
-      "Up to about 21 documents a month",
+      "Up to about 42 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Low balance alert"
+      "Low-balance alert"
     ],
     "name": "500 credits",
-    "order": 2,
-    "price_try": 1750,
+    "order": 3,
+    "price_try": 1900,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20003": {
@@ -174,15 +174,15 @@
     "credits": 1000,
     "featured": true,
     "includes": [
-      "Up to about 42 documents a month",
+      "Up to about 83 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Low balance alert"
+      "Low-balance alert"
     ],
     "name": "1,000 credits",
-    "order": 3,
-    "price_try": 2900,
+    "order": 4,
+    "price_try": 3000,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a1c0f7e20004": {
@@ -190,15 +190,95 @@
     "credits": 5000,
     "featured": false,
     "includes": [
-      "Up to about 208 documents a month",
+      "Up to about 417 documents a month",
       "Shared across e-Fatura, e-Arşiv and other e-documents",
-      "Low balance alert"
+      "Low-balance alert"
     ],
     "name": "5,000 credits",
-    "order": 4,
-    "price_try": 11000,
+    "order": 6,
+    "price_try": 11500,
     "product": "0ef633950872",
-    "validity_months": 24,
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20005": {
+    "billing": "one_time",
+    "credits": 250,
+    "featured": false,
+    "includes": [
+      "Up to about 21 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low-balance alert"
+    ],
+    "name": "250 credits",
+    "order": 2,
+    "price_try": 1100,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20006": {
+    "billing": "one_time",
+    "credits": 2500,
+    "featured": false,
+    "includes": [
+      "Up to about 208 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low-balance alert"
+    ],
+    "name": "2,500 credits",
+    "order": 5,
+    "price_try": 6500,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20007": {
+    "billing": "one_time",
+    "credits": 20000,
+    "featured": false,
+    "includes": [
+      "Up to about 1,667 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low-balance alert"
+    ],
+    "name": "20,000 credits",
+    "order": 8,
+    "price_try": 34000,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20008": {
+    "billing": "one_time",
+    "credits": 50000,
+    "featured": false,
+    "includes": [
+      "Up to about 4,167 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low-balance alert"
+    ],
+    "name": "50,000 credits",
+    "order": 9,
+    "price_try": 70000,
+    "product": "0ef633950872",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "a1c0f7e20009": {
+    "billing": "one_time",
+    "credits": 100000,
+    "featured": false,
+    "includes": [
+      "Up to about 8,333 documents a month",
+      "Shared across e-Fatura, e-Arşiv and other e-documents",
+      "Low-balance alert"
+    ],
+    "name": "100,000 credits",
+    "order": 10,
+    "price_try": 120000,
+    "product": "0ef633950872",
+    "validity_months": 12,
     "vat_rate": 20
   },
   "a210b08c2d96": {
@@ -212,9 +292,9 @@
       "Phone and WhatsApp support"
     ],
     "name": "Cloud · Basic",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 1,
-    "price_try": 6000,
+    "price_try": 8700,
     "product": "69576769b108",
     "vat_rate": 20
   },
@@ -228,28 +308,80 @@
     "name": "On your own server · Annual renewal",
     "note": "From the second year onwards. Updated each year in line with TÜFE/ÜFE (Turkish inflation indices). Does not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.",
     "order": 4,
-    "price_try": 7500,
+    "price_try": 9000,
     "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "b7e1a0c20001": {
+    "billing": "yearly",
+    "name": "Add-ons",
+    "note": "Stock 1,800 TL · Counter sales 1,800 TL · Pre-Accounting 3,600 TL · Branches and Warehouses 3,600 TL (with Stock). Yearly, per installation.",
+    "order": 6,
+    "product": "69576769b108",
+    "vat_rate": 20
+  },
+  "b7e1a0c20002": {
+    "billing": "yearly",
+    "name": "Add-ons",
+    "note": "Pre-Accounting 3,600 TL · Branches and Warehouses 3,600 TL. Yearly, per installation.",
+    "order": 6,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "b7e1a0c20003": {
+    "billing": "yearly",
+    "name": "Add-ons",
+    "note": "Pre-Accounting 3,600 TL · Counter sales 1,800 TL · Branches and Warehouses 3,600 TL. Yearly, per installation.",
+    "order": 6,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "b7e1a0c20004": {
+    "billing": "yearly",
+    "name": "Add-ons",
+    "note": "Stock 1,800 TL · Branches and Warehouses 3,600 TL (with Stock). Yearly, per installation.",
+    "order": 6,
+    "product": "57a440641db8",
+    "vat_rate": 20
+  },
+  "b7e1a0c20005": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS module 1,800 TL one-time, with 1,000 free SMS. Packs: 1,000 SMS 420 TL · 3,000 SMS 1,050 TL · 5,000 SMS 1,260 TL · 10,000 SMS 2,300 TL.",
+    "order": 7,
+    "product": "f0aca951b8a9",
+    "vat_rate": 20
+  },
+  "b7e1a0c20006": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS module 1,800 TL one-time, with 1,000 free SMS. Packs: 1,000 SMS 420 TL · 3,000 SMS 1,050 TL · 5,000 SMS 1,260 TL · 10,000 SMS 2,300 TL.",
+    "order": 7,
+    "product": "f8e9fe4817b0",
+    "vat_rate": 20
+  },
+  "b7e1a0c20007": {
+    "billing": "one_time",
+    "name": "SMS",
+    "note": "SMS module 1,800 TL one-time, with 1,000 free SMS. Packs: 1,000 SMS 420 TL · 3,000 SMS 1,050 TL · 5,000 SMS 1,260 TL · 10,000 SMS 2,300 TL.",
+    "order": 7,
+    "product": "57a440641db8",
     "vat_rate": 20
   },
   "be65fb7e0825": {
     "billing": "one_time",
-    "includes": [
-      "Reminder SMS messages for overdue payments",
-      "Sent under the product's shared sender name"
-    ],
-    "name": "SMS pack",
-    "note": "Not included in the price; sold separately.",
-    "order": 5,
+    "name": "SMS",
+    "note": "SMS module 1,800 TL one-time, with 1,000 free SMS. Packs: 1,000 SMS 420 TL · 3,000 SMS 1,050 TL · 5,000 SMS 1,260 TL · 10,000 SMS 2,300 TL.",
+    "order": 7,
     "product": "69576769b108",
     "vat_rate": 20
   },
   "d33514d7a56e": {
     "billing": "one_time",
     "featured": false,
-    "name": "Larger packs",
-    "note": "For 20,000, 50,000 and 100,000 credit packs, contact us.",
-    "order": 6,
+    "name": "Over 100,000 credits",
+    "note": "For more than 100,000 credits, write to us and we will price it for your volume.",
+    "order": 11,
     "product": "0ef633950872",
     "vat_rate": 20
   },
@@ -266,9 +398,9 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 2,
-    "price_try": 7500,
+    "price_try": 9900,
     "product": "57a440641db8",
     "vat_rate": 20
   },
@@ -285,9 +417,9 @@
       "300 free credits a year"
     ],
     "name": "Cloud · with e-Fatura",
-    "note": "Branches & Warehouses add-on TRY 3,000/year, extra user TRY 600/year (+VAT). Does not renew automatically; we remind you before your term ends.",
+    "note": "Extra user 720 TL/year. Does not renew automatically; we remind you before it ends.",
     "order": 2,
-    "price_try": 9000,
+    "price_try": 12300,
     "product": "69576769b108",
     "vat_rate": 20
   }
