@@ -123,7 +123,7 @@
     "order": 1,
     "sections": [
       {
-        "body": "Birçok işletme e-fatura için muhasebe programının kendi çözümünü kullanır; fiyatı da program sağlayıcısı belirler. Logo, Mikro, Akınsoft, Paraşüt ya da başka bir program kullanıyorsanız programınızı bırakmanız gerekmez. e-Fatura tarafını ayrı bir altyapıya taşıyıp programınızla bağlantısını kurarız.\n\nKendi yazılımını geliştiren bir firmayız, bayi değiliz. Hazır bağlantısı olmayan programlar için bağlantıyı biz yazarız. Mevcut maliyetinizle karşılaştırmak için sağlayıcınızı ve aylık fatura sayınızı yazmanız yeterli.",
+        "body": "Birçok işletme e-fatura için muhasebe programının kendi çözümünü kullanır; fiyatı da program sağlayıcısı belirler. Logo, Mikro, Akınsoft, Paraşüt ya da başka bir program kullanıyorsanız programınızı bırakmanız gerekmez. e-Fatura tarafını ayrı bir altyapıya taşıyıp programınızla bağlantısını kurarız.\n\nKendi yazılımını geliştiren bir firmayız. Hazır bağlantısı olmayan programlar için bağlantıyı biz yazarız. Mevcut maliyetinizle karşılaştırmak için sağlayıcınızı ve aylık fatura sayınızı yazmanız yeterli.",
         "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/50a6b568-145e-4f98-9f27-5d26593c0ab7.svg",
         "title": "Programınızı değiştirmeden e-dönüşüm"
       },
