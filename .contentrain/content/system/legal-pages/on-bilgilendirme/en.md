@@ -10,6 +10,7 @@ slug: on-bilgilendirme
 ---
 
 
+
 This form has been prepared under Article 5 of the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation) to inform you before your order is finalised. Please read it before making a payment.
 
 ## 1. Seller information
@@ -54,7 +55,7 @@ Renewal prices may be updated each year taking into account TÜFE/ÜFE (consumer
 
 ## 4. Payment
 
-Payment is made by debit or credit card through the iyzico payment infrastructure. Instalment options are shown on the iyzico payment page according to your card. Your card details are not passed to Lanista and are not stored.
+Payment is made by debit or credit card through the iyzico payment infrastructure. Instalment options are shown on the iyzico payment page according to your card. Your card number is not passed to Lanista and is not stored by Lanista. If you choose to save your card on the payment page, it is stored by iyzico; we only see the last four digits and the bank name.
 
 After payment, Lanista issues an e-Arşiv invoice (electronic archive invoice) in your name and sends it to your email address.
 
@@ -69,8 +70,9 @@ After payment, Lanista issues an e-Arşiv invoice (electronic archive invoice) i
 ## 6. Contract term and renewal
 
 - The plan is a fixed-term contract of one year. The term starts on the day your account is activated.
-- **The plan does not renew automatically.** Your card is not stored and no automatic charges are made.
-- We remind you before your term ends. If you want to continue, you pay the renewal fee again.
+- **Self-hosted installation plans do not renew automatically.** We remind you before your term ends. If you want to continue, you pay the renewal fee again.
+- **Automatic renewal of cloud plans only works with your consent.** When buying your first plan, you agree through a separate checkbox that the plan renews every year from your saved card. We email you the renewal amount at least 7 days before the charge. You can turn off automatic renewal or delete your card at any time, free of charge, on the Subscription page in the app. The renewal charge is a single payment; no instalments apply.
+- For cloud plans, a 14-day grace period follows the end of the term; if no payment is made, the account becomes read-only.
 - There is no minimum commitment period. You are not obliged to renew at the end of the term.
 
 ## 7. Right of withdrawal
@@ -116,6 +118,7 @@ You can send your complaints to info@lanista.com.tr. If you are a consumer, you 
 This form and the Mesafeli Satış Sözleşmesi (Distance Sales Contract) are sent to your email address as PDFs after payment. The current versions of the documents are also published on our website.
 
 You declare that you have read and approved this form by ticking the box on the confirmation page. Your approval record (date, time and document version) is kept by Lanista.
+
 
 
 

@@ -4,10 +4,11 @@ description: What information we collect on the Lanista website and in our apps,
 group: legal
 order: 5
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: gizlilik
 ---
+
 
 This policy explains in plain language how LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista", "we") protects your privacy on lanista.com.tr and in our apps. Legal details are in the KVKK Aydınlatma Metni (Privacy Notice under the Personal Data Protection Law), and details about cookies are in the Cookie Policy.
 
@@ -15,7 +16,7 @@ This policy explains in plain language how LANİSTA YAZILIM SANAYİ VE TİCARET 
 
 - We collect only the data our business needs.
 - We do not sell or rent your data.
-- We never see or store your card details. Payments are handled by iyzico.
+- We never see or store your card number. Payments are handled by iyzico; if you save your card, it is stored by iyzico.
 - Analytics cookies do not run without your consent.
 - The customer information you enter into the app is yours. We only store it on your behalf.
 - To view, correct or delete your data, write to info@lanista.com.tr.
@@ -28,7 +29,7 @@ This policy explains in plain language how LANİSTA YAZILIM SANAYİ VE TİCARET 
 
 **Information created when you browse the site.** Only if you give consent, Google Analytics collects statistics such as which pages you visit and your device and browser details.
 
-**Payment information.** You enter your card details on iyzico's payment page. This information never reaches us. We only see whether the payment succeeded and the amount.
+**Payment information.** You enter your card details on iyzico's payment page. This information never reaches us. We only see whether the payment succeeded and the amount. If you save your card for automatic renewal of a cloud plan, we keep the card key issued by iyzico, the last four digits, the card type and the bank name, as well as the date of your automatic renewal consent and the user who gave it.
 
 ## 2. What do we use this information for?
 
@@ -105,5 +106,6 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Phone: {{telefon}}
 Email: info@lanista.com.tr
+
 
 

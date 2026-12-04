@@ -10,6 +10,7 @@ slug: mesafeli-satis
 ---
 
 
+
 This contract has been prepared in accordance with 6502 sayılı Tüketicinin Korunması Hakkında Kanun (Consumer Protection Law No. 6502) and the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation). The contract is formed by the order the Buyer places on lanista.com.tr.
 
 ## Article 1 – Parties
@@ -59,11 +60,13 @@ Lanista takes payment only for products that are on sale. No payment is taken fo
 
 ## Article 4 – Payment
 
-4.1. Payment is made by debit or credit card through the iyzico payment infrastructure. Card details are not passed to Lanista and are not stored by Lanista.
+4.1. Payment is made by debit or credit card through the iyzico payment infrastructure. The card number is not passed to Lanista and is not stored by Lanista. If the Buyer chooses to save the card on the payment page, the card is stored by iyzico; Lanista keeps only the card key issued by iyzico, the last four digits of the card and the bank name.
 
 4.2. Instalment options are shown on the iyzico payment page according to the Buyer's card. For instalment payments, the bank's terms apply.
 
 4.3. Once payment is complete, an order confirmation is sent to the Buyer by email. This contract and the Ön Bilgilendirme Formu (Pre-Contractual Information Form) are attached to the email as PDFs.
+
+4.4. Charges to a saved card, including the automatic renewal in Article 7.3, are single payments; no instalments apply.
 
 4.4. After payment, Lanista issues an e-Arşiv invoice (electronic archive invoice) in the Buyer's name and sends it to the Buyer's email address.
 
@@ -100,13 +103,17 @@ Lanista takes payment only for products that are on sale. No payment is taken fo
 
 7.1. Plans are fixed-term contracts of one year.
 
-7.2. **Plans do not renew automatically.** Lanista does not store the Buyer's card and makes no automatic charges.
+7.2. **Self-hosted installation plans do not renew automatically.** Before the term of use ends, Lanista sends the Buyer a reminder by email, SMS or phone. A Buyer who wishes to continue places a new order by paying the renewal fee.
 
-7.3. Before the term of use ends, Lanista sends the Buyer a reminder by email, SMS or phone. A Buyer who wishes to continue places a new order by paying the renewal fee again.
+7.3. **Automatic renewal of cloud plans.** For annual cloud plans bought inside the app, when buying the first plan the Buyer expressly agrees, through a separate checkbox, that the plan renews every year from the saved card. The date and time of the consent and the user who gave it are recorded.
 
-7.4. A Buyer who purchased the "Setup + 1 year" plan may continue from the second year at the "Annual renewal" price. A Buyer who purchased the "Annual Plan" continues at the current price of the same plan.
+- a) The renewal amount is sent to the Buyer by email at least 7 days before the charge. If a discount or campaign ends with this renewal, the email states the new amount.
+- b) The amount is charged to the saved card at the end of the term. If the charge fails, it is retried on the 1st, 3rd and 7th day after the end of the term, and the Buyer is notified by email each time.
+- c) The Buyer can turn off automatic renewal at any time, without giving a reason and free of charge, on the Subscription page in the app, and can delete the saved card there. Deleting the card turns off automatic renewal. If it is turned off before the charge, no charge is made for that term and the reminder in Article 7.2 applies.
 
-7.5. If the term ends and no renewal is made, the account may be made read-only or suspended. The Buyer may request an export of their data before the term ends.
+7.4. Renewals are charged at the plan's current price on the renewal date (Article 3.4).
+
+7.5. If the term ends and the renewal fee is not paid, the account may be made read-only or suspended. For cloud plans, a 14-day grace period follows the end of the term; if no payment is made in that period, the account becomes read-only. The Buyer may request an export of their data before the term ends.
 
 ## Article 8 – Lanista's obligations
 
@@ -147,6 +154,7 @@ In correspondence between the parties, email and Lanista's system records (appro
 ## Article 13 – Entry into force
 
 On the confirmation page, the Buyer confirms with separate checkboxes that they have read the Pre-Contractual Information Form and this contract, and clicks "Confirm and proceed to payment". The contract is formed and enters into force upon completion of payment. A copy of the contract is sent to the Buyer's email address. This contract consists of 13 articles.
+
 
 
 

@@ -10,6 +10,7 @@ slug: on-bilgilendirme
 ---
 
 
+
 Bu form, Mesafeli Sözleşmeler Yönetmeliği'nin 5. maddesi uyarınca, siparişiniz kesinleşmeden önce sizi bilgilendirmek için hazırlanmıştır. Ödeme yapmadan önce lütfen okuyun.
 
 ## 1. Satıcı bilgileri
@@ -54,7 +55,7 @@ Yenileme fiyatları her yıl TÜFE/ÜFE oranları dikkate alınarak güncelleneb
 
 ## 4. Ödeme
 
-Ödeme, iyzico ödeme altyapısı üzerinden banka kartı veya kredi kartı ile yapılır. Taksit seçenekleri iyzico ödeme sayfasında kartınıza göre gösterilir. Kart bilgileriniz Lanista'ya iletilmez ve saklanmaz.
+Ödeme, iyzico ödeme altyapısı üzerinden banka kartı veya kredi kartı ile yapılır. Taksit seçenekleri iyzico ödeme sayfasında kartınıza göre gösterilir. Kart numaranız Lanista'ya iletilmez ve Lanista tarafından saklanmaz. Ödeme sayfasında kartınızı kaydetmeyi seçerseniz kart iyzico'da saklanır; biz yalnız kartın son dört hanesini ve banka adını görürüz.
 
 Ödemeden sonra Lanista adınıza e-Arşiv fatura düzenler ve e-posta adresinize gönderir.
 
@@ -69,8 +70,9 @@ Yenileme fiyatları her yıl TÜFE/ÜFE oranları dikkate alınarak güncelleneb
 ## 6. Sözleşmenin süresi ve yenileme
 
 - Paket bir yıllık belirli süreli bir sözleşmedir. Süre, hesabınızın kullanıma açıldığı gün başlar.
-- **Paket kendiliğinden yenilenmez.** Kartınız saklanmaz, otomatik çekim yapılmaz.
-- Süre bitmeden size hatırlatma yaparız. Devam etmek isterseniz yenileme bedelini yeniden ödersiniz.
+- **Kendi sunucunuzda kurulum paketleri kendiliğinden yenilenmez.** Süre bitmeden size hatırlatma yaparız. Devam etmek isterseniz yenileme bedelini yeniden ödersiniz.
+- **Bulut planlarında otomatik yenileme yalnız onayınızla çalışır.** İlk planı alırken planın her yıl kayıtlı kartınızdan yenilenmesini ayrı bir kutuyla onaylarsınız. Yenileme tutarını çekimden en az 7 gün önce e-postayla bildiririz. Otomatik yenilemeyi uygulamadaki Abonelik sayfasından istediğiniz zaman, ücretsiz kapatabilir ya da kartınızı silebilirsiniz. Yenileme çekimi tek çekimdir, taksit uygulanmaz.
+- Bulut planlarında süre bitiminden sonra 14 gün ek süre tanınır; ödeme yapılmazsa hesap salt okunur hale gelir.
 - Asgari yükümlülük süresi yoktur. Süre sonunda yenilemek zorunda değilsiniz.
 
 ## 7. Cayma hakkı
@@ -116,6 +118,7 @@ Kullanım süresi boyunca bakım, güncelleme ve telefon/WhatsApp desteği veril
 Bu form ve Mesafeli Satış Sözleşmesi, ödemeden sonra e-posta adresinize PDF olarak gönderilir. Metinlerin güncel hali sitemizde de yayımlanır.
 
 Bu formu okuduğunuzu ve onayladığınızı onay sayfasındaki kutuyu işaretleyerek beyan edersiniz. Onay kaydınız (tarih, saat ve metin sürümü) Lanista tarafından saklanır.
+
 
 
 

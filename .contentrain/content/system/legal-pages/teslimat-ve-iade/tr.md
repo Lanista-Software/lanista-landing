@@ -10,6 +10,7 @@ slug: teslimat-ve-iade
 ---
 
 
+
 Bu sayfa, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista") tarafından lanista.com.tr üzerinden satılan yazılım paketlerinin nasıl teslim edildiğini, siparişin nasıl iptal edildiğini ve paranın nasıl iade edildiğini anlatır. Ayrıntılar Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi'nde yer alır.
 
 ## 1. Ne satıyoruz?
@@ -76,9 +77,8 @@ Bildirimde adınızı veya unvanınızı, sipariş tarihini ve ürün adını ya
 
 ## 7. Yenileme
 
-- **Paketler kendiliğinden yenilenmez.** Kartınız saklanmaz ve otomatik çekim yapılmaz.
-- Kullanım süreniz bitmeden önce size hatırlatma yaparız.
-- Devam etmek isterseniz yenileme bedelini yeniden ödersiniz. Yenileme de yeni bir siparişle, aynı onay ve ödeme adımlarıyla yapılır.
+- **Kendi sunucunuzda kurulum paketleri kendiliğinden yenilenmez.** Kullanım süreniz bitmeden önce size hatırlatma yaparız. Devam etmek isterseniz yenileme bedelini yeniden ödersiniz; yenileme yeni bir siparişle, aynı onay ve ödeme adımlarıyla yapılır.
+- **Bulut planları, onay verdiyseniz her yıl kayıtlı kartınızdan yenilenir.** Tutarı çekimden en az 7 gün önce e-postayla bildiririz. Otomatik yenilemeyi uygulamadaki Abonelik sayfasından istediğiniz zaman kapatabilir ya da kartınızı silebilirsiniz; kapatırsanız süre bitmeden hatırlatırız. Çekim alınamazsa 1, 3 ve 7 gün sonra yeniden denenir ve size haber verilir.
 - Yenileme fiyatları her yıl TÜFE/ÜFE oranları dikkate alınarak güncellenebilir. Güncel fiyat ödemeden önce size bildirilir.
 - Yenileme yapmazsanız hesabınızın kullanımı süre sonunda durur. Süre bitmeden verilerinizin dışa aktarılmasını isteyebilirsiniz.
 
@@ -89,6 +89,7 @@ Uygulamada bir hata görürseniz bize telefonla, WhatsApp'tan veya e-posta ile u
 ## 9. Şikâyet ve uyuşmazlık
 
 Şikâyetlerinizi info@lanista.com.tr adresine iletebilirsiniz. Tüketiciyseniz, Ticaret Bakanlığınca her yıl belirlenen parasal sınırlar içinde Tüketici Hakem Heyeti'ne, bu sınırların üzerinde Tüketici Mahkemesi'ne başvurabilirsiniz.
+
 
 
 

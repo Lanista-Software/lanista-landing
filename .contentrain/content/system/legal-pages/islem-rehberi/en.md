@@ -10,6 +10,7 @@ slug: islem-rehberi
 ---
 
 
+
 In accordance with Article 7 of the Elektronik Ticarette Hizmet Sağlayıcı ve Aracı Hizmet Sağlayıcılar Hakkında Yönetmelik (Regulation on Service Providers and Intermediary Service Providers in Electronic Commerce), this guide explains step by step how to place an order on lanista.com.tr. Seller: LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista").
 
 ## 1. Ordering steps
@@ -40,7 +41,7 @@ Your approval is recorded together with the date, time and document version.
 
 ### Step 3 – Pay with iyzico
 
-You are redirected to iyzico's secure payment page, where you enter your card details. Instalment options are shown on this page according to your card. Your card details never reach Lanista and are not stored.
+You are redirected to iyzico's secure payment page, where you enter your card details. Instalment options are shown on this page according to your card. Your card number never reaches Lanista and is not stored by Lanista.
 
 ### Step 4 – Receive the confirmation email
 
@@ -75,7 +76,9 @@ The contract language is Turkish.
 
 ## 4. How renewal works
 
-Plans do not renew automatically. Your card is not stored and no automatic charges are made. We remind you before your term ends. If you want to continue, you buy the renewal plan by following the steps above.
+**Self-hosted installation plans** do not renew automatically. We remind you before your term ends. If you want to continue, you buy the renewal plan by following the steps above.
+
+For **cloud plans** (annual plans bought inside the app), you agree to automatic renewal through a separate checkbox when buying your first plan, and your card is stored by iyzico. The plan renews every year at the end of the term from your saved card; we email you the amount 7 days before. You can turn off automatic renewal and delete your saved card at any time on the Subscription page in the app.
 
 ## 5. Cancellation and refunds
 
@@ -98,6 +101,7 @@ Our legal name, address, MERSİS number and other contact details are listed on 
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
+
 
 
 

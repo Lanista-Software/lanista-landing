@@ -10,6 +10,7 @@ slug: islem-rehberi
 ---
 
 
+
 Bu rehber, Elektronik Ticarette Hizmet Sağlayıcı ve Aracı Hizmet Sağlayıcılar Hakkında Yönetmelik md.7 uyarınca, lanista.com.tr üzerinden nasıl sipariş verebileceğinizi adım adım anlatır. Satıcı: LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista").
 
 ## 1. Sipariş adımları
@@ -40,7 +41,7 @@ Onayınız; tarih, saat ve metin sürümüyle birlikte kaydedilir.
 
 ### Adım 3 – iyzico ile ödeyin
 
-iyzico'nun güvenli ödeme sayfasına yönlendirilirsiniz. Kart bilgilerinizi bu sayfaya girersiniz. Taksit seçenekleri kartınıza göre bu sayfada gösterilir. Kart bilgileriniz Lanista'ya ulaşmaz ve saklanmaz.
+iyzico'nun güvenli ödeme sayfasına yönlendirilirsiniz. Kart bilgilerinizi bu sayfaya girersiniz. Taksit seçenekleri kartınıza göre bu sayfada gösterilir. Kart numaranız Lanista'ya ulaşmaz ve Lanista tarafından saklanmaz.
 
 ### Adım 4 – Teyit e-postasını alın
 
@@ -75,7 +76,9 @@ Sözleşme dili Türkçedir.
 
 ## 4. Yenileme nasıl yapılır?
 
-Paketler kendiliğinden yenilenmez. Kartınız saklanmaz, otomatik çekim yapılmaz. Süreniz bitmeden size hatırlatma yaparız. Devam etmek isterseniz yukarıdaki adımları izleyerek yenileme paketini satın alırsınız.
+**Kendi sunucunuzda kurulum paketleri** kendiliğinden yenilenmez. Süreniz bitmeden size hatırlatma yaparız. Devam etmek isterseniz yukarıdaki adımları izleyerek yenileme paketini satın alırsınız.
+
+**Bulut planlarında** (uygulama içinden satın alınan yıllık planlar) ilk planı alırken otomatik yenilemeyi ayrı bir kutuyla onaylarsınız ve kartınız iyzico'da saklanır. Plan her yıl dönem sonunda kayıtlı kartınızdan yenilenir; tutarı 7 gün önce e-postayla bildiririz. Otomatik yenilemeyi ve kayıtlı kartınızı uygulamadaki Abonelik sayfasından istediğiniz zaman kapatabilir ya da silebilirsiniz.
 
 ## 5. İptal ve iade
 
@@ -98,6 +101,7 @@ Unvan, adres, MERSİS numarası ve diğer iletişim bilgilerimiz İletişim sayf
 - Telefon: {{telefon}}
 - E-posta: info@lanista.com.tr
 - Meslek odası: Van Ticaret ve Sanayi Odası (https://www.vantso.org.tr/)
+
 
 
 

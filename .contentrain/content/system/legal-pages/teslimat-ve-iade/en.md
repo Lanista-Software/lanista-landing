@@ -10,6 +10,7 @@ slug: teslimat-ve-iade
 ---
 
 
+
 This page explains how the software plans sold by LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista") on lanista.com.tr are delivered, how an order can be cancelled and how money is refunded. Details are set out in the Ön Bilgilendirme Formu (Pre-Contractual Information Form) and the Mesafeli Satış Sözleşmesi (Distance Sales Contract).
 
 ## 1. What do we sell?
@@ -76,9 +77,8 @@ It is sufficient to state your name or company name, the order date and the prod
 
 ## 7. Renewal
 
-- **Plans do not renew automatically.** Your card is not stored and no automatic charges are made.
-- We remind you before your term of use ends.
-- If you want to continue, you pay the renewal fee again. Renewal is also made with a new order, using the same approval and payment steps.
+- **Self-hosted installation plans do not renew automatically.** We remind you before your term of use ends. If you want to continue, you pay the renewal fee again; renewal is made with a new order, using the same approval and payment steps.
+- **Cloud plans renew every year from your saved card if you have given consent.** We email you the amount at least 7 days before the charge. You can turn off automatic renewal or delete your card at any time on the Subscription page in the app; if you turn it off, we remind you before your term ends. If the charge fails, it is retried after 1, 3 and 7 days and you are notified.
 - Renewal prices may be updated each year taking into account TÜFE/ÜFE (consumer and producer price index) rates. The current price is communicated to you before payment.
 - If you do not renew, use of your account stops at the end of the term. You can request an export of your data before the term ends.
 
@@ -89,6 +89,7 @@ If you see an error in the app, contact us by phone, WhatsApp or email. We fix e
 ## 9. Complaints and disputes
 
 You can send your complaints to info@lanista.com.tr. If you are a consumer, you can apply to the Tüketici Hakem Heyeti (Consumer Arbitration Committee) within the monetary limits set each year by the Ticaret Bakanlığı (Ministry of Trade), and to the Tüketici Mahkemesi (Consumer Court) above these limits.
+
 
 
 

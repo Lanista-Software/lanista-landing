@@ -10,6 +10,7 @@ slug: hakkimizda
 ---
 
 
+
 Lanista is a software company based in Van Teknokent (Van Technopark). We have been building software since 2019. Today, the core of our business is ready-made business apps for small and local businesses. We sell them at clear, fixed prices, and we handle the setup for you.
 
 Our registered legal name is LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ.
@@ -37,7 +38,7 @@ Many small businesses still run on a paper ledger or an Excel sheet. It gets har
 - Plans and prices are listed on the product page, VAT included.
 - SMS packs are sold separately.
 
-Plans do not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.
+Cloud plans renew every year from your saved card with your consent; we tell you the amount 7 days before, and you can turn it off at any time. For self-hosted installations, we remind you before your term ends.
 
 **Lanista Tyre Hotel** (on sale) — Stored tyres, QR labels and rack tracking.
 
@@ -84,7 +85,7 @@ We design, build and set up our products ourselves. When you call us, you don't 
 
 **Transparent pricing.** Our prices are listed on the website. There are no surprise fees. If something is sold separately, such as SMS, we say so clearly.
 
-**No automatic renewal.** We do not store your card and never charge you without notice. We remind you before your term ends; whether to continue is your decision.
+**No charges without notice.** We do not store your card number. Automatic renewal only works on cloud plans you have agreed to; we tell you the amount 7 days before, and you can turn it off at any time. Whether to continue is your decision.
 
 **Simple products.** We build screens simple enough for a shopkeeper to use every day. We do not add features nobody needs.
 
@@ -104,6 +105,7 @@ We design, build and set up our products ourselves. When you call us, you don't 
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
+
 
 
 

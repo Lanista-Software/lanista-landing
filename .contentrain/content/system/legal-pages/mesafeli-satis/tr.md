@@ -10,6 +10,7 @@ slug: mesafeli-satis
 ---
 
 
+
 Bu sözleşme, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği'ne uygun olarak hazırlanmıştır. Sözleşme, Alıcı'nın lanista.com.tr üzerinden verdiği sipariş ile kurulur.
 
 ## Madde 1 – Taraflar
@@ -59,11 +60,13 @@ Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "
 
 ## Madde 4 – Ödeme
 
-4.1. Ödeme, iyzico ödeme altyapısı üzerinden banka kartı veya kredi kartı ile yapılır. Kart bilgileri Lanista'ya iletilmez ve Lanista tarafından saklanmaz.
+4.1. Ödeme, iyzico ödeme altyapısı üzerinden banka kartı veya kredi kartı ile yapılır. Kart numarası Lanista'ya iletilmez ve Lanista tarafından saklanmaz. Alıcı ödeme sayfasında kartını kaydetmeyi seçerse kart iyzico nezdinde saklanır; Lanista yalnız iyzico'nun verdiği kart anahtarını, kartın son dört hanesini ve banka adını tutar.
 
 4.2. Taksit seçenekleri, iyzico ödeme sayfasında Alıcı'nın kartına göre gösterilir. Taksitli ödemede bankanın uyguladığı koşullar geçerlidir.
 
 4.3. Ödeme tamamlanınca Alıcı'ya e-posta ile sipariş teyidi gönderilir. Bu sözleşme ve Ön Bilgilendirme Formu PDF olarak e-postaya eklenir.
+
+4.4. Kayıtlı karttan yapılan çekimler, Madde 7.3'teki otomatik yenileme dahil, tek çekimdir; taksit uygulanmaz.
 
 4.4. Lanista, ödemeden sonra Alıcı adına e-Arşiv fatura düzenler ve Alıcı'nın e-posta adresine gönderir.
 
@@ -102,13 +105,17 @@ için cayma hakkı kullanılamaz.
 
 7.1. Paketler bir yıllık belirli süreli sözleşmelerdir.
 
-7.2. **Paketler kendiliğinden yenilenmez.** Lanista Alıcı'nın kartını saklamaz ve otomatik çekim yapmaz.
+7.2. **Kendi sunucusunda kurulum paketleri kendiliğinden yenilenmez.** Lanista, kullanım süresi bitmeden önce Alıcı'ya e-posta, SMS veya telefonla hatırlatma yapar. Devam etmek isteyen Alıcı yenileme bedelini ödeyerek yeni bir sipariş verir.
 
-7.3. Lanista, kullanım süresi bitmeden önce Alıcı'ya e-posta, SMS veya telefonla hatırlatma yapar. Devam etmek isteyen Alıcı yenileme bedelini yeniden ödeyerek yeni bir sipariş verir.
+7.3. **Bulut planlarında otomatik yenileme.** Uygulama içinden satın alınan yıllık bulut planlarında Alıcı, ilk planı satın alırken planın her yıl kayıtlı kartından otomatik yenilenmesini ayrı bir onay kutusuyla açıkça kabul eder. Onayın tarihi, saati ve onayı veren kullanıcı kaydedilir.
 
-7.4. "Kurulum + 1 yıl" paketini alan Alıcı, ikinci yıldan itibaren "Yıllık yenileme" fiyatıyla devam edebilir. "Yıllık Paket"i alan Alıcı, aynı paketin güncel fiyatıyla devam eder.
+- a) Yenileme tutarı, çekimden en az 7 gün önce Alıcı'ya e-postayla bildirilir. Bir indirim ya da kampanya süresi bu yenilemede bitiyorsa bildirimde yeni tutar yazılır.
+- b) Tutar, dönem sonunda kayıtlı karttan alınır. Çekim başarısız olursa dönem sonundan sonraki 1., 3. ve 7. günlerde yeniden denenir ve Alıcı'ya her seferinde e-postayla haber verilir.
+- c) Alıcı otomatik yenilemeyi uygulamadaki Abonelik sayfasından istediği zaman, gerekçe göstermeden ve ücretsiz kapatabilir; kayıtlı kartını da aynı yerden silebilir. Kart silinince otomatik yenileme kapanır. Çekimden önce kapatılırsa o dönem için çekim yapılmaz ve Madde 7.2'deki hatırlatma uygulanır.
 
-7.5. Süre bitip yenileme yapılmazsa hesap salt okunur hale getirilebilir veya askıya alınabilir. Alıcı süre bitiminden önce verilerinin dışa aktarılmasını isteyebilir.
+7.4. Yenilemede planın yenileme günündeki güncel fiyatı uygulanır (Madde 3.4).
+
+7.5. Süre bitip yenileme bedeli ödenmezse hesap salt okunur hale getirilebilir veya askıya alınabilir. Bulut planlarında süre bitiminden sonra 14 gün ek süre tanınır; bu sürede ödeme yapılmazsa hesap salt okunur hale gelir. Alıcı süre bitiminden önce verilerinin dışa aktarılmasını isteyebilir.
 
 ## Madde 8 – Lanista'nın yükümlülükleri
 
@@ -149,6 +156,7 @@ Taraflar arasındaki yazışmalarda e-posta ve Lanista'nın sistem kayıtları (
 ## Madde 13 – Yürürlük
 
 Alıcı, onay sayfasında Ön Bilgilendirme Formu'nu ve bu sözleşmeyi okuduğunu ayrı onay kutularıyla onaylar ve "Onayla ve ödemeye geç" düğmesine basar. Sözleşme, ödemenin tamamlanmasıyla kurulur ve yürürlüğe girer. Sözleşmenin bir örneği Alıcı'nın e-posta adresine gönderilir. Bu sözleşme 13 maddeden oluşur.
+
 
 
 

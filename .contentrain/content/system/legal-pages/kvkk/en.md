@@ -4,10 +4,11 @@ description: Why and on what legal basis we process personal data under KVKK (La
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: kvkk
 ---
+
 
 This notice has been prepared in accordance with Article 10 of 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK, Personal Data Protection Law No. 6698) and the Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ (Communiqué on the Procedures and Principles for Fulfilling the Obligation to Inform). It explains for what purposes, on what legal grounds and with whom we process your personal data.
 
@@ -38,11 +39,11 @@ We obtain your separate, optional consent before sending commercial electronic m
 
 ### 2.3. Sales, payment and invoicing
 
-- **Data:** Full name or company name, T.C. identity number (Turkish national ID number) or tax number, tax office, address, phone number, email address, order details, payment result, approval records (date, time, document version), billing details.
+- **Data:** Full name or company name, T.C. identity number (Turkish national ID number) or tax number, tax office, address, phone number, email address, order details, payment result, approval records (date, time, document version), automatic renewal consent (date, consenting user, IP address), saved card summary (iyzico card key, last four digits, card type, bank name), billing details.
 - **Purpose:** Taking the order, forming and performing the contract, carrying out the setup, issuing invoices, sending renewal reminders, providing support, meeting legal retention obligations and protecting our rights in any dispute.
 - **Legal basis:** Formation and performance of a contract (Art. 5/2-c), compliance with our legal obligations (Art. 5/2-ç; tax and commercial legislation), and the establishment, exercise or protection of a right (Art. 5/2-e).
 
-Your card details are not passed to Lanista. Payments are processed by iyzico, which processes card data under its own responsibility.
+Your card number is not passed to Lanista. Payments are processed by iyzico, which processes card data, including saved cards, under its own responsibility.
 
 ### 2.4. App account (the business that is our customer)
 
@@ -134,5 +135,6 @@ You can submit your application, in accordance with the Veri Sorumlusuna Başvur
 In your application, clearly state your full name, T.C. identity number (or, if you are a foreign national, your nationality and passport number), your address for notifications, your email address and phone number if any, and your request.
 
 We will conclude your application free of charge within **30 days** at the latest. If the process involves an additional cost, the fee schedule set by the Board may apply. If your application is rejected or you find our response insufficient, you can file a complaint with the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board).
+
 
 

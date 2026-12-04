@@ -4,10 +4,11 @@ description: 6698 sayılı KVKK kapsamında kişisel verilerin hangi amaçla, ha
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: kvkk
 ---
+
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") md.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca hazırlanmıştır. Kişisel verilerinizi hangi amaçla, hangi hukuki sebeple ve kimlerle paylaşarak işlediğimizi anlatır.
 
@@ -38,11 +39,11 @@ Ticari elektronik ileti (kampanya, tanıtım) göndermek için ayrıca, isteğe 
 
 ### 2.3. Satış, ödeme ve fatura
 
-- **Veriler:** Ad-soyad veya unvan, T.C. kimlik numarası veya vergi numarası, vergi dairesi, adres, telefon, e-posta, sipariş bilgileri, ödeme sonucu, onay kayıtları (tarih, saat, metin sürümü), fatura bilgileri.
+- **Veriler:** Ad-soyad veya unvan, T.C. kimlik numarası veya vergi numarası, vergi dairesi, adres, telefon, e-posta, sipariş bilgileri, ödeme sonucu, onay kayıtları (tarih, saat, metin sürümü), otomatik yenileme onayı (tarih, onayı veren kullanıcı, IP adresi), kayıtlı kartın özeti (iyzico kart anahtarı, son dört hane, kart tipi, banka adı), fatura bilgileri.
 - **Amaç:** Siparişi almak, sözleşmeyi kurmak ve ifa etmek, kurulumu yapmak, fatura düzenlemek, yenileme hatırlatması yapmak, destek vermek, yasal saklama yükümlülüklerini yerine getirmek, olası uyuşmazlıklarda hakkımızı korumak.
 - **Hukuki sebep:** Sözleşmenin kurulması ve ifası (md.5/2-c), hukuki yükümlülüğümüzü yerine getirmek (md.5/2-ç; vergi ve ticaret mevzuatı), bir hakkın tesisi, kullanılması veya korunması (md.5/2-e).
 
-Kart bilgileriniz Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart verilerini kendi sorumluluğunda işler.
+Kart numaranız Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart verilerini, kaydedilen kartlar dahil, kendi sorumluluğunda işler.
 
 ### 2.4. Uygulama hesabı (müşterimiz olan işletme)
 
@@ -134,5 +135,6 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 

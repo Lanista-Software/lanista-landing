@@ -4,10 +4,11 @@ description: Lanista sitesinde ve uygulamalarında hangi bilgileri topladığım
 group: legal
 order: 5
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: gizlilik
 ---
+
 
 Bu politika, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista", "biz") olarak lanista.com.tr sitesinde ve uygulamalarımızda gizliliğinizi nasıl koruduğumuzu sade bir dille anlatır. Hukuki ayrıntılar KVKK Aydınlatma Metni'nde, çerezlerle ilgili ayrıntılar Çerez Politikası'nda yer alır.
 
@@ -15,7 +16,7 @@ Bu politika, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista
 
 - Yalnız işimiz için gereken veriyi toplarız.
 - Verinizi satmayız, kiralamayız.
-- Kart bilgilerinizi görmeyiz ve saklamayız. Ödemeyi iyzico alır.
+- Kart numaranızı görmeyiz ve saklamayız. Ödemeyi iyzico alır; kartınızı kaydederseniz kart iyzico'da saklanır.
 - Analitik çerezler, siz onay vermeden çalışmaz.
 - Uygulamaya girdiğiniz müşteri bilgileri sizindir. Biz yalnız sizin adınıza saklarız.
 - Verilerinizi görmek, düzeltmek veya sildirmek için info@lanista.com.tr adresine yazabilirsiniz.
@@ -28,7 +29,7 @@ Bu politika, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista
 
 **Sitede gezinirken oluşanlar.** Yalnız onay verirseniz Google Analytics ile hangi sayfaları ziyaret ettiğiniz, cihaz ve tarayıcı bilginiz gibi istatistikler toplanır.
 
-**Ödeme bilgileri.** Kart bilgilerinizi iyzico'nun ödeme sayfasına girersiniz. Bu bilgiler bize ulaşmaz. Biz yalnız ödemenin başarılı olup olmadığını ve tutarı görürüz.
+**Ödeme bilgileri.** Kart bilgilerinizi iyzico'nun ödeme sayfasına girersiniz. Bu bilgiler bize ulaşmaz. Biz yalnız ödemenin başarılı olup olmadığını ve tutarı görürüz. Bulut planında kartınızı otomatik yenileme için kaydederseniz, iyzico'nun verdiği kart anahtarını, kartın son dört hanesini, kart tipini ve banka adını; otomatik yenileme onayınızın tarihini ve onayı veren kullanıcıyı saklarız.
 
 ## 2. Bu bilgileri ne için kullanıyoruz?
 
@@ -105,5 +106,6 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Telefon: {{telefon}}
 E-posta: info@lanista.com.tr
+
 
 
