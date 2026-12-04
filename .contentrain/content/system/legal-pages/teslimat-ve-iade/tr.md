@@ -4,10 +4,11 @@ description: Dijital teslimat ve kurulum, sipariş iptali, cayma hakkı ve para 
 group: legal
 order: 3
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: teslimat-ve-iade
 ---
+
 
 Bu sayfa, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista") tarafından lanista.com.tr üzerinden satılan yazılım paketlerinin nasıl teslim edildiğini, siparişin nasıl iptal edildiğini ve paranın nasıl iade edildiğini anlatır. Ayrıntılar Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi'nde yer alır.
 
@@ -15,14 +16,7 @@ Bu sayfa, LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista") 
 
 Lanista, küçük ve yerel işletmeler için bulut tabanlı iş uygulamaları satar. Ürünlerimiz ve satış durumları ürün sayfalarında (lanista.com.tr/urunler/) gösterilir. "Erken erişim", "Yakında" ya da "Planlı" olarak gösterilen ürünler henüz satışta değildir. Bu ürünler için ödeme alınmaz; yalnız başvuru ya da bekleme listesi kaydı yapılır. Ürün satışa açıldığında bekleme listesindekilere haber verilir.
 
-Satıştaki paketler (KDV hariç, %20 KDV eklenir):
-
-| Paket | Fiyat | Kapsam |
-|---|---|---|
-| Yıllık Paket | 15.000 TL / yıl | Kurulum, müşteri listesinin aktarımı, bir yıl kullanım, bakım, güncelleme ve destek |
-| Kurulum + 1 yıl kullanım | 25.000 TL | Kurulum, müşteri listesinin aktarımı, ilk yıl kullanım, bakım, güncelleme ve destek |
-| Yıllık yenileme | 7.500 TL / yıl | "Kurulum + 1 yıl" sonrası, ikinci yıldan itibaren bir yıl daha kullanım, bakım ve destek |
-| SMS paketi | Talep üzerine | Vadesi geçen alacak için hatırlatma SMS'leri |
+Satıştaki paketler, kapsamları ve fiyatları ilgili ürün sayfasının "Paketler" bölümünde KDV dahil olarak yazılıdır. SMS paketlerinin fiyatları da aynı yerde gösterilir.
 
 ## 2. Teslimat nasıl yapılır?
 
@@ -95,5 +89,6 @@ Uygulamada bir hata görürseniz bize telefonla, WhatsApp'tan veya e-posta ile u
 ## 9. Şikâyet ve uyuşmazlık
 
 Şikâyetlerinizi info@lanista.com.tr adresine iletebilirsiniz. Tüketiciyseniz, Ticaret Bakanlığınca her yıl belirlenen parasal sınırlar içinde Tüketici Hakem Heyeti'ne, bu sınırların üzerinde Tüketici Mahkemesi'ne başvurabilirsiniz.
+
 
 

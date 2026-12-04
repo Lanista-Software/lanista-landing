@@ -4,10 +4,11 @@ description: How digital delivery and setup work, and how and when orders are ca
 group: legal
 order: 3
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: teslimat-ve-iade
 ---
+
 
 This page explains how the software plans sold by LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista") on lanista.com.tr are delivered, how an order can be cancelled and how money is refunded. Details are set out in the Ön Bilgilendirme Formu (Pre-Contractual Information Form) and the Mesafeli Satış Sözleşmesi (Distance Sales Contract).
 
@@ -15,14 +16,7 @@ This page explains how the software plans sold by LANİSTA YAZILIM SANAYİ VE T�
 
 Lanista sells cloud-based business apps for small and local businesses. Our products and their sales status are shown on the product pages (lanista.com.tr/en/products/). Products shown as "Early access", "Coming soon" or "Planned" are not on sale yet. No payment is taken for these products; only an application or waiting list registration is made. People on the waiting list are notified when a product goes on sale.
 
-Plans on sale (excluding VAT; 20% VAT is added):
-
-| Plan | Price | Includes |
-|---|---|---|
-| Annual Plan | TRY 15,000 / year | Setup, customer list import, one year of use, maintenance, updates and support |
-| Setup + 1 year of use | TRY 25,000 | Setup, customer list import, first year of use, maintenance, updates and support |
-| Annual renewal | TRY 7,500 / year | After "Setup + 1 year", one more year of use, maintenance and support from the second year onwards |
-| SMS pack | On request | Reminder SMS messages for overdue receivables |
+The plans on sale, what they include and their prices are listed, VAT included, in the "Plans" section of each product page. SMS pack prices are shown there too.
 
 ## 2. How is delivery made?
 
@@ -95,5 +89,6 @@ If you see an error in the app, contact us by phone, WhatsApp or email. We fix e
 ## 9. Complaints and disputes
 
 You can send your complaints to info@lanista.com.tr. If you are a consumer, you can apply to the Tüketici Hakem Heyeti (Consumer Arbitration Committee) within the monetary limits set each year by the Ticaret Bakanlığı (Ministry of Trade), and to the Tüketici Mahkemesi (Consumer Court) above these limits.
+
 
 

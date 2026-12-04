@@ -4,10 +4,11 @@ description: Ordering steps, correcting input errors, how the contract is stored
 group: legal
 order: 7
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: islem-rehberi
 ---
+
 
 In accordance with Article 7 of the Elektronik Ticarette Hizmet Sağlayıcı ve Aracı Hizmet Sağlayıcılar Hakkında Yönetmelik (Regulation on Service Providers and Intermediary Service Providers in Electronic Commerce), this guide explains step by step how to place an order on lanista.com.tr. Seller: LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista").
 
@@ -15,7 +16,7 @@ In accordance with Article 7 of the Elektronik Ticarette Hizmet Sağlayıcı ve 
 
 ### Step 1 – Choose the product and plan
 
-On the product page you can see the plans, what they include and their prices. Prices are shown excluding VAT and marked "+ VAT". Click the "Buy" button under the plan you want to purchase.
+On the product page you can see the plans, what they include and their prices. Prices are shown VAT included. Click the "Buy" button under the plan you want to purchase.
 
 Only products that are on sale can be purchased. No payment is taken for products shown as "Coming soon" or "Pilot"; you can only join the waiting list.
 
@@ -97,5 +98,6 @@ Our legal name, address, MERSİS number and other contact details are listed on 
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
+
 
 

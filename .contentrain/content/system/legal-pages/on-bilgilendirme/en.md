@@ -4,10 +4,11 @@ description: "Information before you order: seller, product features, price and 
 group: legal
 order: 2
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: on-bilgilendirme
 ---
+
 
 This form has been prepared under Article 5 of the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation) to inform you before your order is finalised. Please read it before making a payment.
 
@@ -47,11 +48,7 @@ The SMS pack is not included in the plan and is sold separately.
 - There is no delivery fee. Delivery is digital.
 - If your bank charges interest for instalment payments, it is shown on the iyzico payment page.
 
-Current plan prices (excluding VAT):
-
-- Annual Plan: TRY 15,000 / year
-- Setup + 1 year of use: TRY 25,000; from the second year, annual renewal TRY 7,500 / year
-- SMS pack: Sold separately; price provided on request.
+Current plan prices are listed, VAT included, in the "Plans" section of the product page; SMS pack prices are there too.
 
 Renewal prices may be updated each year taking into account TÜFE/ÜFE (consumer and producer price index) rates. The price for the term you have paid for does not change.
 
@@ -119,5 +116,6 @@ You can send your complaints to info@lanista.com.tr. If you are a consumer, you 
 This form and the Mesafeli Satış Sözleşmesi (Distance Sales Contract) are sent to your email address as PDFs after payment. The current versions of the documents are also published on our website.
 
 You declare that you have read and approved this form by ticking the box on the confirmation page. Your approval record (date, time and document version) is kept by Lanista.
+
 
 

@@ -4,10 +4,11 @@ description: "Distance sales contract for buying Lanista products online: partie
 group: legal
 order: 1
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: mesafeli-satis
 ---
+
 
 This contract has been prepared in accordance with 6502 sayılı Tüketicinin Korunması Hakkında Kanun (Consumer Protection Law No. 6502) and the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation). The contract is formed by the order the Buyer places on lanista.com.tr.
 
@@ -46,7 +47,7 @@ Lanista takes payment only for products that are on sale. No payment is taken fo
 
 ## Article 3 – Price
 
-3.1. Prices are shown in Turkish lira, excluding VAT, and are marked "+ VAT". The confirmation page shows the price excluding VAT, the 20% VAT amount and the total including VAT separately.
+3.1. Prices are shown in Turkish lira, VAT included. The confirmation page shows the price excluding VAT, the 20% VAT amount and the total including VAT separately.
 
 3.2. The total price of the plan that is the subject of this contract is {{tutar}}, taxes included. Since delivery is digital, no separate delivery fee is charged.
 
@@ -54,7 +55,7 @@ Lanista takes payment only for products that are on sale. No payment is taken fo
 
 3.4. Renewal prices may be updated each year taking into account TÜFE/ÜFE (consumer and producer price index) rates. The current renewal price is communicated to the Buyer before the renewal payment. If the Buyer does not accept the new price, the Buyer is under no obligation to renew.
 
-3.5. The SMS pack is not included in the plan and is sold separately. The price of the SMS pack is provided on request, and it is purchased with a separate order.
+3.5. The SMS pack is not included in the plan and is sold separately. SMS pack prices are listed on the product page; the SMS pack is purchased with a separate order.
 
 ## Article 4 – Payment
 
@@ -146,5 +147,6 @@ In correspondence between the parties, email and Lanista's system records (appro
 ## Article 13 – Entry into force
 
 On the confirmation page, the Buyer confirms with separate checkboxes that they have read the Pre-Contractual Information Form and this contract, and clicks "Confirm and proceed to payment". The contract is formed and enters into force upon completion of payment. A copy of the contract is sent to the Buyer's email address. This contract consists of 13 articles.
+
 
 

@@ -4,10 +4,11 @@ description: "Lanista ürünlerinin internetten satışına ilişkin mesafeli sa
 group: legal
 order: 1
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: mesafeli-satis
 ---
+
 
 Bu sözleşme, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği'ne uygun olarak hazırlanmıştır. Sözleşme, Alıcı'nın lanista.com.tr üzerinden verdiği sipariş ile kurulur.
 
@@ -46,7 +47,7 @@ Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "
 
 ## Madde 3 – Fiyat
 
-3.1. Fiyatlar Türk lirası olarak, KDV hariç gösterilir ve "+ KDV" ibaresi taşır. Onay sayfasında KDV hariç fiyat, %20 KDV tutarı ve KDV dahil toplam ayrı ayrı yazılır.
+3.1. Fiyatlar Türk lirası olarak, KDV dahil gösterilir. Onay sayfasında KDV hariç fiyat, %20 KDV tutarı ve KDV dahil toplam ayrı ayrı yazılır.
 
 3.2. Bu sözleşmenin konusu olan paketin toplam bedeli, vergiler dahil {{tutar}} tutarındadır. Dijital teslimat yapıldığı için ayrıca teslim ücreti alınmaz.
 
@@ -54,7 +55,7 @@ Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "
 
 3.4. Yenileme fiyatları her yıl TÜFE/ÜFE oranları dikkate alınarak güncellenebilir. Güncel yenileme fiyatı, yenileme ödemesinden önce Alıcı'ya bildirilir. Alıcı yeni fiyatı kabul etmezse yenileme yapmak zorunda değildir.
 
-3.5. SMS paketi pakete dahil değildir ve ayrıca satılır. SMS paketinin fiyatı talep üzerine bildirilir ve ayrı bir sipariş ile satın alınır.
+3.5. SMS paketi pakete dahil değildir ve ayrıca satılır. SMS paketlerinin fiyatları ürün sayfasında yazılıdır; SMS paketi ayrı bir sipariş ile satın alınır.
 
 ## Madde 4 – Ödeme
 
@@ -148,5 +149,6 @@ Taraflar arasındaki yazışmalarda e-posta ve Lanista'nın sistem kayıtları (
 ## Madde 13 – Yürürlük
 
 Alıcı, onay sayfasında Ön Bilgilendirme Formu'nu ve bu sözleşmeyi okuduğunu ayrı onay kutularıyla onaylar ve "Onayla ve ödemeye geç" düğmesine basar. Sözleşme, ödemenin tamamlanmasıyla kurulur ve yürürlüğe girer. Sözleşmenin bir örneği Alıcı'nın e-posta adresine gönderilir. Bu sözleşme 13 maddeden oluşur.
+
 
 

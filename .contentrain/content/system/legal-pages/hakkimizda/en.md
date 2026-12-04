@@ -4,10 +4,11 @@ description: In Van Teknokent since 2019, Lanista Software builds ready-made app
 group: corporate
 order: 1
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: hakkimizda
 ---
+
 
 Lanista is a software company based in Van Teknokent (Van Technopark). We have been building software since 2019. Today, the core of our business is ready-made business apps for small and local businesses. We sell them at clear, fixed prices, and we handle the setup for you.
 
@@ -33,8 +34,7 @@ Many small businesses still run on a paper ledger or an Excel sheet. It gets har
 
 **Lanista Auto Parts** (on sale) — A credit sales and customer account app for auto parts shops and repair-district businesses. A sale is entered in 20–30 seconds. Payments, returns and due dates are tracked. Overdue receivables show up on your phone every morning. If you wish, the system sends reminder SMS messages to your customers. Statements are sent over WhatsApp. A vehicle's history opens with one tap by licence plate.
 
-- Annual Plan: TRY 15,000 + VAT / year
-- Setup + 1 year of use: TRY 25,000 + VAT; from the second year, TRY 7,500 + VAT / year
+- Plans and prices are listed on the product page, VAT included.
 - SMS packs are sold separately.
 
 Plans do not renew automatically. We remind you before your term ends; if you want to continue, you simply pay again.
@@ -104,5 +104,6 @@ We design, build and set up our products ourselves. When you call us, you don't 
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
+
 
 

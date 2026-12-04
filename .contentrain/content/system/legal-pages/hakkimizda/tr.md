@@ -4,10 +4,11 @@ description: "Van Teknokent'te 2019'dan beri: esnafa hazır uygulamalar ve şirk
 group: corporate
 order: 1
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: hakkimizda
 ---
+
 
 Lanista, Van Teknokent'te kurulu bir yazılım şirketidir. 2019'dan beri yazılım üretiyoruz. Bugün işimizin merkezinde, küçük ve yerel işletmeler için geliştirdiğimiz hazır iş uygulamaları var. Bu uygulamaları açık ve sabit fiyatlarla, kurulumu bizden olacak şekilde satıyoruz.
 
@@ -33,8 +34,7 @@ Pek çok esnaf işini hâlâ defterle ya da Excel'le yürütüyor. Kimin ne kada
 
 **Lanista Yedek Parça** (satışta) — Oto yedek parça ve sanayi esnafı için veresiye ve cari takip uygulaması. Satış 20–30 saniyede girilir. Tahsilat, iade ve vade takip edilir. Vadesi geçen alacak her sabah telefonunuza gelir. İsterseniz müşterinize hatırlatma SMS'ini sistem gönderir. Ekstre WhatsApp'tan gönderilir. Plakaya göre geçmiş tek dokunuşla açılır.
 
-- Yıllık Paket: 15.000 TL + KDV / yıl
-- Kurulum + 1 yıl kullanım: 25.000 TL + KDV; ikinci yıldan itibaren 7.500 TL + KDV / yıl
+- Paketler ve fiyatlar ürün sayfasında, KDV dahil yazılıdır.
 - SMS paketi ayrıca satılır.
 
 Paketler kendiliğinden yenilenmez. Süre bitmeden hatırlatırız; devam etmek isterseniz yeniden ödersiniz.
@@ -104,5 +104,6 @@ Lanista Yedek Parça bugün Van'da oto yedek parça işletmelerinde kullanılıy
 - Meslek odası: Van Ticaret ve Sanayi Odası (https://www.vantso.org.tr/)
 - Telefon: {{telefon}}
 - E-posta: info@lanista.com.tr
+
 
 

@@ -4,10 +4,11 @@ description: Sipariş adımları, giriş hatalarının düzeltilmesi, sözleşme
 group: legal
 order: 7
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: islem-rehberi
 ---
+
 
 Bu rehber, Elektronik Ticarette Hizmet Sağlayıcı ve Aracı Hizmet Sağlayıcılar Hakkında Yönetmelik md.7 uyarınca, lanista.com.tr üzerinden nasıl sipariş verebileceğinizi adım adım anlatır. Satıcı: LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ ("Lanista").
 
@@ -15,7 +16,7 @@ Bu rehber, Elektronik Ticarette Hizmet Sağlayıcı ve Aracı Hizmet Sağlayıc�
 
 ### Adım 1 – Ürünü ve paketi seçin
 
-Ürün sayfasında paketleri, kapsamlarını ve fiyatlarını görürsünüz. Fiyatlar KDV hariç yazılır ve "+ KDV" ibaresi taşır. Satın almak istediğiniz paketin altındaki "Satın al" düğmesine basın.
+Ürün sayfasında paketleri, kapsamlarını ve fiyatlarını görürsünüz. Fiyatlar KDV dahil yazılır. Satın almak istediğiniz paketin altındaki "Satın al" düğmesine basın.
 
 Yalnız satışta olan ürünler satın alınabilir. "Yakında" veya "pilot" olarak gösterilen ürünlerde ödeme alınmaz; yalnız bekleme listesine katılabilirsiniz.
 
@@ -97,5 +98,6 @@ Unvan, adres, MERSİS numarası ve diğer iletişim bilgilerimiz İletişim sayf
 - Telefon: {{telefon}}
 - E-posta: info@lanista.com.tr
 - Meslek odası: Van Ticaret ve Sanayi Odası (https://www.vantso.org.tr/)
+
 
 

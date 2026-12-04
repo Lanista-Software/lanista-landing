@@ -4,10 +4,11 @@ description: "Sipariş öncesi bilgilendirme: satıcı, ürünün nitelikleri, f
 group: legal
 order: 2
 show_in_footer: "true"
-last_updated: 2026-11-18
+last_updated: 2026-12-05
 reviewed: "true"
 slug: on-bilgilendirme
 ---
+
 
 Bu form, Mesafeli Sözleşmeler Yönetmeliği'nin 5. maddesi uyarınca, siparişiniz kesinleşmeden önce sizi bilgilendirmek için hazırlanmıştır. Ödeme yapmadan önce lütfen okuyun.
 
@@ -47,11 +48,7 @@ SMS paketi pakete dahil değildir, ayrıca satılır.
 - Teslim ücreti yoktur. Teslimat dijitaldir.
 - Taksitli ödemede bankanızın uyguladığı vade farkı varsa, iyzico ödeme sayfasında gösterilir.
 
-Güncel paket fiyatları (KDV hariç):
-
-- Yıllık Paket: 15.000 TL / yıl
-- Kurulum + 1 yıl kullanım: 25.000 TL; ikinci yıldan itibaren yıllık yenileme 7.500 TL / yıl
-- SMS paketi: Ayrıca satılır, fiyatı talep üzerine bildirilir.
+Güncel paket fiyatları ürün sayfasının "Paketler" bölümünde KDV dahil olarak yazılıdır; SMS paketlerinin fiyatları da aynı yerdedir.
 
 Yenileme fiyatları her yıl TÜFE/ÜFE oranları dikkate alınarak güncellenebilir. Ödediğiniz dönemin fiyatı değişmez.
 
@@ -119,5 +116,6 @@ Kullanım süresi boyunca bakım, güncelleme ve telefon/WhatsApp desteği veril
 Bu form ve Mesafeli Satış Sözleşmesi, ödemeden sonra e-posta adresinize PDF olarak gönderilir. Metinlerin güncel hali sitemizde de yayımlanır.
 
 Bu formu okuduğunuzu ve onayladığınızı onay sayfasındaki kutuyu işaretleyerek beyan edersiniz. Onay kaydınız (tarih, saat ve metin sürümü) Lanista tarafından saklanır.
+
 
 
