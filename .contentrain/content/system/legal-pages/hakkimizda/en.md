@@ -12,6 +12,7 @@ slug: hakkimizda
 
 
 
+
 Lanista is a software company based in Van Teknokent (Van Technopark). We have been building software since 2019. Today, the core of our business is ready-made business apps for small and local businesses. We sell them at clear, fixed prices, and we handle the setup for you.
 
 Our registered legal name is LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ.
@@ -43,7 +44,7 @@ Cloud plans renew every year from your saved card with your consent; we tell you
 
 **Lanista Tyre Hotel** (on sale) — Stored tyres, QR labels and rack tracking.
 
-**Lanista Pre-Accounting** (December 2026) — Customer accounts, cash and bank, income and expenses.
+**Lanista Pre-Accounting** (on sale) — Customer accounts, cash and bank, income and expenses.
 
 **Lanista Auto Service, Car Dealer, Real Estate, Hardware Store and Wholesale** (early access) — Being developed together with selected businesses.
 
@@ -106,6 +107,7 @@ We design, build and set up our products ourselves. When you call us, you don't 
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
+
 
 
 

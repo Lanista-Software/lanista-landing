@@ -12,6 +12,7 @@ slug: hakkimizda
 
 
 
+
 Lanista, Van Teknokent'te kurulu bir yazılım şirketidir. 2019'dan beri yazılım üretiyoruz. Bugün işimizin merkezinde, küçük ve yerel işletmeler için geliştirdiğimiz hazır iş uygulamaları var. Bu uygulamaları açık ve sabit fiyatlarla, kurulumu bizden olacak şekilde satıyoruz.
 
 Resmi unvanımız LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ'dir.
@@ -43,7 +44,7 @@ Bulut planları onayınızla her yıl kayıtlı kartınızdan yenilenir; tutarı
 
 **Lanista Lastik Oteli** (satışta) — Emanet lastik, QR etiket, raf takibi.
 
-**Lanista Ön Muhasebe** (Aralık 2026) — Cari, kasa ve banka, gelir-gider.
+**Lanista Ön Muhasebe** (satışta) — Cari, kasa ve banka, gelir-gider.
 
 **Lanista Oto Servis, Oto Galeri, Emlak, Nalbur ve Toptan Satış** (erken erişim) — Seçili işletmelerle birlikte geliştiriliyor.
 
@@ -106,6 +107,7 @@ Lanista Yedek Parça bugün Van'da oto yedek parça işletmelerinde kullanılıy
 - Meslek odası: Van Ticaret ve Sanayi Odası (https://www.vantso.org.tr/)
 - Telefon: {{telefon}}
 - E-posta: info@lanista.com.tr
+
 
 
 
