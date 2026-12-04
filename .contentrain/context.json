@@ -1,14 +1,14 @@
 {
   "lastOperation": {
     "locale": "tr",
-    "model": "leads",
-    "source": "mcp-studio",
-    "timestamp": "2026-12-02T18:56:02.825Z",
-    "tool": "merge"
+    "model": "plans",
+    "source": "mcp-local",
+    "timestamp": "2026-12-04T21:22:38.159Z",
+    "tool": "contentrain_model_save"
   },
   "stats": {
-    "entries": 282,
-    "lastSync": "2026-12-02T18:56:02.825Z",
+    "entries": 288,
+    "lastSync": "2026-12-04T21:22:38.159Z",
     "locales": [
       "tr",
       "en"
