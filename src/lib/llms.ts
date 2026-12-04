@@ -97,7 +97,7 @@ export function buildLlmsFullTxt(): string {
     const plans = getPlans(p.id).filter(pl => typeof pl.price_try === 'number')
     if (plans.length && p.status === 'live') {
       out.push(`#### ${s('llms.plans')}`)
-      for (const pl of plans) out.push(`- ${pl.name}: ${tl(pl.price_try!)} ${s('plan.plus_vat')} ${s(`plan.billing.${pl.billing}`)}${pl.note ? ` — ${pl.note}` : ''}`)
+      for (const pl of plans) out.push(`- ${pl.name}: ${tl(pl.price_try!)} ${s(`plan.billing.${pl.billing}`)} (${s('plan.vat_included')})${pl.note ? ` — ${pl.note}` : ''}`)
       out.push('')
     }
     if (p.faq?.length) {

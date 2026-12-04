@@ -3,12 +3,11 @@ import type { Plans } from '#contentrain'
 import type { Locale } from '~/lib/i18n'
 import Icon from '~/components/Icon.astro'
 import { t } from '~/lib/i18n'
-import { tl, tlUnit, withVat } from '~/lib/money'
+import { tl, tlUnit } from '~/lib/money'
 
 interface Props { plan: Plans, ctaHref: string, product?: string, locale?: Locale }
 const { plan, ctaHref, product, locale = 'tr' } = Astro.props
 const priced = typeof plan.price_try === 'number'
-const vat = plan.vat_rate ?? 20
 // Contracts and payment live in the product's own backend; the landing only links there.
 const buyHref = plan.checkout_url || ctaHref
 const s = t(locale)
@@ -29,8 +28,8 @@ const validity = plan.credits && plan.validity_months ? s('plan.validity', { mon
     ? (
         <p class="mt-4">
           <span class:list={['font-space font-bold text-heading-text', plan.credits ? 'text-3xl' : 'text-4xl']}>{tl(plan.price_try!)}</span>
-          <span class="ml-1 font-medium text-body-text">{s('plan.plus_vat')} {plan.billing !== 'one_time' && billing}</span>
-          <span class="mt-1 block text-sm text-label-text">{s('plan.incl_vat', { amount: tl(withVat(plan.price_try!, vat)) })} {billing}</span>
+          <span class="ml-1 font-medium text-body-text">{plan.billing !== 'one_time' && billing}</span>
+          <span class="mt-1 block text-sm text-label-text">{s('plan.vat_included')}{plan.billing === 'one_time' && `, ${billing}`}</span>
         </p>
       )
     : <p class="mt-4 font-medium text-body-text">{s('plan.price_on_request')}</p>}

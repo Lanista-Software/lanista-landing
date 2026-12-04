@@ -64,7 +64,7 @@ const offers = priced.map(p => ({
     '@type': 'UnitPriceSpecification',
     'price': p.price_try,
     'priceCurrency': 'TRY',
-    'valueAddedTaxIncluded': false,
+    'valueAddedTaxIncluded': true,
     ...(p.billing === 'yearly' ? { billingDuration: 'P1Y' } : {}),
   },
 }))

@@ -121,7 +121,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [x] Ekran görüntüleri (demo ortamı, telefon çerçevesi) + stok fotoğraflar (sanayi dükkânı, nalbur, büfe)
 - [x] Header'a "Ürünler" → `/urunler/`
 - [x] Footer yeniden: marka cümlesi, Ürünlerimiz (durum etiketli), Hizmetlerimiz, Kurumsal, Yasal (Contentrain'den), çerez tercihleri, şirket kimliği satırı, iyzico logo bandı
-- [x] JSON-LD: SoftwareApplication + Offer (KDV hariç, UnitPriceSpecification), FAQPage, BreadcrumbList
+- [x] JSON-LD: SoftwareApplication + Offer (KDV dahil, UnitPriceSpecification), FAQPage, BreadcrumbList
 
 ## 6. Yerel SEO sayfaları (Van öncelikli)
 - [x] Anahtar kelime araştırması (Fable, Google önerileri): `docs/kararlar-arama-verisi.md` §C — slug'lar, title/meta, doorway kuralları
@@ -214,3 +214,13 @@ Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her
 - [ ] Van spoke sayfaları (yalnız gerçek Van kanıtı olanlar): kullanıcıdan Van referansları bekleniyor
 - [x] GA dahili trafik: sabit IP yok → `?dahili=1` tarayıcı işareti (`traffic_type=internal`, CookieConsent.astro); panelde "Internal Traffic" veri filtresini Etkin yapmak kullanıcıda
 - [ ] Ulusal sayfalarda "Van" başlığa girmez; Van sinyali hub, Google İşletme Profili ve şema ile verilir
+
+## Fiyat güncellemesi (2026-12-05)
+- [x] Tüm fiyatlar KDV dahil: `plans.price_try` KDV dahil, kart "KDV dahil" gösterir, JSON-LD `valueAddedTaxIncluded: true`, llms "KDV dahil"
+- [x] Yeni fiyatlar (kaynak: Lanista projesi `claude/fiyat-kararlari.md`): e-Fatura 2.900 (200 kontör); Ön Muhasebe 6.300 / 9.900; Yedek Parça 8.700 / 12.300; Nalbur 9.900 / 13.500; Oto Servis 10.800 / 14.400; Firebase kurulumu 30.000 + 9.000/yıl
+- [x] Kontör: 10 paket (250, 2.500, 20k, 50k, 100k eklendi), 12 ay geçerli, aylık belge sayıları 12 aya göre; 100.000 üzeri teklifle
+- [x] Eklentiler ve SMS fiyatları ürün sayfalarında (fiyatsız plan satırı)
+- [x] Ürün metinleri kodla doğrulandı: Nalbur'da olmayan özellikler kaldırıldı (şantiye bazında cari/ekstre, teslim imzası, kredi limiti, teklif → satış, torba/ton birimi; çek-senet → Ön Muhasebe eklentisi); Oto Servis'te olmayan km/tarih bakım hatırlatma SMS'i kaldırıldı, ana mesaj plakaya göre servis geçmişi (garanti kontrolü); Ön Muhasebe'de çek-senet ve banka ekstresi yol haritasından özelliklere; Yedek Parça'da SMS bakiyesi özelliklere
+- [x] Kontör ürünü canlı (`live`); SSS'ye 12 ay geçerlilik, Hakkımızda'da Kontör, Ön Muhasebe, Oto Servis, Nalbur "satışta"
+- [x] Yasal metinler: bulut planlarında isteğe bağlı otomatik yenileme ve kart saklama (göç 0036): Mesafeli Satış md. 4.1, 4.4, 7; Ön Bilgilendirme md. 4, 6; Teslimat md. 7; İşlem Rehberi md. 4; Hakkımızda; Gizlilik; KVKK 2.3. Kendi sunucusunda kurulumlar kendiliğinden yenilenmez. Bulut plan notları "her yıl kayıtlı kartınızdan yenilenir"
+- [ ] Turkcell e-Şirket adı/logosu (beklemede) (`company.einvoice_provider`): DBS Gizlilik Sözleşmesi md. 12 gereği yazılı izin gelmeden konmaz

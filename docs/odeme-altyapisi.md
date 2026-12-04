@@ -60,7 +60,7 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 | `name` | string | Paket adı |
 | `product` | relation → products | |
 | `billing` | one_time / yearly / monthly | |
-| `price_try` | decimal | **KDV hariç** |
+| `price_try` | decimal | **KDV dahil** (5 Ara 2026'dan beri) |
 | `vat_rate` | percent | Varsayılan 20 |
 | `includes` | string[] | |
 | `note` | text | Yenileme / güncelleme notu |
@@ -68,14 +68,19 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 | `featured` | boolean | |
 | `order` | integer | |
 
-Mevcut kayıtlar:
+Mevcut kayıtlar: fiyatların tek kaynağı Lanista projesindeki `claude/fiyat-kararlari.md` (5 Ara 2026 kararları, **KDV dahil**). Özet:
 
-| id | Paket | Fiyat (KDV hariç) |
-|---|---|---|
-| `06f604c81143` | Yıllık Paket (öne çıkan) | 15.000 TL / yıl |
-| `52f4e338a982` | Kurulum + 1 yıl kullanım | 25.000 TL, tek seferlik |
-| `a26de14ac86e` | Yıllık yenileme | 7.500 TL / yıl |
-| `be65fb7e0825` | SMS paketi | Fiyat yok |
+| Ürün | Temel | e-Faturalı | Not |
+|---|---|---|---|
+| e-Fatura | — | 2.900 TL / yıl | 200 hediye kontör, 2 kullanıcı |
+| Ön Muhasebe | 6.300 TL / yıl | 9.900 TL / yıl | 300 kontör, 5 kullanıcı |
+| Yedek Parça | 8.700 TL / yıl | 12.300 TL / yıl | Kendi sunucusunda: 30.000 TL + 9.000 TL / yıl |
+| Nalbur | 9.900 TL / yıl | 13.500 TL / yıl | |
+| Oto Servis | 10.800 TL / yıl | 14.400 TL / yıl | Usta kullanıcı sayısına girmez |
+
+Eklentiler (yıllık, kurulum başına): Ön Muhasebe 3.600 · Şube ve Depo 3.600 · Stok 1.800 · Tezgâh 1.800 · Ek kullanıcı 720. Eklentiler ve SMS fiyatsız `plans` satırı olarak (kartların altında "Ad: not") gösterilir.
+Kontör (12 ay geçerli): 100 = 480 · 250 = 1.100 · 500 = 1.900 · 1.000 = 3.000 · 2.500 = 6.500 · 5.000 = 11.500 · 10.000 = 21.000 · 20.000 = 34.000 · 50.000 = 70.000 · 100.000 = 120.000; üzeri teklifle.
+SMS: modül 1.800 TL tek seferlik (1.000 SMS hediye); 1.000 = 420 · 3.000 = 1.050 · 5.000 = 1.260 · 10.000 = 2.300.
 
 **`legal-pages`** (doküman, markdown): `{{kep}}`, `{{kurulum_suresi}}` build sırasında doldurulur. `{{urun}}`, `{{paket}}`, `{{tutar}}` landing'de genel ifadeyle gösterilir; siparişe özel değerleri ürün backend'i kendi ÖBF/MSS ekranında doldurur.
 
@@ -93,7 +98,7 @@ Bu maddeler ürün backend'ini kuracak oturumlar içindir.
 | `src/components/PlanCard.astro` | Paket kartı; `checkout_url` varsa "Satın al" oraya gider |
 | `src/scripts/studio-forms.ts` | Studio public forms istemcisi (`leads`: contact, demo, quote, waitlist) |
 | `src/lib/legal.ts` | Yasal markdown render ve token doldurma |
-| `src/lib/money.ts` | TL biçimi ve KDV hesabı |
+| `src/lib/money.ts` | TL biçimi |
 | `src/lib/company.ts` | `company` singleton'ı |
 
 **Ortam değişkenleri:** `PUBLIC_CONTENTRAIN_PROJECT_ID`, `PUBLIC_CONTENTRAIN_STUDIO_URL` (formlar), `STUDIO_CDN_KEY` (yalnız build).
