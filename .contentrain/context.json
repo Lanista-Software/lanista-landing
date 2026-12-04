@@ -1,18 +1,34 @@
 {
   "lastOperation": {
     "entries": [
-      "hakkimizda",
-      "hakkimizda"
+      "1636ef5a3d68",
+      "1cccea456458",
+      "387203a1d077",
+      "38eedd63add9",
+      "80a40a718a73",
+      "9e2893d432b9",
+      "a210b08c2d96",
+      "d4fe0b6616b2",
+      "ef017e1a2ae6",
+      "1636ef5a3d68",
+      "1cccea456458",
+      "387203a1d077",
+      "38eedd63add9",
+      "80a40a718a73",
+      "9e2893d432b9",
+      "a210b08c2d96",
+      "d4fe0b6616b2",
+      "ef017e1a2ae6"
     ],
     "locale": "tr",
-    "model": "legal-pages",
+    "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-12-04T21:36:06.524Z",
+    "timestamp": "2026-12-04T21:37:16.382Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 312,
-    "lastSync": "2026-12-04T21:36:06.524Z",
+    "lastSync": "2026-12-04T21:37:16.382Z",
     "locales": [
       "tr",
       "en"
