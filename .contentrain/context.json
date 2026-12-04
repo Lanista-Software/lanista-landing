@@ -1,18 +1,18 @@
 {
   "lastOperation": {
     "entries": [
-      "0ef633950872",
-      "0ef633950872"
+      "hakkimizda",
+      "hakkimizda"
     ],
     "locale": "tr",
-    "model": "products",
+    "model": "legal-pages",
     "source": "mcp-local",
-    "timestamp": "2026-12-04T21:35:23.073Z",
+    "timestamp": "2026-12-04T21:35:28.864Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 312,
-    "lastSync": "2026-12-04T21:35:23.073Z",
+    "lastSync": "2026-12-04T21:35:28.864Z",
     "locales": [
       "tr",
       "en"
