@@ -63,11 +63,10 @@
       }
     ],
     "sector": "e-Fatura kullanan herkes; Logo, Mikro, Zirve, DİA, Akınsoft kullananlar dahil",
-    "seo_description": "e-Fatura ve e-Arşiv kontör paketleri: 1 kontör = 1 e-belge. Logo, Mikro, Zirve, DİA, Akınsoft kullananlar dahil herkes için. Aralık 2026'da satışta.",
+    "seo_description": "e-Fatura ve e-Arşiv kontör paketleri: 1 kontör = 1 e-belge. Logo, Mikro, Zirve, DİA, Akınsoft kullananlar dahil herkes için.",
     "seo_title": "e-Fatura Kontör Paketleri | Lanista Kontör",
     "slug": "kontor",
-    "status": "soon",
-    "status_note": "Aralık 2026",
+    "status": "live",
     "tagline": "e-Fatura, e-Arşiv ve diğer e-belgeler için kontör paketleri. Kullandığınız programı değiştirmeden, ihtiyacınız kadar alın."
   },
   "57a440641db8": {

@@ -61,11 +61,10 @@
       }
     ],
     "sector": "Every e-invoice user, including Logo, Mikro, Zirve, DİA and Akınsoft users",
-    "seo_description": "Credit (kontör) packages for e-Fatura and e-Arşiv in Turkey: 1 credit = 1 e-document. For Logo, Mikro, Zirve, DİA, Akınsoft users. From December 2026.",
+    "seo_description": "Credit (kontör) packages for e-Fatura and e-Arşiv in Turkey: 1 credit = 1 e-document. For Logo, Mikro, Zirve, DİA, Akınsoft users.",
     "seo_title": "e-Invoice Credit Packages | Lanista Credits",
     "slug": "kontor",
-    "status": "soon",
-    "status_note": "December 2026",
+    "status": "live",
     "tagline": "Credit (kontör) packages for e-Fatura, e-Arşiv and other e-documents. Keep your software and buy only what you need."
   },
   "57a440641db8": {
