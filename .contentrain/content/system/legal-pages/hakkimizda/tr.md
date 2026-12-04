@@ -11,6 +11,7 @@ slug: hakkimizda
 
 
 
+
 Lanista, Van Teknokent'te kurulu bir yazılım şirketidir. 2019'dan beri yazılım üretiyoruz. Bugün işimizin merkezinde, küçük ve yerel işletmeler için geliştirdiğimiz hazır iş uygulamaları var. Bu uygulamaları açık ve sabit fiyatlarla, kurulumu bizden olacak şekilde satıyoruz.
 
 Resmi unvanımız LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ'dir.
@@ -25,7 +26,7 @@ Pek çok esnaf işini hâlâ defterle ya da Excel'le yürütüyor. Kimin ne kada
 
 **Lanista e-Fatura** (satışta) — Muhasebe programı olmadan e-Fatura ve e-Arşiv. Sektör uygulamalarına modül olarak da eklenir.
 
-**Lanista Kontör** (Aralık 2026) — e-Belge kontör paketleri.
+**Lanista Kontör** (satışta) — e-Belge kontör paketleri.
 
 **Lanista Köprü** (planlı) — Muhasebe programı ile e-Fatura arasında bağlantı.
 
@@ -105,6 +106,7 @@ Lanista Yedek Parça bugün Van'da oto yedek parça işletmelerinde kullanılıy
 - Meslek odası: Van Ticaret ve Sanayi Odası (https://www.vantso.org.tr/)
 - Telefon: {{telefon}}
 - E-posta: info@lanista.com.tr
+
 
 
 

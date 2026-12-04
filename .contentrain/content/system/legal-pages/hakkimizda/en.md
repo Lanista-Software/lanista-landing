@@ -11,6 +11,7 @@ slug: hakkimizda
 
 
 
+
 Lanista is a software company based in Van Teknokent (Van Technopark). We have been building software since 2019. Today, the core of our business is ready-made business apps for small and local businesses. We sell them at clear, fixed prices, and we handle the setup for you.
 
 Our registered legal name is LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ.
@@ -25,7 +26,7 @@ Many small businesses still run on a paper ledger or an Excel sheet. It gets har
 
 **Lanista e-Invoice** (on sale) — e-Fatura and e-Arşiv without accounting software. It can also be added to our sector apps as a module.
 
-**Lanista Credits** (December 2026) — Credit packs for e-documents.
+**Lanista Credits** (on sale) — Credit packs for e-documents.
 
 **Lanista Bridge** (planned) — A link between your accounting software and e-invoicing.
 
@@ -105,6 +106,7 @@ We design, build and set up our products ourselves. When you call us, you don't 
 - Chamber: Van Ticaret ve Sanayi Odası (Van Chamber of Commerce and Industry) (https://www.vantso.org.tr/)
 - Phone: {{telefon}}
 - Email: info@lanista.com.tr
+
 
 
 
