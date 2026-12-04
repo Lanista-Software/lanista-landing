@@ -74,7 +74,7 @@
     "einvoice_note": "e-Fatura modülü eklenebilir",
     "faq": [
       {
-        "answer": "Evet. Lanista Yedek Parça, Oto Servis, Nalbur gibi uygulamalarda Ön Muhasebe modül olarak açılır; aynı cariler ve aynı faturalar üzerinden çalışırsınız.",
+        "answer": "Evet. Lanista Yedek Parça, Nalbur ve Oto Servis'e Ön Muhasebe eklentisi olarak eklenir; aynı cariler ve aynı faturalar üzerinden çalışırsınız. Eklenti fiyatı sektör uygulamasının paketler bölümünde yazar.",
         "question": "Sektör uygulamamla birlikte kullanabilir miyim?"
       },
       {
@@ -82,8 +82,12 @@
         "question": "Mali müşavirimin işi değişir mi?"
       },
       {
-        "answer": "e-Faturalı paket yıllık 7.500 TL'dir (KDV hariç), yılda 300 hediye kontör içerir; daha fazla belge için kontör paketleri eklenebilir.",
+        "answer": "e-Fatura ve e-Arşiv, e-Faturalı pakete dahildir ve yılda 300 hediye kontör içerir. Paket fiyatları yukarıdaki paketler bölümünde; daha fazla belge için kontör paketleri eklenir.",
         "question": "e-Fatura için ayrı ücret var mı?"
+      },
+      {
+        "answer": "Stok eklentisiyle evet: ürün kartları, stok ve fiyat listeleri. Eklenti fiyatı paketler bölümünde yazar.",
+        "question": "Stok takibi var mı?"
       },
       {
         "answer": "Hemen. Paketinizi seçip Satın al'a basın; hesabınız kayıtla birlikte açılır.",
@@ -104,6 +108,14 @@
       },
       {
         "items": [
+          "Banka ekstresini içe aktarma",
+          "Çek ve senet portföyü",
+          "Alınan ve verilen çek-senet takibi"
+        ],
+        "title": "Banka ve çek-senet"
+      },
+      {
+        "items": [
           "Personel kartı",
           "Maaş tahakkuku, ödeme ve avans",
           "Çalışan bazında hareket listesi"
@@ -112,17 +124,25 @@
       },
       {
         "items": [
-          "e-Fatura modülü: satın alırken eklenir",
+          "e-Fatura ve e-Arşiv (e-Faturalı pakette)",
+          "Aylık sözleşme faturası: kira, bakım, danışmanlık",
           "Faturadan cariye otomatik kayıt"
         ],
         "title": "Fatura"
       },
       {
         "items": [
-          "Tek başına kullanılır",
-          "Lanista sektör uygulamalarına modül olarak açılır"
+          "Dönem kayıtlarını tek dosyada aktarma"
         ],
-        "title": "Modül"
+        "title": "Mali müşavir"
+      },
+      {
+        "items": [
+          "Tek başına kullanılır",
+          "Lanista Yedek Parça, Nalbur ve Oto Servis'e eklenti olarak eklenir",
+          "Stok eklentisiyle stok takibi"
+        ],
+        "title": "Eklenti olarak"
       }
     ],
     "group": "isletme",
@@ -156,16 +176,12 @@
         "solution": "Her çalışanın maaş ve avans hareketleri ayrı kartta tutulur."
       }
     ],
-    "roadmap": [
-      "Çek ve senet portföyü",
-      "Banka ekstresini içe aktarma"
-    ],
     "sector": "Küçük işletmeler ve hizmet işletmeleri",
     "seo_description": "Küçük işletmeler için ön muhasebe: cari, kasa ve banka, gelir-gider, maaş ve avans takibi. e-Fatura modülü eklenebilir. Tek başına ya da modül olarak.",
     "seo_title": "Ön Muhasebe Programı | Lanista Ön Muhasebe",
     "slug": "on-muhasebe",
     "status": "live",
-    "tagline": "Cari, kasa ve banka, gelir ve gider, maaş ve avans. Tek başına ya da sektör uygulamanıza modül olarak açılır."
+    "tagline": "Cari, kasa ve banka, gelir ve gider, maaş ve avans, çek ve senet. Tek başına ya da sektör uygulamanıza eklenti olarak."
   },
   "66d93b136c0d": {
     "group": "hizmet",
@@ -215,6 +231,18 @@
       {
         "answer": "Kurulumda müşteri listenizi birlikte aktarırız. Sonradan eklenen müşterileri uygulamadan tek tek girebilirsiniz.",
         "question": "Defterdeki eski müşterilerimi nasıl aktarırım?"
+      },
+      {
+        "answer": "Evet. e-Faturalı pakette e-Fatura ve e-Arşiv faturayı satış ekranından kesersiniz; yılda 300 hediye kontör dahildir. Eski entegratörünüzden geçişi ve fatura arşivinin aktarımını kurulumda birlikte yaparız.",
+        "question": "e-Faturayı da buradan kesebilir miyim?"
+      },
+      {
+        "answer": "Hayır. Lanista Yedek Parça stok tutmadan çalışır; cari, veresiye ve vade için tasarlandı. Stok isterseniz Stok eklentisi eklenir.",
+        "question": "Stok tutmam gerekir mi?"
+      },
+      {
+        "answer": "Lanista Oto Servis. Yedek Parça'nın bütün özelliklerini içerir; üstüne araç kabulü, iş emri ve stok gelir.",
+        "question": "Servis de yapıyorum, ne almalıyım?"
       }
     ],
     "feature_groups": [
@@ -232,7 +260,8 @@
           "Müşteri başına vade gün sayısı",
           "Vadesi geçenler listesi; geçen kırmızı, yaklaşan sarı",
           "Her sabah 10:30'da vadesi geçenler bildirimi",
-          "SMS hatırlatma: onaylı ya da otomatik, 1–60 gün aralık ayarı, pazar ve mesai dışında gönderim yok"
+          "SMS hatırlatma: onaylı ya da otomatik, 1–60 gün aralık ayarı, pazar ve mesai dışında gönderim yok",
+          "SMS bakiyesi ve azaldı uyarısı"
         ],
         "title": "Vade ve hatırlatma"
       },
@@ -296,7 +325,6 @@
       }
     ],
     "roadmap": [
-      "SMS bakiye ve kota takibi",
       "OEM numaralı parça sözlüğü",
       "Distribütör fiyat listesi içe aktarma"
     ],
@@ -866,39 +894,47 @@
       {
         "answer": "Evet. Excel'deki ürün, fiyat ve müşteri listenizi kurulumda birlikte aktarırız.",
         "question": "Ürün ve müşteri listemi aktarabilir miyim?"
+      },
+      {
+        "answer": "Ön Muhasebe eklentisiyle evet: çek ve senet portföyü, kasa ve banka, gelir ve gider. Eklenti fiyatı paketler bölümünde yazar.",
+        "question": "Çek ve senet takibi var mı?"
       }
     ],
     "feature_groups": [
       {
         "items": [
-          "Metre, kilo ve adetle satış",
-          "Stok takibi",
-          "Fiyat listesi ve toplu fiyat güncelleme",
-          "Teklif → satış"
-        ],
-        "title": "Satış ve stok"
-      },
-      {
-        "items": [
-          "Usta ve şantiye carisi",
-          "Şantiye bazında ekstre",
-          "Teslim alanın adı ve telefonda imza",
-          "Müşteri kredi limiti uyarısı"
-        ],
-        "title": "Usta ve şantiye"
-      },
-      {
-        "items": [
-          "Çek ve senet takibi, vade hatırlatması",
+          "Usta ve müteahhit carisi",
+          "Vadesi geçenler listesi, her sabah bildirim",
           "SMS ile borç hatırlatma",
-          "e-Fatura modülü: satın alırken eklenir"
+          "Logolu ekstre (PDF), WhatsApp'tan gönderim"
         ],
-        "title": "Vade ve fatura"
+        "title": "Cari ve vade"
+      },
+      {
+        "items": [
+          "e-Fatura ve e-Arşiv (e-Faturalı pakette)",
+          "Satış ekranından fatura"
+        ],
+        "title": "Fatura"
+      },
+      {
+        "items": [
+          "Barkodla hızlı satış, fiş ve Z raporu",
+          "Metre, kilo ve adetle, ondalıklı miktarla satış"
+        ],
+        "title": "Tezgâh"
+      },
+      {
+        "items": [
+          "Stok takibi",
+          "Fiyat listeleri ve yüzdeyle toplu güncelleme"
+        ],
+        "title": "Stok ve fiyat"
       }
     ],
     "group": "isletme",
-    "hero_text": "Metreyle, kiloyla, adetle satışı tek ekrandan girin; stok kendiliğinden düşsün. Ustanın ve şantiyenin hesabı, teslim imzası ve vadesi tek yerde.",
-    "hero_title": "Usta ve müteahhit hesabı, şantiye şantiye",
+    "hero_text": "Ustanın ve müteahhidin carisi, vadesi ve hatırlatması tek yerde. Metreyle, kiloyla, adetle satışı tezgâhtan girin; stok kendiliğinden düşsün.",
+    "hero_title": "Usta ve müteahhit hesabı, vadesiyle tek ekranda",
     "icon": "ri-hammer-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/4c68cd95-7985-4967-abb5-6188f25185bd.svg",
     "keywords": [
@@ -909,33 +945,33 @@
       "çek senet takip programı"
     ],
     "link_to": "product",
-    "menu_text": "Metre, kilo, adetle satış; usta ve şantiye carisi",
+    "menu_text": "Usta carisi ve vade, tezgâh satışı, stok",
     "name": "Lanista Nalbur",
     "order": 15,
     "pains": [
       {
-        "pain": "Ay sonu hangi şantiyeye ne gittiği karışıyor",
-        "solution": "Satışlar usta ve şantiye bazında tutulur; ekstre şantiye şantiye çıkar."
+        "pain": "Hangi ustanın ne kadar borcu olduğu karışıyor",
+        "solution": "Her ustanın ve müteahhidin carisi tek ekranda; vadesi geçen kırmızı görünür."
       },
       {
-        "pain": "\"Biz bunu teslim almadık\" tartışması",
-        "solution": "Teslim alanın adı ve telefonda imzası satışla birlikte kaydedilir."
+        "pain": "Vadesi geçen alacağı takip etmek zor",
+        "solution": "Vadesi geçenler her sabah önünüzde; hatırlatmayı onaylı ya da otomatik SMS ile gönderin."
       },
       {
-        "pain": "Torba, kilo, metre… birimler karışıyor",
-        "solution": "Adet, torba, kg, ton, m, m², m³ birimleri ve ondalıklı miktarla satış."
+        "pain": "Kilo, metre, adet… birimler karışıyor",
+        "solution": "Adet, kg, m, m², m³ birimleri ve ondalıklı miktarla satış."
       },
       {
         "pain": "Raftaki fiyat ile kasadaki fiyat tutmuyor",
-        "solution": "Fiyat listesi tek yerde; toplu fiyat güncellemesi satışa hemen yansır."
+        "solution": "Fiyat listesi tek yerde; yüzdeyle toplu güncelleme satışa hemen yansır."
       }
     ],
     "sector": "Nalbur, hırdavat ve yapı marketler",
-    "seo_description": "Nalbur, hırdavat ve yapı marketler için metre, kilo, adetle satış, stok, fiyat listesi, usta ve şantiye carisi, teslim imzası ve e-Fatura.",
+    "seo_description": "Nalbur ve hırdavat için usta ve müteahhit carisi, vade ve SMS hatırlatma, metre, kilo, adetle tezgâh satışı, stok, fiyat listesi ve e-Fatura.",
     "seo_title": "Nalbur ve Hırdavat Programı | Lanista Nalbur",
     "slug": "nalbur",
     "status": "live",
-    "tagline": "Metre, kilo ya da adetle satış, stok, fiyat listesi. Usta ve müteahhit hesabı şantiye şantiye; kim neyi teslim aldı imzasıyla kayıtlı."
+    "tagline": "Usta ve müteahhit carisi, vade ve SMS hatırlatma. Metre, kilo ya da adetle tezgâh satışı, stok ve fiyat listesi."
   },
   "f8e9fe4817b0": {
     "einvoice_note": "e-Fatura modülü eklenebilir",
@@ -945,8 +981,16 @@
         "question": "Ne zaman kullanabilirim?"
       },
       {
-        "answer": "Evet. İş emrindeki parçalar satışa döner; yedek parça satışı da yapıyorsanız Lanista Yedek Parça ile aynı cariler üzerinden çalışırsınız.",
+        "answer": "Plakayı yazın; aracın kartında iş emirleri tarih sırasıyla, kilometresiyle durur. İş emrine girince takılan parçalar ve işçilik görünür. Eski kayıtlarınızı Excel'den aktarabiliriz.",
+        "question": "Araç garantiye geldiğinde geçmişi nasıl bulurum?"
+      },
+      {
+        "answer": "Evet. Oto Servis, Lanista Yedek Parça'nın bütün özelliklerini içerir: parça kataloğu, plakaya göre satış, veresiye ve vade. Ayrı bir program gerekmez.",
         "question": "Parça satışı da yapıyorum, olur mu?"
+      },
+      {
+        "answer": "Hayır. Usta rolündeki kullanıcılar paketteki kullanıcı sayısına girmez.",
+        "question": "Ustalarım için ayrı ücret var mı?"
       },
       {
         "answer": "Tevkifata tabi işler için fatura tevkifatlı kesilir. Oranları kurulumda mali müşavirinizle birlikte tanımlarız.",
@@ -956,16 +1000,31 @@
     "feature_groups": [
       {
         "items": [
+          "Plakaya göre geçmiş: tarih, km, parça ve işçilik",
+          "Araç kartı: km geçmişi ve toplam harcama",
+          "Eski servis kayıtlarını Excel'den aktarma"
+        ],
+        "title": "Servis geçmişi ve garanti kontrolü"
+      },
+      {
+        "items": [
           "Plakayla araç kabulü",
           "İş emri: parça ve işçilik",
           "Teslimde satış ve tahsilat",
-          "Plakaya göre servis geçmişi"
+          "Usta rolü: ustalar kullanıcı sayısına girmez"
         ],
         "title": "Servis"
       },
       {
         "items": [
-          "e-Fatura modülü: satın alırken eklenir",
+          "Satış ve tahsilat raporları",
+          "Plaka ve araç bazında rapor"
+        ],
+        "title": "Raporlar"
+      },
+      {
+        "items": [
+          "e-Fatura ve e-Arşiv (e-Faturalı pakette)",
           "Kurum ve filo için dönem faturası",
           "Tevkifatlı fatura"
         ],
@@ -973,15 +1032,16 @@
       },
       {
         "items": [
-          "Bakım hatırlatma SMS'i",
-          "Müşteri ve araç carisi"
+          "Yedek parça stok takibi",
+          "Parça alışı ve tedarikçi carisi",
+          "Parça satışı: Yedek Parça'nın tüm özellikleri dahil"
         ],
-        "title": "Müşteri"
+        "title": "Parça ve alış"
       }
     ],
     "group": "isletme",
-    "hero_text": "Plakayı yazın, aracın geçmişi gelsin. İş emrine parça ve işçiliği ekleyin, teslimde faturayı kesin. Kurum ve filo işlerinde dönem faturası ve tevkifat hazır.",
-    "hero_title": "Araç kabulünden teslime, servis tek ekranda",
+    "hero_text": "Plakayı yazın: hangi tarihte, kaç km'de hangi parça takıldı, hangi işçilik yapıldı, araç kartında. Garanti kontrolü için defter ya da Excel karıştırmayın.",
+    "hero_title": "Araç geri geldiğinde ne takıldığı tek ekranda",
     "icon": "ri-tools-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/7f437e08-4d57-4e81-ba88-40c87ba8a8d5.svg",
     "keywords": [
@@ -992,13 +1052,13 @@
       "oto tamirci programı"
     ],
     "link_to": "product",
-    "menu_text": "Plakayla araç kabulü, iş emri, bakım hatırlatma",
+    "menu_text": "Plakaya göre servis geçmişi, iş emri, e-Fatura",
     "name": "Lanista Oto Servis",
     "order": 11,
     "pains": [
       {
-        "pain": "Hangi araca ne yapıldığı kâğıtta kayboluyor",
-        "solution": "Plakaya göre geçmiş: hangi tarihte hangi parça takıldı, hangi işçilik yapıldı."
+        "pain": "Araç garantiye geldi, ne takıldığını bulamıyorum",
+        "solution": "Plakayı yazın; hangi tarihte, kaç km'de hangi parça takıldı, hangi işçilik yapıldı araç kartında."
       },
       {
         "pain": "İş emri ile fatura birbirini tutmuyor",
@@ -1009,15 +1069,19 @@
         "solution": "Dönem içindeki işleri tek dönem faturasında toplayın; tevkifatlı fatura hazır."
       },
       {
-        "pain": "Müşteri bakım zamanını unutuyor",
-        "solution": "Kilometre ya da tarihe göre bakım hatırlatması SMS ile gider."
+        "pain": "Eski kayıtlar defterde ve Excel'de kaldı",
+        "solution": "Eski servis kayıtlarınızı Excel'den aktarırız; geçmiş ilk günden aynı ekranda."
       }
     ],
+    "roadmap": [
+      "Araç kabulünde son işlemlerin özeti",
+      "Garanti süresi takibi"
+    ],
     "sector": "Oto servisleri; kurum ve filo işi yapan servisler",
-    "seo_description": "Oto servisler için plakayla araç kabulü, iş emri, teslimde satış, bakım hatırlatma ve e-Fatura. Kurum ve filo işinde dönem faturası ve tevkifat.",
+    "seo_description": "Oto servisler için plakaya göre servis geçmişi, iş emri, parça ve işçilik, teslimde fatura ve e-Fatura. Kurum ve filo işinde dönem faturası ve tevkifat.",
     "seo_title": "Oto Servis Programı | Lanista Oto Servis",
     "slug": "oto-servis",
     "status": "live",
-    "tagline": "Aracı plakayla kabul edin, iş emrini açın, teslimde satışı kapatın. Bakım zamanı gelen müşteriye hatırlatma gider."
+    "tagline": "Plakaya göre servis geçmişi, iş emri, teslimde fatura. Kurum ve filo işinde dönem faturası ve tevkifat. Yedek Parça'nın bütün özellikleri dahil."
   }
 }
