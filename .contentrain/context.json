@@ -1,26 +1,17 @@
 {
   "lastOperation": {
     "entries": [
-      "teslimat-ve-iade",
-      "teslimat-ve-iade",
-      "on-bilgilendirme",
-      "on-bilgilendirme",
-      "mesafeli-satis",
-      "mesafeli-satis",
-      "islem-rehberi",
-      "islem-rehberi",
-      "hakkimizda",
-      "hakkimizda"
+      "sl01edonusum"
     ],
     "locale": "tr",
-    "model": "legal-pages",
+    "model": "solution-pages",
     "source": "mcp-local",
-    "timestamp": "2026-12-04T21:25:08.343Z",
+    "timestamp": "2026-12-04T21:25:25.731Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 312,
-    "lastSync": "2026-12-04T21:25:08.343Z",
+    "lastSync": "2026-12-04T21:25:25.731Z",
     "locales": [
       "tr",
       "en"
