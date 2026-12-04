@@ -72,7 +72,7 @@
     "einvoice_note": "e-Invoice module available",
     "faq": [
       {
-        "answer": "Yes. In apps like Lanista Auto Parts, Auto Service or Hardware Store, Pre-Accounting opens as a module using the same accounts and invoices.",
+        "answer": "Yes. It adds to Lanista Auto Parts, Hardware Store and Auto Service as the Pre-Accounting add-on, using the same accounts and invoices. The add-on price is listed in the sector app's plans section.",
         "question": "Can I use it with my sector app?"
       },
       {
@@ -80,8 +80,12 @@
         "question": "Does my accountant's work change?"
       },
       {
-        "answer": "The package with e-Fatura is 7,500 TL a year (excl. VAT) and includes 300 free credits a year; you can add credit packs for more documents.",
+        "answer": "e-Fatura and e-Arşiv are included in the package with e-Fatura, with 300 free credits a year. Prices are in the plans section above; add credit packs for more documents.",
         "question": "Is e-invoicing charged separately?"
+      },
+      {
+        "answer": "Yes, with the Stock add-on: product cards, stock and price lists. The add-on price is in the plans section.",
+        "question": "Is there stock tracking?"
       },
       {
         "answer": "Right away. Pick a package and press Buy; your account opens as soon as you sign up.",
@@ -102,6 +106,14 @@
       },
       {
         "items": [
+          "Bank statement import",
+          "Cheque and promissory note portfolio",
+          "Received and issued cheques and notes"
+        ],
+        "title": "Bank and cheques"
+      },
+      {
+        "items": [
           "Staff records",
           "Salary accrual, payments and advances",
           "Movements per employee"
@@ -110,17 +122,25 @@
       },
       {
         "items": [
-          "e-Invoice module: add it when you buy",
+          "e-Fatura and e-Arşiv (in the package with e-Fatura)",
+          "Monthly contract invoices: rent, maintenance, consulting",
           "Invoices post to accounts automatically"
         ],
         "title": "Invoicing"
       },
       {
         "items": [
-          "Works on its own",
-          "Opens as a module in Lanista sector apps"
+          "Export the period's records as one file"
         ],
-        "title": "Module"
+        "title": "Accountant"
+      },
+      {
+        "items": [
+          "Works on its own",
+          "Adds to Lanista Auto Parts, Hardware Store and Auto Service as an add-on",
+          "Stock tracking with the Stock add-on"
+        ],
+        "title": "As an add-on"
       }
     ],
     "group": "isletme",
@@ -152,16 +172,12 @@
         "solution": "Each employee's salary and advances are kept on their own card."
       }
     ],
-    "roadmap": [
-      "Cheque and promissory note portfolio",
-      "Bank statement import"
-    ],
     "sector": "Small businesses and service businesses",
     "seo_description": "Pre-accounting for small businesses in Turkey: accounts, cash and bank, income and expenses, salaries and advances. e-Invoice module available.",
     "seo_title": "Pre-Accounting Software | Lanista Pre-Accounting",
     "slug": "on-muhasebe",
     "status": "live",
-    "tagline": "Accounts, cash and bank, income and expenses, salaries and advances. Use it on its own or as a module in your sector app."
+    "tagline": "Accounts, cash and bank, income and expenses, salaries and advances, cheques. On its own or as an add-on to your sector app."
   },
   "66d93b136c0d": {
     "group": "hizmet",
@@ -211,6 +227,18 @@
       {
         "answer": "We import your customer list together during setup. Customers added later can be entered one by one in the app.",
         "question": "How do I move my existing customers from my paper ledger?"
+      },
+      {
+        "answer": "Yes. With the e-Fatura package you issue e-Fatura and e-Arşiv invoices from the sale screen, with 300 free credits a year. We handle the switch from your current provider and import your invoice archive during setup.",
+        "question": "Can I issue e-invoices from here too?"
+      },
+      {
+        "answer": "No. Lanista Auto Parts works without stock; it is built for accounts, credit and due dates. Add the Stock add-on if you want stock.",
+        "question": "Do I need to keep stock?"
+      },
+      {
+        "answer": "Lanista Auto Service. It includes everything in Auto Parts, plus vehicle check-in, work orders and stock.",
+        "question": "I also run a workshop. What should I buy?"
       }
     ],
     "feature_groups": [
@@ -228,7 +256,8 @@
           "Payment term in days for each customer",
           "Overdue list: overdue in red, upcoming in yellow",
           "Overdue notification every morning at 10:30",
-          "SMS reminders: with approval or automatic, interval adjustable from 1 to 60 days, never sent on Sundays or outside business hours"
+          "SMS reminders: with approval or automatic, interval adjustable from 1 to 60 days, never sent on Sundays or outside business hours",
+          "SMS balance and low-balance alert"
         ],
         "title": "Due dates and reminders"
       },
@@ -291,7 +320,6 @@
       }
     ],
     "roadmap": [
-      "SMS balance and quota tracking",
       "Parts dictionary with OEM numbers",
       "Distributor price list import"
     ],
@@ -850,39 +878,47 @@
       {
         "answer": "Yes. We import your product, price and customer lists from Excel together during setup.",
         "question": "Can I import my product and customer lists?"
+      },
+      {
+        "answer": "Yes, with the Pre-Accounting add-on: cheque and note portfolio, cash and bank, income and expenses. The add-on price is in the plans section.",
+        "question": "Is there cheque and promissory note tracking?"
       }
     ],
     "feature_groups": [
       {
         "items": [
-          "Sell by metre, kilo and piece",
-          "Stock tracking",
-          "Price list and bulk price updates",
-          "Quote → sale"
-        ],
-        "title": "Sales and stock"
-      },
-      {
-        "items": [
-          "Tradesperson and job site accounts",
-          "Statements per job site",
-          "Recipient's name and on-phone signature",
-          "Customer credit limit alerts"
-        ],
-        "title": "Tradespeople and job sites"
-      },
-      {
-        "items": [
-          "Cheque and promissory note tracking, due date reminders",
+          "Tradesperson and contractor accounts",
+          "Overdue list, notification every morning",
           "Debt reminders by SMS",
-          "e-Invoice module: add it when you buy"
+          "Statements with your logo (PDF), sent over WhatsApp"
         ],
-        "title": "Due dates and invoicing"
+        "title": "Accounts and due dates"
+      },
+      {
+        "items": [
+          "e-Fatura and e-Arşiv (in the package with e-Fatura)",
+          "Invoice from the sale screen"
+        ],
+        "title": "Invoicing"
+      },
+      {
+        "items": [
+          "Fast barcode sales, receipts and Z report",
+          "Sell by metre, kilo and piece with decimal quantities"
+        ],
+        "title": "Counter"
+      },
+      {
+        "items": [
+          "Stock tracking",
+          "Price lists and percentage bulk updates"
+        ],
+        "title": "Stock and prices"
       }
     ],
     "group": "isletme",
-    "hero_text": "Enter sales by the metre, kilo or piece on one screen and stock updates itself. Tradesperson and job site accounts, delivery signatures and due dates in one place.",
-    "hero_title": "Contractor accounts, job site by job site",
+    "hero_text": "Tradesperson and contractor accounts, due dates and reminders in one place. Ring up sales by the metre, kilo or piece at the counter and stock updates itself.",
+    "hero_title": "Tradesperson and contractor accounts, with due dates",
     "icon": "ri-hammer-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/4c68cd95-7985-4967-abb5-6188f25185bd.svg",
     "keywords": [
@@ -891,33 +927,33 @@
       "contractor account tracking app"
     ],
     "link_to": "product",
-    "menu_text": "Sell by metre, kilo or piece; contractor accounts",
+    "menu_text": "Contractor accounts, due dates, counter sales",
     "name": "Lanista Hardware Store",
     "order": 15,
     "pains": [
       {
-        "pain": "At month end, it's unclear what went to which job site",
-        "solution": "Sales are kept per tradesperson and job site; statements come out site by site."
+        "pain": "It's unclear which tradesperson owes how much",
+        "solution": "Each tradesperson's and contractor's account on one screen; overdue balances show in red."
       },
       {
-        "pain": "\"We never received that\" arguments",
-        "solution": "The recipient's name and on-phone signature are recorded with the sale."
+        "pain": "Overdue payments are hard to chase",
+        "solution": "Overdue accounts are in front of you every morning; send reminders by SMS, with approval or automatically."
       },
       {
-        "pain": "Bags, kilos, metres… units get mixed up",
-        "solution": "Sell by piece, bag, kg, tonne, m, m², m³ with decimal quantities."
+        "pain": "Kilos, metres, pieces… units get mixed up",
+        "solution": "Sell by piece, kg, m, m², m³ with decimal quantities."
       },
       {
         "pain": "Shelf prices and till prices don't match",
-        "solution": "One price list; bulk price updates apply to sales immediately."
+        "solution": "One price list; percentage bulk updates apply to sales immediately."
       }
     ],
     "sector": "Hardware stores, tool shops and building supply stores",
-    "seo_description": "For hardware and building supply stores in Turkey: sell by metre, kilo or piece, stock, price lists, contractor accounts, delivery signatures and e-invoicing.",
+    "seo_description": "For hardware stores in Turkey: contractor accounts, due dates and SMS reminders, counter sales by metre, kilo or piece, stock, price lists and e-invoicing.",
     "seo_title": "Hardware Store Software | Lanista Hardware Store",
     "slug": "nalbur",
     "status": "live",
-    "tagline": "Sell by the metre, kilo or piece, with stock and price lists. Tradesperson and contractor accounts site by site, with signed deliveries."
+    "tagline": "Tradesperson and contractor accounts, due dates and SMS reminders. Counter sales by metre, kilo or piece, stock and price lists."
   },
   "f8e9fe4817b0": {
     "einvoice_note": "e-Invoice module available",
@@ -927,8 +963,16 @@
         "question": "When can I start using it?"
       },
       {
-        "answer": "Yes. Parts on the work order become sales; if you also sell spare parts, you can work from the same accounts as Lanista Auto Parts.",
+        "answer": "Type the plate; the vehicle card lists work orders by date with mileage. Open a work order to see the parts fitted and the labour done. We can import your old records from Excel.",
+        "question": "How do I find the history when a car comes back under warranty?"
+      },
+      {
+        "answer": "Yes. Auto Service includes everything in Lanista Auto Parts: parts catalogue, sales by plate, credit and due dates. No separate app needed.",
         "question": "I also sell parts. Does that work?"
+      },
+      {
+        "answer": "No. Users with the mechanic role don't count towards the users in your package.",
+        "question": "Do mechanics cost extra?"
       },
       {
         "answer": "Jobs subject to withholding are invoiced with withholding. We set up the rates with your accountant during setup.",
@@ -938,16 +982,31 @@
     "feature_groups": [
       {
         "items": [
+          "History by plate: date, mileage, parts and labour",
+          "Vehicle card: mileage history and total spend",
+          "Import old service records from Excel"
+        ],
+        "title": "Service history and warranty checks"
+      },
+      {
+        "items": [
           "Check-in by licence plate",
           "Work orders: parts and labour",
           "Sale and payment on delivery",
-          "Service history by plate"
+          "Mechanic role: mechanics don't count towards users"
         ],
         "title": "Workshop"
       },
       {
         "items": [
-          "e-Invoice module: add it when you buy",
+          "Sales and collection reports",
+          "Reports by plate and vehicle"
+        ],
+        "title": "Reports"
+      },
+      {
+        "items": [
+          "e-Fatura and e-Arşiv (in the package with e-Fatura)",
           "Period invoices for corporate and fleet customers",
           "Invoices with withholding (tevkifat)"
         ],
@@ -955,15 +1014,16 @@
       },
       {
         "items": [
-          "Service reminder SMS",
-          "Customer and vehicle accounts"
+          "Spare parts stock",
+          "Parts purchasing and supplier accounts",
+          "Parts sales: everything in Auto Parts included"
         ],
-        "title": "Customers"
+        "title": "Parts and purchasing"
       }
     ],
     "group": "isletme",
-    "hero_text": "Type the plate and the car's history appears. Add parts and labour to the work order and invoice on delivery. Period invoices and withholding are ready for corporate and fleet work.",
-    "hero_title": "From check-in to delivery, the workshop on one screen",
+    "hero_text": "Type the plate: which part was fitted and which labour was done, on which date and at what mileage, is on the vehicle card. No digging through notebooks or Excel for warranty checks.",
+    "hero_title": "When a car comes back, see what was fitted on one screen",
     "icon": "ri-tools-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/7f437e08-4d57-4e81-ba88-40c87ba8a8d5.svg",
     "keywords": [
@@ -972,13 +1032,13 @@
       "work order software"
     ],
     "link_to": "product",
-    "menu_text": "Check-in by plate, work orders, service reminders",
+    "menu_text": "Service history by plate, work orders, e-invoicing",
     "name": "Lanista Auto Service",
     "order": 11,
     "pains": [
       {
-        "pain": "What was done to which car gets lost on paper",
-        "solution": "History by plate: which part was fitted and which labour was done, on which date."
+        "pain": "A car is back under warranty and I can't find what was fitted",
+        "solution": "Type the plate; which part was fitted and which labour was done, on which date and at what mileage, is on the vehicle card."
       },
       {
         "pain": "Work orders and invoices don't match",
@@ -989,15 +1049,19 @@
         "solution": "Collect the period's jobs on one period invoice; withholding invoices are ready."
       },
       {
-        "pain": "Customers forget when their service is due",
-        "solution": "Service reminders go out by SMS based on mileage or date."
+        "pain": "Old records are stuck in notebooks and Excel",
+        "solution": "We import your old service records from Excel, so the history is on the same screen from day one."
       }
     ],
+    "roadmap": [
+      "Recent jobs summary at check-in",
+      "Warranty period tracking"
+    ],
     "sector": "Car repair shops, including fleet and corporate work",
-    "seo_description": "For car repair shops in Turkey: check-in by plate, work orders, sale on delivery, service reminders and e-invoicing. Period invoices and withholding for fleets.",
+    "seo_description": "For car repair shops in Turkey: service history by plate, work orders, invoice on delivery and e-invoicing. Period invoices and withholding for fleets.",
     "seo_title": "Car Repair Shop Software | Lanista Auto Service",
     "slug": "oto-servis",
     "status": "live",
-    "tagline": "Check cars in by plate, open a work order, close the sale on delivery. Customers due for a service get a reminder."
+    "tagline": "Service history by plate, work orders, invoice on delivery. Period invoices and withholding for fleets. Everything in Auto Parts included."
   }
 }
