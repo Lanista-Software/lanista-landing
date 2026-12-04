@@ -5,7 +5,7 @@
   "domain": "marketing",
   "i18n": true,
   "title_field": "name",
-  "description": "Sellable packages per product (subscriptions, setup, kontör packages). Prices are KDV hariç, in TRY. Leave price_try empty until prices are set; unpriced plans are not shown as cards. Contracts, payment and subscriptions live in each product's own backend; the landing only links to checkout_url. Empty checkout_url → 'write to us to buy'. Only plans of live products are sold. Kontör packages: set credits (1 kontör = 1 belge); the card shows the per-kontör price.",
+  "description": "Sellable packages per product (subscriptions, setup, kontör packages). Prices are KDV dahil (VAT included), in TRY. Leave price_try empty until prices are set; unpriced plans are not shown as cards. Contracts, payment and subscriptions live in each product's own backend; the landing only links to checkout_url. Empty checkout_url → 'write to us to buy'. Only plans of live products are sold. Kontör packages: set credits (1 kontör = 1 belge); the card shows the per-kontör price.",
   "fields": {
     "billing": {
       "options": [
@@ -54,7 +54,7 @@
       "type": "integer"
     },
     "price_try": {
-      "description": "KDV hariç TL. Boş = fiyat henüz yayında değil.",
+      "description": "KDV dahil TL. Boş = fiyat henüz yayında değil.",
       "order": 4,
       "type": "decimal"
     },
