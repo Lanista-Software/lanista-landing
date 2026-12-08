@@ -52,23 +52,6 @@
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
-  "38eedd63add9": {
-    "billing": "yearly",
-    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura",
-    "featured": true,
-    "includes": [
-      "e-Fatura, e-Arşiv and other e-documents",
-      "200 free credits a year",
-      "2 users",
-      "Phone and WhatsApp support"
-    ],
-    "name": "Annual",
-    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
-    "order": 1,
-    "price_try": 2900,
-    "product": "d64d9430d051",
-    "vat_rate": 20
-  },
   "52f4e338a982": {
     "billing": "one_time",
     "featured": false,
