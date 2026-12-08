@@ -680,44 +680,60 @@
     "tagline": "Emanet aldığınız lastiğin hangi rafta olduğu, kime ait olduğu, ne zaman takılacağı her an önünüzde."
   },
   "d27d01aaf36b": {
-    "einvoice_note": "e-Fatura modülü eklenebilir",
+    "einvoice_note": "Özel matrahlı e-Fatura ile",
     "faq": [
       {
-        "answer": "Motorlu taşıt alım, satım ya da kiralaması yapanlar için e-Fatura sınırı genel sınırdan düşüktür. Güncel sınırlar rehberimizde; durumunuzu mali müşavirinizle birlikte kontrol ederiz.",
-        "question": "Galeriler e-Faturaya geçmek zorunda mı?"
+        "answer": "Galeri, aracı KDV ödemeden aldıysa sattığında KDV, satış bedelinin tamamı üzerinden değil, satış bedeli ile alış bedeli arasındaki fark üzerinden hesaplanır. Bunun için üç şart vardır: aracın KDV'siz alınmış olması, galerinin yetki belgesinin bulunması ve araçta vasıf değişikliği olmaması. Lanista Oto Galeri bu faturayı özel matrahlı e-Fatura olarak kesecek.",
+        "question": "Özel matrah nedir?"
       },
       {
-        "answer": "Altyapı hazır: cari, satış, tahsilat ve e-Fatura her gün kullanılıyor, araç kartı görünümü de hazır. Başvurduğunuzda galerinize göre ayarlayıp genellikle 1–2 iş gününde kullanıma açarız.",
-        "question": "Erken erişim ne demek?"
+        "answer": "Satış bedeli alış bedelini geçmiyorsa fark oluşmaz ve KDV hesaplanmaz. Ancak satış bedeli aracın emsal bedelinin altına inmemelidir. Emin olmadığınız satışları mali müşavirinizle birlikte kontrol edin.",
+        "question": "Aracı zararına satarsam KDV çıkar mı?"
+      },
+      {
+        "answer": "Hayır. Müşteri satıştan vazgeçtiği için yanan kapora KDV'nin konusuna girmez (KDV Sirküleri 60, bölüm 1.2.1).",
+        "question": "Yanan kaporaya KDV hesaplanır mı?"
+      },
+      {
+        "answer": "Lanista Oto Galeri, özel matrahlı e-Fatura entegrasyonuyla birlikte satışa açılacak. Tarih ve fiyatı satışa açılınca duyuracağız. Ön kayıt bırakırsanız satışa açıldığında ilk sizi ararız. Ön kayıt için ödeme alınmaz.",
+        "question": "Ne zaman kullanabilirim, fiyatı ne kadar?"
       }
     ],
     "feature_groups": [
       {
         "items": [
           "Araç kartı: plaka, şasi, model, kilometre",
-          "Alış ve masraf kaydı",
-          "Araç başına kâr"
-        ],
-        "title": "Araç"
-      },
-      {
-        "items": [
+          "Alış bedeli ve kimden alındığı",
           "Satış ve tahsilat",
-          "Kiralama ve ödeme planı",
           "Müşteri carisi"
         ],
-        "title": "Satış ve kiralama"
+        "title": "Araç alış ve satış"
       },
       {
         "items": [
-          "e-Fatura modülü: satın alırken eklenir",
-          "İkinci el araç (özel matrah) faturası"
+          "Ekspertiz, bakım, boya gibi masrafları araca yazma",
+          "Araç başına kâr: satış, alış ve masraflar birlikte"
+        ],
+        "title": "Masraf ve kâr"
+      },
+      {
+        "items": [
+          "Kaporayı araca bağlı tutma",
+          "Yanan kaporayı ayrı görme",
+          "Noter satış tarihi ve devir bilgisi"
+        ],
+        "title": "Kapora ve noter devri"
+      },
+      {
+        "items": [
+          "Özel matrahlı e-Fatura: KDV satış ile alış farkı üzerinden",
+          "Alış ve satış bedeli araç kartından gelir"
         ],
         "title": "Fatura"
       }
     ],
     "group": "isletme",
-    "hero_text": "Aracı plaka ve şasi numarasıyla kaydedin, alışını ve masraflarını ekleyin, satışta faturasını kesin. Kiraladığınız araçların tahsilatı da aynı yerde.",
+    "hero_text": "Aracın alışını, masraflarını, kaporasını ve noter devrini tek kartta tutun; satışta kârı görün, özel matrahlı e-Faturayı aynı yerden kesin. Ön kayıt bırakın, satışa açılınca ilk siz öğrenin.",
     "hero_title": "Galerinizdeki her aracın hesabı tek kartta",
     "icon": "ri-car-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/d59c93d8-a418-4b71-a378-36824fe5f0e9.svg",
@@ -725,34 +741,38 @@
       "oto galeri programı",
       "galeri takip programı",
       "ikinci el araç faturası",
-      "araç kiralama programı",
-      "özel matrah fatura"
+      "özel matrah fatura",
+      "galeri kâr hesabı"
     ],
     "link_to": "product",
-    "menu_text": "Araç kartı, alış-satış, kiralama ve tahsilat",
+    "menu_text": "Araç alış-satış, masraf, kâr ve özel matrahlı e-Fatura",
     "name": "Lanista Oto Galeri",
     "order": 13,
     "pains": [
       {
         "pain": "Bir araçtan ne kazandığımı bilmiyorum",
-        "solution": "Alış, ekspertiz, bakım ve diğer masraflar araç kartında toplanır; satışta kâr görünür."
+        "solution": "Alış, ekspertiz, bakım ve diğer masraflar araç kartında toplanacak; satışta aracın kârı görünecek."
       },
       {
         "pain": "İkinci el araç faturası karışık",
-        "solution": "İkinci el araç satışı için özel matrahlı fatura uygulamada hazır."
+        "solution": "Özel matrahlı e-Fatura: KDV, satış bedeli ile alış bedeli arasındaki fark üzerinden hesaplanır. Alış ve satış bedeli araç kartından gelecek."
       },
       {
-        "pain": "Kiralık araçların ödemeleri takip edilemiyor",
-        "solution": "Kiralama başına tahsilat planı; geciken ödeme listede kırmızı görünür."
+        "pain": "Kaporayı defterde tutuyorum",
+        "solution": "Kapora araca bağlı kaydedilecek; satış olursa tahsilattan düşülecek, müşteri vazgeçerse ayrıca görünecek."
+      },
+      {
+        "pain": "Noter devrini ayrıca takip ediyorum",
+        "solution": "Noter satışının tarihi ve devir bilgisi aracın kartında duracak."
       }
     ],
-    "sector": "İkinci el araç alım-satımı ve araç kiralama yapanlar",
-    "seo_description": "İkinci el araç galerileri ve kiralama için araç kartı, alış-satış, masraf ve kâr takibi, kiralama tahsilatı ve özel matrahlı araç faturası.",
+    "sector": "İkinci el araç alım-satımı yapan galeriler",
+    "seo_description": "İkinci el araç galerileri için araç kartı, alış-satış, masraf ve kâr takibi, kapora, noter devri ve özel matrahlı e-Fatura. Ön kayıt açık.",
     "seo_title": "Oto Galeri Programı | Lanista Oto Galeri",
     "slug": "oto-galeri",
-    "status": "pilot",
-    "status_note": "1–2 iş gününde hazır",
-    "tagline": "Galerideki her aracın alışı, masrafı, satışı ve kârı tek kartta. Kiralamada sözleşme ve tahsilat takibi."
+    "status": "soon",
+    "status_note": "Yakında · ön kayıt",
+    "tagline": "İkinci el araç alış-satışı, masraf, kâr, kapora ve noter devri tek kartta; özel matrahlı e-Fatura ile birlikte geliyor."
   },
   "d64d9430d051": {
     "einvoice_note": "Tek başına ya da modül olarak",
@@ -766,12 +786,24 @@
         "question": "Lanista özel entegratör mü?"
       },
       {
-        "answer": "Her gelen ya da giden e-belge bir kontör kullanır. Aylık kestiğiniz ve aldığınız fatura sayısına göre size uygun paketi birlikte seçeriz.",
+        "answer": "Gelen ve giden her e-belge 1 kontör kullanır. Yıllık abonelik yoktur: portal kullanımının bedeli kontör paketinin içindedir. Kontörler hesabınıza yüklendiği günden itibaren 12 ay geçerlidir. Aylık kestiğiniz ve aldığınız fatura sayısına göre uygun paketi birlikte seçeriz.",
         "question": "Kontör nedir, ne kadar gerekir?"
       },
       {
         "answer": "Evet, GİB başvurusu için gerekir. Temini ve başvuruyu kurulum sırasında birlikte tamamlarız.",
         "question": "e-İmza ya da mali mühür gerekir mi?"
+      },
+      {
+        "answer": "Ödemeden sonra başvurunuzu Turkcell e-Şirket'e iletiriz. Hesabınız Turkcell tarafında mali mühür ya da e-İmza ile etkinleştirildiğinde fatura kesmeye başlarsınız. Süre Turkcell ve GİB adımlarına bağlı olduğu için kesin bir süre vermiyoruz; başvurunun hangi adımda olduğunu panelde görürsünüz.",
+        "question": "Ödemeden sonra ne zaman fatura kesmeye başlarım?"
+      },
+      {
+        "answer": "Kontörünüz bitince yeni fatura kesemezsiniz; gelen faturalar ise gelmeye devam eder. Gelen faturaların kontörü, yeni paket aldığınızda bakiyenizden düşülür.",
+        "question": "Kontörüm biterse ne olur?"
+      },
+      {
+        "answer": "Panelde Ayarlar › Kontör bölümünden, bu sayfadaki e-Fatura portalı paketlerinden alırsınız. Kontör sayfasındaki paketler, e-Fatura portalı dışındaki kullanımlar (sektör uygulamaları ve kendi programınız) içindir.",
+        "question": "Ek kontörü nereden alırım?"
       },
       {
         "answer": "Evet. e-Fatura, Lanista Yedek Parça, Oto Servis, Nalbur gibi sektör uygulamalarına satın alırken eklenen bir modüldür. Faturayı satışı girdiğiniz ekrandan kesersiniz.",
@@ -783,6 +815,17 @@
       }
     ],
     "feature_groups": [
+      {
+        "items": [
+          "1. Kayıt olun",
+          "2. Kontör paketinizi seçin",
+          "3. Kartınızla ödeyin",
+          "4. Turkcell e-Şirket başvurunuzu biz göndeririz",
+          "5. Mali mühür ya da e-İmza ile aktivasyon (Turkcell tarafında yapılır)",
+          "6. İlk faturanızı kesin"
+        ],
+        "title": "Kayıttan ilk faturaya"
+      },
       {
         "items": [
           "e-Fatura ve e-Arşiv fatura",
