@@ -68,11 +68,11 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 | `featured` | boolean | |
 | `order` | integer | |
 
-Mevcut kayıtlar: fiyatların tek kaynağı Lanista projesindeki `claude/fiyat-kararlari.md` (5 Ara 2026 kararları, **KDV dahil**). Özet:
+Mevcut kayıtlar: fiyatların tek kaynağı Lanista `.internal/urun-matrisi.md` (KDV dahil); başka belgedeki rakam kullanılmaz. Özet (8 Ara 2026):
 
 | Ürün | Temel | e-Faturalı | Not |
 |---|---|---|---|
-| e-Fatura | — | 2.900 TL / yıl | 200 hediye kontör, 2 kullanıcı |
+| e-Fatura portalı | — | Abonelik yok | Portal dahil kontör paketleri (aşağıda), 2 kullanıcı |
 | Ön Muhasebe | 6.300 TL / yıl | 9.900 TL / yıl | 300 kontör, 5 kullanıcı |
 | Yedek Parça | 8.700 TL / yıl | 12.300 TL / yıl | Kendi sunucusunda: 30.000 TL + 9.000 TL / yıl |
 | Nalbur | 9.900 TL / yıl | 13.500 TL / yıl | |
@@ -80,6 +80,7 @@ Mevcut kayıtlar: fiyatların tek kaynağı Lanista projesindeki `claude/fiyat-k
 
 Eklentiler (yıllık, kurulum başına): Ön Muhasebe 3.600 · Şube ve Depo 3.600 · Stok 1.800 · Tezgâh 1.800 · Ek kullanıcı 720. Eklentiler ve SMS fiyatsız `plans` satırı olarak (kartların altında "Ad: not") gösterilir.
 Kontör (12 ay geçerli): 100 = 480 · 250 = 1.100 · 500 = 1.900 · 1.000 = 3.000 · 2.500 = 6.500 · 5.000 = 11.500 · 10.000 = 21.000 · 20.000 = 34.000 · 50.000 = 70.000 · 100.000 = 120.000; üzeri teklifle.
+Portal dahil kontör (e-Fatura portalı, 12 ay geçerli; "Satın al" → `app.lanista.com.tr/panel/kayit?urun=efatura&paket=P<kontör>`): 100 = 1.000 · 250 = 2.000 · 500 = 3.400 · 1.000 = 4.900 · 2.500 = 9.000 · 5.000 = 14.000 · 10.000 = 24.000 · 20.000 = 37.000. Portal müşterisi kontörü panelden alır; landing'in kimliksiz kontör satışı yalnız sadece-kontör listesidir.
 SMS: modül 1.800 TL tek seferlik (1.000 SMS hediye); 1.000 = 420 · 3.000 = 1.050 · 5.000 = 1.260 · 10.000 = 2.300.
 
 **`legal-pages`** (doküman, markdown): `{{kep}}`, `{{kurulum_suresi}}` build sırasında doldurulur. `{{urun}}`, `{{paket}}`, `{{tutar}}` landing'de genel ifadeyle gösterilir; siparişe özel değerleri ürün backend'i kendi ÖBF/MSS ekranında doldurur.

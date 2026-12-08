@@ -224,3 +224,12 @@ Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her
 - [x] Kontör ürünü canlı (`live`); SSS'ye 12 ay geçerlilik, Hakkımızda'da Kontör, Ön Muhasebe, Oto Servis, Nalbur "satışta"
 - [x] Yasal metinler: bulut planlarında isteğe bağlı otomatik yenileme ve kart saklama (göç 0036): Mesafeli Satış md. 4.1, 4.4, 7; Ön Bilgilendirme md. 4, 6; Teslimat md. 7; İşlem Rehberi md. 4; Hakkımızda; Gizlilik; KVKK 2.3. Kendi sunucusunda kurulumlar kendiliğinden yenilenmez. Bulut plan notları "her yıl kayıtlı kartınızdan yenilenir"
 - [ ] Turkcell e-Şirket adı/logosu (beklemede) (`company.einvoice_provider`): DBS Gizlilik Sözleşmesi md. 12 gereği yazılı izin gelmeden konmaz
+
+## e-Fatura portalı ve Oto Galeri (2026-12-08, iş listesi madde 208)
+- [x] e-Fatura "Yıllık" kartı (2.900 / 200 kontör; plan satışa kapalı, N14) kaldırıldı; yerine 8 "portal dahil" kontör kartı (100 = 1.000 … 20.000 = 37.000, 12 ay) ve "Abonelik yok" satırı. "Satın al" → `panel/kayit?urun=efatura&paket=P<kontör>` (platform PR #437)
+- [x] Kontör kartları matrisle eşlendi: fiyatlar ve `validity_months: 12` zaten doğruydu (5 Ara), değişiklik gerekmedi; plan, eklenti, SMS ve Firebase satırları da matrisle aynı
+- [x] e-Fatura sayfası: "Kayıttan ilk faturaya" akışı, kontör SSS'si (gelen ve giden belge başına 1, abonelik yok, 12 ay), başlama zamanı (süre vaadi yok), kontör bitince, ek kontör nereden
+- [x] Oto Galeri: `pilot` → `soon` ("Yakında · ön kayıt"); kiralama ve "özel matrahlı fatura hazır" ifadeleri kaldırıldı; araç alış-satış, masraf, kâr, kapora, noter devri, özel matrahlı e-Fatura; vergi cümleleri yalnız `.internal/analiz/galeri-mevzuat-birincil-kaynak.md`'deki doğrulanmış satırlardan; fiyat yok
+- [ ] Portal kartları yayına, portal listesi (`einvoice.portal_package_prices`) canlıya girildikten ve platform 12.9-7 (PR #437) yayınlandıktan sonra çıkmalı
+- [ ] Yasal metinler (abonelik koşulları, Mesafeli Satış/Ön Bilgilendirme): e-Fatura portalında otomatik yenileme ve kart çekimi yok; kullanıcı onayıyla ayrı iş
+- [ ] Turkcell adı ürün metinlerinde yok ("entegratör"); yazılı izin gelince akış maddesi ve SSS'de ad yazılabilir
