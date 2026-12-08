@@ -1,17 +1,18 @@
 {
   "lastOperation": {
     "entries": [
-      "tr"
+      "d64d9430d051",
+      "d64d9430d051"
     ],
     "locale": "tr",
-    "model": "company",
+    "model": "products",
     "source": "mcp-local",
-    "timestamp": "2026-12-08T21:10:48.823Z",
+    "timestamp": "2026-12-08T21:10:55.825Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 328,
-    "lastSync": "2026-12-08T21:10:48.823Z",
+    "lastSync": "2026-12-08T21:10:55.825Z",
     "locales": [
       "tr",
       "en"
