@@ -52,23 +52,6 @@
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
-  "38eedd63add9": {
-    "billing": "yearly",
-    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura",
-    "featured": true,
-    "includes": [
-      "e-Fatura, e-Arşiv ve diğer e-belgeler",
-      "Yılda 200 hediye kontör",
-      "2 kullanıcı",
-      "Telefon ve WhatsApp desteği"
-    ],
-    "name": "Yıllık",
-    "note": "Ek kullanıcı 720 TL/yıl. Her yıl kayıtlı kartınızdan yenilenir; tutarı 7 gün önce bildiririz, otomatik yenilemeyi istediğiniz an kapatabilirsiniz.",
-    "order": 1,
-    "price_try": 2900,
-    "product": "d64d9430d051",
-    "vat_rate": 20
-  },
   "52f4e338a982": {
     "billing": "one_time",
     "featured": false,
