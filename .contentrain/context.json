@@ -1,34 +1,14 @@
 {
   "lastOperation": {
-    "entries": [
-      "e0f7a1c00100",
-      "e0f7a1c00100",
-      "e0f7a1c00250",
-      "e0f7a1c00250",
-      "e0f7a1c00500",
-      "e0f7a1c00500",
-      "e0f7a1c01000",
-      "e0f7a1c01000",
-      "e0f7a1c02500",
-      "e0f7a1c02500",
-      "e0f7a1c05000",
-      "e0f7a1c05000",
-      "e0f7a1c10000",
-      "e0f7a1c10000",
-      "e0f7a1c20000",
-      "e0f7a1c20000",
-      "e0f7a1c99999",
-      "e0f7a1c99999"
-    ],
     "locale": "tr",
     "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-12-08T16:19:10.642Z",
-    "tool": "contentrain_content_save"
+    "timestamp": "2026-12-08T16:19:15.641Z",
+    "tool": "contentrain_content_delete"
   },
   "stats": {
-    "entries": 330,
-    "lastSync": "2026-12-08T16:19:10.642Z",
+    "entries": 329,
+    "lastSync": "2026-12-08T16:19:15.641Z",
     "locales": [
       "tr",
       "en"
