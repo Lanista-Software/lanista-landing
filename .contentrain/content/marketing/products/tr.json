@@ -794,7 +794,7 @@
         "question": "e-İmza ya da mali mühür gerekir mi?"
       },
       {
-        "answer": "Ödemeden sonra başvurunuzu Turkcell e-Şirket'e iletiriz. Hesabınız Turkcell tarafında mali mühür ya da e-İmza ile etkinleştirildiğinde fatura kesmeye başlarsınız. Süre Turkcell ve GİB adımlarına bağlı olduğu için kesin bir süre vermiyoruz; başvurunun hangi adımda olduğunu panelde görürsünüz.",
+        "answer": "Ödemeden sonra başvurunuzu özel entegratöre iletiriz. Hesabınız entegratör tarafında mali mühür ya da e-İmza ile etkinleştirildiğinde fatura kesmeye başlarsınız. Süre entegratör ve GİB adımlarına bağlı olduğu için kesin bir süre vermiyoruz; başvurunun hangi adımda olduğunu panelde görürsünüz.",
         "question": "Ödemeden sonra ne zaman fatura kesmeye başlarım?"
       },
       {
@@ -820,8 +820,8 @@
           "1. Kayıt olun",
           "2. Kontör paketinizi seçin",
           "3. Kartınızla ödeyin",
-          "4. Turkcell e-Şirket başvurunuzu biz göndeririz",
-          "5. Mali mühür ya da e-İmza ile aktivasyon (Turkcell tarafında yapılır)",
+          "4. Entegratör başvurunuzu biz göndeririz",
+          "5. Mali mühür ya da e-İmza ile aktivasyon (entegratör tarafında yapılır)",
           "6. İlk faturanızı kesin"
         ],
         "title": "Kayıttan ilk faturaya"
