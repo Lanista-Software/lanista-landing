@@ -404,6 +404,157 @@
     "product": "57a440641db8",
     "vat_rate": 20
   },
+  "e0f7a1c00100": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P100",
+    "credits": 100,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 8 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "100 kontör",
+    "order": 1,
+    "price_try": 1000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c00250": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P250",
+    "credits": 250,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 21 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "250 kontör",
+    "order": 2,
+    "price_try": 2000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c00500": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P500",
+    "credits": 500,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 42 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "500 kontör",
+    "order": 3,
+    "price_try": 3400,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c01000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P1000",
+    "credits": 1000,
+    "featured": true,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 83 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "1.000 kontör",
+    "order": 4,
+    "price_try": 4900,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c02500": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P2500",
+    "credits": 2500,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 208 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "2.500 kontör",
+    "order": 5,
+    "price_try": 9000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c05000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P5000",
+    "credits": 5000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 417 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "5.000 kontör",
+    "order": 6,
+    "price_try": 14000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c10000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P10000",
+    "credits": 10000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 833 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "10.000 kontör",
+    "order": 7,
+    "price_try": 24000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c20000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P20000",
+    "credits": 20000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portalı kullanımı dahil",
+      "Ayda yaklaşık 1.667 belgeye kadar",
+      "Gelen ve giden belge başına 1 kontör",
+      "2 kullanıcı"
+    ],
+    "name": "20.000 kontör",
+    "order": 8,
+    "price_try": 37000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c99999": {
+    "billing": "one_time",
+    "name": "Abonelik yok",
+    "note": "Portal kullanımının bedeli kontör fiyatına dahildir; yıllık ücret ödemezsiniz. Kontörler hesabınıza yüklendiği günden itibaren 12 ay geçerlidir. Kontörünüz azalınca panelden yeni paket alırsınız.",
+    "order": 9,
+    "product": "d64d9430d051"
+  },
   "ef017e1a2ae6": {
     "billing": "yearly",
     "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=yedek_parca",
