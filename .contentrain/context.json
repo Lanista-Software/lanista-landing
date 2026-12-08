@@ -9,12 +9,12 @@
     "locale": "tr",
     "model": "products",
     "source": "mcp-local",
-    "timestamp": "2026-12-08T16:20:46.829Z",
+    "timestamp": "2026-12-08T16:22:03.220Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 328,
-    "lastSync": "2026-12-08T16:20:46.829Z",
+    "lastSync": "2026-12-08T16:22:03.220Z",
     "locales": [
       "tr",
       "en"
