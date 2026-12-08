@@ -769,7 +769,7 @@
         "question": "Do I have to switch to e-invoicing?"
       },
       {
-        "answer": "No. Your invoices are issued and stored on a GİB-approved private integrator's infrastructure. The app, setup, application, training and support come from us.",
+        "answer": "No. Lanista is a Turkcell e-Şirket solution partner. Your invoices are issued and stored on Turkcell e-Şirket, a GİB-approved private integrator. The app, setup, application, training and support come from us.",
         "question": "Is Lanista a private integrator?"
       },
       {
@@ -781,7 +781,7 @@
         "question": "Do I need an e-signature or financial seal?"
       },
       {
-        "answer": "After payment we send your application to the private integrator. You can start invoicing once the integrator activates your account with your financial seal or e-signature. The timing depends on the integrator and GİB steps, so we do not promise a fixed time; you can follow the application step in the panel.",
+        "answer": "After payment we send your application to Turkcell e-Şirket. You can start invoicing once Turkcell e-Şirket activates your account with your financial seal or e-signature. The timing depends on Turkcell e-Şirket and GİB steps, so we do not promise a fixed time; you can follow the application step in the panel.",
         "question": "When can I start invoicing after paying?"
       },
       {
@@ -807,8 +807,8 @@
           "1. Sign up",
           "2. Choose a credit package",
           "3. Pay by card",
-          "4. We send your application to the integrator",
-          "5. Activation with your financial seal or e-signature (done by the integrator)",
+          "4. We send your application to Turkcell e-Şirket",
+          "5. Activation with your financial seal or e-signature (done by Turkcell e-Şirket)",
           "6. Issue your first invoice"
         ],
         "title": "From sign-up to your first invoice"
