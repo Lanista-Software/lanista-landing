@@ -668,77 +668,98 @@
     "tagline": "Which rack a stored set of tyres is on, who it belongs to and when it's due to be fitted, always in front of you."
   },
   "d27d01aaf36b": {
-    "einvoice_note": "e-Invoice module available",
+    "einvoice_note": "With margin-scheme e-invoicing",
     "faq": [
       {
-        "answer": "The e-invoice threshold for businesses buying, selling or renting motor vehicles is lower than the general one. We check your case together with your accountant.",
-        "question": "Do car dealers have to use e-invoicing?"
+        "answer": "If the dealer bought the car without paying VAT, VAT on the sale is calculated on the difference between the sale and purchase price, not on the full sale price. Three conditions apply: the car was bought without VAT, the dealer holds an authorisation certificate (yetki belgesi), and the car's nature has not changed. Lanista Oto Galeri will issue this as a margin-scheme e-invoice.",
+        "question": "What is the margin scheme (özel matrah)?"
       },
       {
-        "answer": "The groundwork is ready: accounts, sales, payments and e-invoicing are used every day, and the vehicle card view is ready. When you apply, we set it up for your dealership and usually open your account within 1–2 business days.",
-        "question": "What does early access mean?"
+        "answer": "If the sale price does not exceed the purchase price there is no difference, so no VAT is calculated. The sale price should not, however, fall below the car's arm's-length value (emsal bedel). Check unclear sales with your accountant.",
+        "question": "Is there VAT if I sell at a loss?"
+      },
+      {
+        "answer": "No. A deposit forfeited because the buyer walked away is outside the scope of VAT (VAT Circular 60, section 1.2.1).",
+        "question": "Is VAT due on a forfeited deposit?"
+      },
+      {
+        "answer": "Lanista Oto Galeri will go on sale together with margin-scheme e-invoicing. We will announce the date and price when sales open. Pre-register and we will call you first. Pre-registration is free.",
+        "question": "When can I use it, and what does it cost?"
       }
     ],
     "feature_groups": [
       {
         "items": [
-          "Vehicle card: plate, chassis, model, mileage",
-          "Purchase and cost records",
-          "Profit per vehicle"
+          "Car card: plate, chassis no., model, mileage",
+          "Purchase price and seller",
+          "Sale and payment",
+          "Customer account"
         ],
-        "title": "Vehicles"
+        "title": "Buying and selling"
       },
       {
         "items": [
-          "Sales and payments",
-          "Rentals and payment plans",
-          "Customer accounts"
+          "Record inspection, service and paint costs on the car",
+          "Profit per car: sale, purchase and costs together"
         ],
-        "title": "Sales and rentals"
+        "title": "Costs and profit"
       },
       {
         "items": [
-          "e-Invoice module: add it when you buy",
-          "Used car (special base) invoices"
+          "Deposits tied to the car",
+          "Forfeited deposits shown separately",
+          "Notary sale date and transfer details"
+        ],
+        "title": "Deposits and notary transfer"
+      },
+      {
+        "items": [
+          "Margin-scheme e-invoice: VAT on the sale–purchase difference",
+          "Purchase and sale prices come from the car card"
         ],
         "title": "Invoicing"
       }
     ],
     "group": "isletme",
-    "hero_text": "Record each car by plate and chassis number, add its purchase and costs, and issue the invoice when you sell. Payments for rented cars are in the same place.",
-    "hero_title": "Every car's numbers on one card",
+    "hero_text": "Keep each car's purchase, costs, deposit and notary transfer on one card; see the profit when you sell and issue the margin-scheme e-invoice from the same place. Pre-register and hear first when sales open.",
+    "hero_title": "Every car in your dealership on one card",
     "icon": "ri-car-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/d59c93d8-a418-4b71-a378-36824fe5f0e9.svg",
     "keywords": [
-      "car dealer software Turkey",
-      "used car dealer app",
-      "car rental software"
+      "car dealership software",
+      "used car invoice",
+      "margin scheme invoice",
+      "dealership profit tracking"
     ],
     "link_to": "product",
-    "menu_text": "Vehicle cards, buying and selling, rentals and payments",
+    "menu_text": "Car purchases and sales, costs, profit, margin e-invoices",
     "name": "Lanista Car Dealer",
     "order": 13,
     "pains": [
       {
-        "pain": "I don't know what I made on a car",
-        "solution": "Purchase, inspection, repairs and other costs are collected on the vehicle card; profit shows at sale."
+        "pain": "I don't know what I earn on each car",
+        "solution": "Purchase, inspection, service and other costs will collect on the car card; the car's profit will show when you sell."
       },
       {
-        "pain": "Used car invoices are complicated",
-        "solution": "The special-base invoice for used car sales is built in."
+        "pain": "Used car invoices are confusing",
+        "solution": "Margin-scheme e-invoice: VAT is calculated on the difference between the sale and purchase price. Both prices will come from the car card."
       },
       {
-        "pain": "Rental payments are hard to track",
-        "solution": "A payment plan per rental; late payments show in red."
+        "pain": "I track deposits in a notebook",
+        "solution": "Deposits will be tied to the car; deducted from the payment if the sale goes ahead, shown separately if the buyer walks away."
+      },
+      {
+        "pain": "I track notary transfers separately",
+        "solution": "The notary sale date and transfer details will stay on the car card."
       }
     ],
-    "sector": "Used car dealers and car rental businesses",
-    "seo_description": "For used car dealers and rentals in Turkey: vehicle cards, buying and selling, costs and profit, rental payments and special-base vehicle invoices.",
-    "seo_title": "Car Dealer Software | Lanista Car Dealer",
+    "sector": "Used car dealerships",
+    "seo_description": "For used car dealers: car card, purchases, sales, costs and profit, deposits, notary transfers and margin-scheme e-invoices. Pre-register now.",
+    "seo_title": "Car Dealership Software | Lanista Oto Galeri",
     "slug": "oto-galeri",
-    "status": "pilot",
-    "status_note": "Ready in 1–2 days",
-    "tagline": "Purchase, costs, sale and profit of every car on one card. Contracts and payment tracking for rentals."
+    "status": "soon",
+    "status_note": "Soon · pre-register",
+    "tagline": "Used car purchases and sales, costs, profit, deposits and notary transfers on one card; arriving together with margin-scheme e-invoicing."
   },
   "d64d9430d051": {
     "einvoice_note": "Standalone or as a module",
@@ -748,16 +769,28 @@
         "question": "Do I have to switch to e-invoicing?"
       },
       {
-        "answer": "No. Your invoices are issued and stored on a GİB-approved private integrator's infrastructure. The app, setup, application, training and support come from us.",
+        "answer": "No. Lanista is a Turkcell e-Şirket solution partner. Your invoices are issued and stored on Turkcell e-Şirket, a GİB-approved private integrator. The app, setup, application, training and support come from us.",
         "question": "Is Lanista a private integrator?"
       },
       {
-        "answer": "Each incoming or outgoing e-document uses one credit. We pick the right package together based on how many invoices you issue and receive each month.",
+        "answer": "Each incoming or outgoing e-document uses one credit. There is no yearly subscription: the portal fee is included in the credit package. Credits stay valid for 12 months from the day they are loaded to your account. We pick the right package together based on how many invoices you issue and receive each month.",
         "question": "What is a credit (kontör) and how many do I need?"
       },
       {
         "answer": "Yes, the GİB application requires one. We complete it with you during setup.",
         "question": "Do I need an e-signature or financial seal?"
+      },
+      {
+        "answer": "After payment we send your application to Turkcell e-Şirket. You can start invoicing once Turkcell e-Şirket activates your account with your financial seal or e-signature. The timing depends on Turkcell e-Şirket and GİB steps, so we do not promise a fixed time; you can follow the application step in the panel.",
+        "question": "When can I start invoicing after paying?"
+      },
+      {
+        "answer": "When credits run out you cannot issue new invoices; incoming invoices keep arriving. Their credits are deducted from your balance when you buy a new package.",
+        "question": "What happens when my credits run out?"
+      },
+      {
+        "answer": "In the panel under Settings › Credits, from the e-Fatura portal packages on this page. The packages on the Credits page are for use outside the e-Fatura portal (sector apps and your own software).",
+        "question": "Where do I buy more credits?"
       },
       {
         "answer": "Yes. e-Invoicing is a module you add when buying a Lanista sector app such as Auto Parts, Auto Service or Hardware Store. You issue the invoice from the same screen where you enter the sale.",
@@ -769,6 +802,17 @@
       }
     ],
     "feature_groups": [
+      {
+        "items": [
+          "1. Sign up",
+          "2. Choose a credit package",
+          "3. Pay by card",
+          "4. We send your application to Turkcell e-Şirket",
+          "5. Activation with your financial seal or e-signature (done by Turkcell e-Şirket)",
+          "6. Issue your first invoice"
+        ],
+        "title": "From sign-up to your first invoice"
+      },
       {
         "items": [
           "e-Fatura and e-Arşiv invoices",

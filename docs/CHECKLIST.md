@@ -141,7 +141,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [ ] Rehberlerin yıllık kontrolü: her ocakta GİB'deki 509 güncel hâli; değişirse `checked_at` ve metin
 - [ ] Kontör paketleri sayfası + kontör hesaplayıcı: fiyatlar kesinleşince
 - [ ] Mali müşavir iş ortaklığı sayfası: program koşulları kesinleşince
-- [ ] Turkcell / sağlayıcı adı: sözleşme imzalanınca
+- [x] Turkcell / sağlayıcı adı: kullanıcı kararı 9 Ara 2026 ("Turkcell çözüm ortağı ibareleri eklensin, sorun yok")
 - [x] Search Console dizine ekleme isteği (2026-11-23, Claude/Chrome): /e-donusum/, /rehber/ + 4 rehber, /van-yazilim/, /dogu-anadolu-yazilim/, /ic-anadolu-yazilim/
 - [ ] 2–3 hafta sonra (≈2026-12-10) dizin durumu ve sorgu kontrolü
 
@@ -223,4 +223,14 @@ Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her
 - [x] Ürün metinleri kodla doğrulandı: Nalbur'da olmayan özellikler kaldırıldı (şantiye bazında cari/ekstre, teslim imzası, kredi limiti, teklif → satış, torba/ton birimi; çek-senet → Ön Muhasebe eklentisi); Oto Servis'te olmayan km/tarih bakım hatırlatma SMS'i kaldırıldı, ana mesaj plakaya göre servis geçmişi (garanti kontrolü); Ön Muhasebe'de çek-senet ve banka ekstresi yol haritasından özelliklere; Yedek Parça'da SMS bakiyesi özelliklere
 - [x] Kontör ürünü canlı (`live`); SSS'ye 12 ay geçerlilik, Hakkımızda'da Kontör, Ön Muhasebe, Oto Servis, Nalbur "satışta"
 - [x] Yasal metinler: bulut planlarında isteğe bağlı otomatik yenileme ve kart saklama (göç 0036): Mesafeli Satış md. 4.1, 4.4, 7; Ön Bilgilendirme md. 4, 6; Teslimat md. 7; İşlem Rehberi md. 4; Hakkımızda; Gizlilik; KVKK 2.3. Kendi sunucusunda kurulumlar kendiliğinden yenilenmez. Bulut plan notları "her yıl kayıtlı kartınızdan yenilenir"
-- [ ] Turkcell e-Şirket adı/logosu (beklemede) (`company.einvoice_provider`): DBS Gizlilik Sözleşmesi md. 12 gereği yazılı izin gelmeden konmaz
+- [x] Turkcell e-Şirket adı (`company.einvoice_provider` = "Turkcell e-Şirket"; e-Dönüşüm ürün sayfalarında "Turkcell e-Şirket çözüm ortağıyız" bandı): kullanıcı kararı 9 Ara 2026. Logo yok: resmi dosya gelince `einvoice_provider_logo`'ya girilir
+
+## e-Fatura portalı ve Oto Galeri (2026-12-08, iş listesi madde 208)
+- [x] e-Fatura "Yıllık" kartı (2.900 / 200 kontör; plan satışa kapalı, N14) kaldırıldı; yerine 8 "portal dahil" kontör kartı (100 = 1.000 … 20.000 = 37.000, 12 ay) ve "Abonelik yok" satırı. "Satın al" → `panel/kayit?urun=efatura&paket=P<kontör>` (platform PR #437)
+- [x] Kontör kartları matrisle eşlendi: fiyatlar ve `validity_months: 12` zaten doğruydu (5 Ara), değişiklik gerekmedi; plan, eklenti, SMS ve Firebase satırları da matrisle aynı
+- [x] e-Fatura sayfası: "Kayıttan ilk faturaya" akışı, kontör SSS'si (gelen ve giden belge başına 1, abonelik yok, 12 ay), başlama zamanı (süre vaadi yok), kontör bitince, ek kontör nereden
+- [x] Oto Galeri: `pilot` → `soon` ("Yakında · ön kayıt"); kiralama ve "özel matrahlı fatura hazır" ifadeleri kaldırıldı; araç alış-satış, masraf, kâr, kapora, noter devri, özel matrahlı e-Fatura; vergi cümleleri yalnız `.internal/analiz/galeri-mevzuat-birincil-kaynak.md`'deki doğrulanmış satırlardan; fiyat yok
+- [ ] Portal kartları yayına: portal listesi (`einvoice.portal_package_prices`) canlıda ✅ (8 Ara 23:35, yönetim); kalan şart platform 12.9-7'nin (PR #437, kayıt → ödeme) etiketlenip yayınlanması (9 Ara gecesi hedef)
+- [ ] Yasal metinler (abonelik koşulları, Mesafeli Satış/Ön Bilgilendirme): e-Fatura portalında otomatik yenileme ve kart çekimi yok; kullanıcı onayıyla ayrı iş
+- [x] Turkcell adı e-Fatura ürün metinlerinde (tr + en): "Lanista özel entegratör mü?" SSS'si, başvuru SSS'si ve "Kayıttan ilk faturaya" 4–5. adımlar (9 Ara 2026, kullanıcı kararı)
+- [ ] Kontör (sadece-kontör) kartlarında `checkout_url` yok: "Satın almak için yazın" forma gider. Hub `/public/kontor/checkout` hazır ama landing'de form yok (karar 2026-11-19: landing'de ödeme kodu yok; platform iş listesi 225). Kimliksiz online kontör satışı istenirse ayrı iş, kullanıcı kararı

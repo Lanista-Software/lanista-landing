@@ -52,23 +52,6 @@
     "product": "f0aca951b8a9",
     "vat_rate": 20
   },
-  "38eedd63add9": {
-    "billing": "yearly",
-    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura",
-    "featured": true,
-    "includes": [
-      "e-Fatura, e-Arşiv and other e-documents",
-      "200 free credits a year",
-      "2 users",
-      "Phone and WhatsApp support"
-    ],
-    "name": "Annual",
-    "note": "Extra user 720 TL/year. Renews every year from your saved card; we tell you the amount 7 days before, and you can turn off automatic renewal at any time.",
-    "order": 1,
-    "price_try": 2900,
-    "product": "d64d9430d051",
-    "vat_rate": 20
-  },
   "52f4e338a982": {
     "billing": "one_time",
     "featured": false,
@@ -403,6 +386,157 @@
     "price_try": 9900,
     "product": "57a440641db8",
     "vat_rate": 20
+  },
+  "e0f7a1c00100": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P100",
+    "credits": 100,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 8 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "100 credits",
+    "order": 1,
+    "price_try": 1000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c00250": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P250",
+    "credits": 250,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 21 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "250 credits",
+    "order": 2,
+    "price_try": 2000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c00500": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P500",
+    "credits": 500,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 42 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "500 credits",
+    "order": 3,
+    "price_try": 3400,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c01000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P1000",
+    "credits": 1000,
+    "featured": true,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 83 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "1,000 credits",
+    "order": 4,
+    "price_try": 4900,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c02500": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P2500",
+    "credits": 2500,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 208 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "2,500 credits",
+    "order": 5,
+    "price_try": 9000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c05000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P5000",
+    "credits": 5000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 417 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "5,000 credits",
+    "order": 6,
+    "price_try": 14000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c10000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P10000",
+    "credits": 10000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 833 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "10,000 credits",
+    "order": 7,
+    "price_try": 24000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c20000": {
+    "billing": "one_time",
+    "checkout_url": "https://app.lanista.com.tr/panel/kayit?urun=efatura&paket=P20000",
+    "credits": 20000,
+    "featured": false,
+    "includes": [
+      "e-Fatura portal use included",
+      "Up to about 1,667 documents a month",
+      "1 credit per incoming or outgoing document",
+      "2 users"
+    ],
+    "name": "20,000 credits",
+    "order": 8,
+    "price_try": 37000,
+    "product": "d64d9430d051",
+    "validity_months": 12,
+    "vat_rate": 20
+  },
+  "e0f7a1c99999": {
+    "billing": "one_time",
+    "name": "No subscription",
+    "note": "The portal fee is included in the credit price; there is no yearly fee. Credits stay valid for 12 months from the day they are loaded to your account. When credits run low, you buy a new package in the panel.",
+    "order": 9,
+    "product": "d64d9430d051"
   },
   "ef017e1a2ae6": {
     "billing": "yearly",
