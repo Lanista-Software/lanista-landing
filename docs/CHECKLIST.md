@@ -207,7 +207,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 
 ## 12. Performans incelemesi ve Van önceliği (2026-12-01)
 Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her şey için Van ile ilgili aramalarda en üstte çıkmak. Ama il dışından gelen trafiği kaybetmek istemem; Türkiye'ye ve dünyaya dijital hizmet veriyoruz."
-- [x] `scripts/rapor.sh`: GA4 + Search Console ham verisini `reports/<tarih>/` altına yazar (Mac'te gcloud oturumuyla çalışır)
+- [x] ~~`scripts/rapor.sh`~~ kaldırıldı (2026-12-09; `lanista-parca-katalog` servis hesabı silindi). Rapor artık `.internal/scripts/analytics-rapor.mjs` ile alınıyor (2026-12-08); `docs/analytics.md` güncellendi
 - [x] Rehber meta başlık/açıklamaları 2. tur (6–8. sırada TO ~%0; `| Lanista` eki kaldırıldı, sorgu ifadeleri öne alındı)
 - [x] Rehber özetinin altına CTA kutusu: maliyet analizi (`guide_cta_top`) + Lanista e-Fatura linki (`guide_product`)
 - [x] `/van-yazilim/` güçlendirildi: başlık "Van Yazılım Firması | Web Tasarım, Mobil, e-Fatura", "Van'da web tasarım" bölümü, esnaf programları güncel liste, 2 yeni SSS
