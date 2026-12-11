@@ -1,18 +1,14 @@
 {
   "lastOperation": {
-    "entries": [
-      "d64d9430d051",
-      "d64d9430d051"
-    ],
     "locale": "tr",
-    "model": "products",
-    "source": "mcp-local",
-    "timestamp": "2026-12-08T21:10:55.825Z",
-    "tool": "contentrain_content_save"
+    "model": "leads",
+    "source": "mcp-studio",
+    "timestamp": "2026-12-11T13:05:40.532Z",
+    "tool": "merge"
   },
   "stats": {
-    "entries": 328,
-    "lastSync": "2026-12-08T21:10:55.825Z",
+    "entries": 323,
+    "lastSync": "2026-12-11T13:05:40.532Z",
     "locales": [
       "tr",
       "en"
