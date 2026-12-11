@@ -31,5 +31,16 @@
     "page": "/iletisim/",
     "subject": "TEST - silinebilir",
     "type": "contact"
+  },
+  "d70d6c86c433b1d4541f300a": {
+    "email": "ysrgdr8@gmail.com",
+    "kvkk_consent": true,
+    "language": "tr",
+    "message": "Merhaba \nBen Mehmet Akif Ersoy üniversitesi Yazılım Mühendisliği 4. Sınıf öğrencisiyim. Bahar döneminde okulumuzun zorunlu staj sürecinde, lanista bünyesinde staj yapma imkanı olup olmadığını öğrenmek istiyorum. Van’da yaşıyorum. \n\nDeğerlendirmenize sunar, geri dönüşünüzü rica ederim.\n\nİyi çalışmalar dilerim. \nYaşar Güder",
+    "name": "Yaşar Güder",
+    "page": "/iletisim/",
+    "phone": "05522982130",
+    "subject": "İletişim",
+    "type": "contact"
   }
 }
