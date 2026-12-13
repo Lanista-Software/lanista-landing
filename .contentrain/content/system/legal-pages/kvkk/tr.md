@@ -4,7 +4,7 @@ description: 6698 sayılı KVKK kapsamında kişisel verilerin hangi amaçla, ha
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-14
 reviewed: "true"
 slug: kvkk
 ---
@@ -40,7 +40,7 @@ Ticari elektronik ileti (kampanya, tanıtım) göndermek için ayrıca, isteğe 
 ### 2.3. Satış, ödeme ve fatura
 
 - **Veriler:** Ad-soyad veya unvan, T.C. kimlik numarası veya vergi numarası, vergi dairesi, adres, telefon, e-posta, sipariş bilgileri, ödeme sonucu, onay kayıtları (tarih, saat, metin sürümü), otomatik yenileme onayı (tarih, onayı veren kullanıcı, IP adresi), kayıtlı kartın özeti (iyzico kart anahtarı, son dört hane, kart tipi, banka adı), fatura bilgileri.
-- **Amaç:** Siparişi almak, sözleşmeyi kurmak ve ifa etmek, kurulumu yapmak, fatura düzenlemek, yenileme hatırlatması yapmak, destek vermek, yasal saklama yükümlülüklerini yerine getirmek, olası uyuşmazlıklarda hakkımızı korumak.
+- **Amaç:** Siparişi almak, sözleşmeyi kurmak ve ifa etmek, kurulumu yapmak, fatura düzenlemek, faturayı ve hesap bildirimlerini e-postayla iletmek, yenileme hatırlatması yapmak, destek vermek, yasal saklama yükümlülüklerini yerine getirmek, olası uyuşmazlıklarda hakkımızı korumak.
 - **Hukuki sebep:** Sözleşmenin kurulması ve ifası (md.5/2-c), hukuki yükümlülüğümüzü yerine getirmek (md.5/2-ç; vergi ve ticaret mevzuatı), bir hakkın tesisi, kullanılması veya korunması (md.5/2-e).
 
 Kart numaranız Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart verilerini, kaydedilen kartlar dahil, kendi sorumluluğunda işler.
@@ -56,6 +56,8 @@ Kart numaranız Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart
 İşletmeler, uygulamaya kendi müşterilerinin adını, telefonunu, araç plakasını, satış, borç ve tahsilat bilgilerini girer. **Bu veriler bakımından veri sorumlusu, uygulamayı kullanan işletmedir. Lanista veri işleyendir.** Bu verileri yalnız işletmenin talimatıyla ve hizmeti sunmak için işleriz. Bu verileri kendi amaçlarımız için kullanmayız, satmayız.
 
 İşletme isterse, vadesi geçen borç için müşterisine SMS hatırlatması gönderilir. Bu SMS'ler İleti Merkezi aracılığıyla gönderilir. Hatırlatma SMS'leri bilgilendirme amaçlıdır, reklam içermez.
+
+İşletme isterse faturasını müşterisine e-postayla gönderir. Bu e-postalar Resend aracılığıyla, işletmenin adıyla gönderilir. Alıcı adresi, konu, metin ve ek yalnız gönderim sırasında işlenir; Lanista'nın sistemlerinde saklanmaz, yalnız gönderim sayısı tutulur.
 
 Bir işletmenin müşterisiyseniz ve verilerinizle ilgili talebiniz varsa öncelikle o işletmeye başvurmalısınız. Bize ulaşan talepleri ilgili işletmeye iletiriz.
 
@@ -78,6 +80,9 @@ Verilerinizi yalnız yukarıdaki amaçlar için ve gerektiği kadar şu taraflar
 | Google Firebase (Google) | Uygulama verilerinin ve hesapların barındırılması (Avrupa bölgesi) |
 | Google Analytics (Google) | Yalnız onay verirseniz site kullanım ölçümü |
 | İleti Merkezi | İşletmelerin müşterilerine hatırlatma SMS'lerinin gönderilmesi |
+| Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının barındırılması, veritabanı ve dosya depolama |
+| Resend | Fatura ve hesap bildirimi e-postalarının gönderilmesi (Avrupa bölgesi sunucu) |
+| Turkcell e-Şirket | e-Fatura, e-Arşiv ve e-İrsaliye belgelerinin düzenlenmesi ve GİB'e iletilmesi (özel entegratör) |
 | Mali müşavir | Fatura, muhasebe ve vergi işlemleri |
 | Yetkili kamu kurum ve kuruluşları, mahkemeler | Kanuni yükümlülükler ve hukuki talepler |
 
@@ -85,7 +90,7 @@ Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız veya kiralamayı
 
 ## 4. Yurt dışına aktarım
 
-Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Uygulama verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
+Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Uygulama verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
 
 ## 5. Verileri nasıl topluyoruz?
 
@@ -135,6 +140,7 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 
 
