@@ -4,7 +4,7 @@ description: What information we collect on the Lanista website and in our apps,
 group: legal
 order: 5
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-15
 reviewed: "true"
 slug: gizlilik
 ---
@@ -58,7 +58,10 @@ We share it only with the following parties we work with to provide the service,
 
 - **iyzico:** payment processing,
 - **Contentrain Studio:** storing submissions from the site's forms,
-- **Google Firebase:** hosting app data (Europe region),
+- **Cloudflare:** hosting the cloud app and business data (EU jurisdiction),
+- **Google Firebase:** sign-in, notifications and hosting data of dedicated installations (Europe region),
+- **Resend:** sending invoice and account notification e-mails,
+- **Turkcell e-Şirket:** issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB),
 - **Google Analytics:** site statistics, only with your consent,
 - **İleti Merkezi:** sending reminder SMS messages,
 - **Our accountant:** accounting and tax matters,
@@ -69,7 +72,7 @@ Some service providers' servers may be located abroad. These transfers are carri
 ## 5. How do we protect your information?
 
 - The site and the app run only over HTTPS (encrypted connection).
-- App data is kept on Google Firebase infrastructure, on servers in the Europe region. Because the data is stored in the cloud, it is not lost even if you lose your phone.
+- Data of the cloud app is kept on Cloudflare infrastructure, on servers in the EU jurisdiction; data of dedicated installations is kept on Google Firebase infrastructure, on servers in the Europe region. Because the data is stored in the cloud, it is not lost even if you lose your phone.
 - Access to accounts is protected by user sign-in. Each business sees only its own data.
 - Within our team, only people who need the data for their work can access it.
 - We sign contracts that include confidentiality obligations with our service providers.
@@ -106,6 +109,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Phone: {{telefon}}
 Email: info@lanista.com.tr
+
 
 
 

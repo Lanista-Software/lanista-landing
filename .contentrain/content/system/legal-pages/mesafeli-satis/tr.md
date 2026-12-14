@@ -4,7 +4,7 @@ description: "Lanista ürünlerinin internetten satışına ilişkin mesafeli sa
 group: legal
 order: 1
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-15
 reviewed: "true"
 slug: mesafeli-satis
 ---
@@ -42,7 +42,7 @@ Bu siparişte satın alınan:
 - Paket: {{paket}}
 - Toplam bedel (KDV dahil): {{tutar}}
 
-Ürün, internet tarayıcısından çalışan ve telefona uygulama gibi eklenebilen (PWA) bulut tabanlı bir iş uygulamasıdır. Bilgisayara ya da telefona ayrıca program kurulması gerekmez. Veriler Google Firebase altyapısında, Avrupa bölgesindeki sunucularda tutulur. Paketin kapsamı (kurulum, müşteri listesinin aktarımı, kullanım süresi, bakım, güncelleme ve destek) sipariş sırasında ürün sayfasında ve onay sayfasında gösterildiği gibidir.
+Ürün, internet tarayıcısından çalışan ve telefona uygulama gibi eklenebilen (PWA) bulut tabanlı bir iş uygulamasıdır. Bilgisayara ya da telefona ayrıca program kurulması gerekmez. Bulut uygulamasında (app.lanista.com.tr) veriler Cloudflare altyapısında, AB yargı bölgesindeki sunucularda tutulur; işletmeye özel (ayrılmış) kurulumlarda veriler Google Firebase altyapısında, Avrupa bölgesindeki sunucularda tutulur. Paketin kapsamı (kurulum, müşteri listesinin aktarımı, kullanım süresi, bakım, güncelleme ve destek) sipariş sırasında ürün sayfasında ve onay sayfasında gösterildiği gibidir.
 
 Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "pilot" olarak gösterilen ürünler için ödeme alınmaz; bu ürünlerde yalnız bekleme listesine kayıt yapılır.
 
@@ -68,7 +68,7 @@ Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "
 
 4.4. Kayıtlı karttan yapılan çekimler, Madde 7.3'teki otomatik yenileme dahil, tek çekimdir; taksit uygulanmaz.
 
-4.4. Lanista, ödemeden sonra Alıcı adına e-Arşiv fatura düzenler ve Alıcı'nın e-posta adresine gönderir.
+4.5. Lanista, ödemeden sonra Alıcı adına e-Arşiv fatura düzenler ve Alıcı'nın e-posta adresine gönderir.
 
 ## Madde 5 – Teslimat ve hesabın kullanıma açılması
 
@@ -156,6 +156,7 @@ Taraflar arasındaki yazışmalarda e-posta ve Lanista'nın sistem kayıtları (
 ## Madde 13 – Yürürlük
 
 Alıcı, onay sayfasında Ön Bilgilendirme Formu'nu ve bu sözleşmeyi okuduğunu ayrı onay kutularıyla onaylar ve "Onayla ve ödemeye geç" düğmesine basar. Sözleşme, ödemenin tamamlanmasıyla kurulur ve yürürlüğe girer. Sözleşmenin bir örneği Alıcı'nın e-posta adresine gönderilir. Bu sözleşme 13 maddeden oluşur.
+
 
 
 
