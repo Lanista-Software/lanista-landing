@@ -4,7 +4,7 @@ description: Lanista sitesinde ve uygulamalarında hangi bilgileri topladığım
 group: legal
 order: 5
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-15
 reviewed: "true"
 slug: gizlilik
 ---
@@ -58,7 +58,10 @@ Yalnız hizmeti sunmak için çalıştığımız şu taraflarla, gerektiği kada
 
 - **iyzico:** ödeme işlemleri,
 - **Contentrain Studio:** site formlarından gelen başvuruların saklanması,
-- **Google Firebase:** uygulama verilerinin barındırılması (Avrupa bölgesi),
+- **Cloudflare:** bulut uygulamasının ve işletme verilerinin barındırılması (AB yargı bölgesi),
+- **Google Firebase:** giriş, bildirimler ve işletmeye özel kurulumların verilerinin barındırılması (Avrupa bölgesi),
+- **Resend:** fatura ve hesap bildirimi e-postalarının gönderilmesi,
+- **Turkcell e-Şirket:** e-Fatura, e-Arşiv ve e-İrsaliye belgelerinin düzenlenmesi ve GİB'e iletilmesi,
 - **Google Analytics:** yalnız onayınızla site istatistikleri,
 - **İleti Merkezi:** hatırlatma SMS'lerinin gönderilmesi,
 - **Mali müşavirimiz:** muhasebe ve vergi işlemleri,
@@ -69,7 +72,7 @@ Bazı hizmet sağlayıcıların sunucuları yurt dışında olabilir. Bu aktarı
 ## 5. Bilgilerinizi nasıl koruyoruz?
 
 - Site ve uygulama yalnız HTTPS (şifreli bağlantı) ile çalışır.
-- Uygulama verileri, Google Firebase altyapısında, Avrupa bölgesindeki sunucularda tutulur. Veriler bulutta saklandığı için telefonunuz kaybolsa da kaybolmaz.
+- Bulut uygulamasının verileri Cloudflare altyapısında, AB yargı bölgesindeki sunucularda; işletmeye özel kurulumların verileri Google Firebase altyapısında, Avrupa bölgesindeki sunucularda tutulur. Veriler bulutta saklandığı için telefonunuz kaybolsa da kaybolmaz.
 - Hesaplara erişim kullanıcı girişiyle korunur. Her işletme yalnız kendi verisini görür.
 - Ekibimizde verilere yalnız işi gereği ihtiyacı olan kişiler erişir.
 - Hizmet sağlayıcılarımızla gizlilik yükümlülüğü içeren sözleşmeler yaparız.
@@ -106,6 +109,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Telefon: {{telefon}}
 E-posta: info@lanista.com.tr
+
 
 
 

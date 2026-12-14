@@ -4,7 +4,7 @@ description: 6698 sayılı KVKK kapsamında kişisel verilerin hangi amaçla, ha
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 reviewed: "true"
 slug: kvkk
 ---
@@ -77,10 +77,10 @@ Verilerinizi yalnız yukarıdaki amaçlar için ve gerektiği kadar şu taraflar
 |---|---|
 | iyzico | Ödeme işleminin yapılması |
 | Contentrain Studio | Site formlarından (iletişim, demo, bekleme listesi) gelen başvuruların saklanması |
-| Google Firebase (Google) | Uygulama verilerinin ve hesapların barındırılması (Avrupa bölgesi) |
+| Google Firebase (Google) | Giriş (kimlik doğrulama), bildirimler ve işletmeye özel (ayrılmış) kurulumların uygulama verilerinin barındırılması (ayrılmış kurulum verileri Avrupa bölgesi) |
 | Google Analytics (Google) | Yalnız onay verirseniz site kullanım ölçümü |
 | İleti Merkezi | İşletmelerin müşterilerine hatırlatma SMS'lerinin gönderilmesi |
-| Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının barındırılması, veritabanı ve dosya depolama |
+| Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının (app.lanista.com.tr) barındırılması: işletme verileri, veritabanı ve dosya depolama (AB yargı bölgesi) |
 | Resend | Fatura ve hesap bildirimi e-postalarının gönderilmesi (Avrupa bölgesi sunucu) |
 | Turkcell e-Şirket | e-Fatura, e-Arşiv ve e-İrsaliye belgelerinin düzenlenmesi ve GİB'e iletilmesi (özel entegratör) |
 | Mali müşavir | Fatura, muhasebe ve vergi işlemleri |
@@ -90,7 +90,7 @@ Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız veya kiralamayı
 
 ## 4. Yurt dışına aktarım
 
-Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Uygulama verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
+Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş ve bildirim hizmetleri Google Firebase üzerinden çalışır. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
 
 ## 5. Verileri nasıl topluyoruz?
 
@@ -140,6 +140,7 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 
 
