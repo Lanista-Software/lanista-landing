@@ -115,6 +115,7 @@
   "kontor.consent_business": "I am buying the credits for my commercial or professional activity.",
   "kontor.consent_contract": "I have read and accept the {preinfo} and the {contract}.",
   "kontor.consent_waiver": "I accept that my right of withdrawal ends when the credits are loaded to my account.",
+  "kontor.consents": "Purchase confirmations",
   "kontor.contract_link": "Distance Sales Contract",
   "kontor.description": "Buy Turkcell e-Şirket credits (e-Invoice, e-Archive, e-Waybill) without a Lanista panel account, with secure card payment.",
   "kontor.error.buyer_address": "Enter the address (at least 5 characters).",
