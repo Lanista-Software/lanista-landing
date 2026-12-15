@@ -9,7 +9,7 @@ reviewed: "true"
 slug: kullanim-kosullari
 ---
 
-These Terms of Use are the agreement governing the use of Lanista's cloud software and related services. By opening an account, placing an order or using the service, you accept these terms. Please read them before accepting. You can download or print a copy of the agreement from this page at any time.
+These Terms of Use are the agreement governing the use of Lanista's cloud software and related services. This agreement is accepted in the ways described in Article 19.4. Please read them before accepting. You can download or print a copy of the agreement from this page at any time.
 
 ## Article 1 – Parties
 
@@ -46,12 +46,13 @@ The natural or legal person or business that enters its details when opening an 
 
 3.1. This agreement concerns the provision of the Service to the Customer and the rights and obligations of the parties.
 
-3.2. The following documents are annexes to this agreement and apply together with it:
+3.2. The following documents apply together with this agreement:
 
 - **[Data Processing Agreement](/en/legal/veri-isleme-sozlesmesi/)** (Annex 1): processing of personal data contained in Customer data.
-- **KVKK Privacy Notice**, **Privacy Policy** and **Cookie Policy**: data that Lanista processes as data controller.
 - Order-specific documents: the **Pre-Contractual Information Form** and the **Distance Sales Contract** (for orders placed online), the order confirmation page and any written quote.
 - The **Current Price List**.
+
+For information on the data Lanista processes as data controller, see the **KVKK Privacy Notice**, the **Privacy Policy** and the **Cookie Policy**. These are information notices; they are not annexes to this agreement and are not subject to acceptance.
 
 3.3. If the documents conflict, the following order applies: (a) on the processing of personal data, the Data Processing Agreement; (b) on the price, term and scope of a specific order, that order's confirmation page, Pre-Contractual Information Form and Distance Sales Contract; (c) on all other matters, this agreement.
 
@@ -279,7 +280,8 @@ In the event of a serious or repeated breach of these rules, Article 13.3 applie
 
 19.3. The parties are independent contracting parties; this agreement does not create a partnership, agency or employer-employee relationship between them.
 
-19.4. This agreement is formed when the Customer accepts it with a separate checkbox when opening an account or placing an order. The accepted version is recorded with its date and time. The agreement consists of 19 articles and the Annex 1 Data Processing Agreement.
+19.4. This agreement is accepted and formed in one of the following ways: (a) in the cloud app, with the separate checkbox on the sign-up screen when opening an account; (b) in dedicated installations, by written acceptance on the quote or order document; (c) for a Customer that used the Service before this agreement was published, by a separate confirmation in the app after notice under Article 16. The accepted version is recorded with its date and time. The agreement consists of 19 articles and the Annex 1 Data Processing Agreement; the order-specific documents and the Current Price List in Article 3.2 apply together with it.
 
 Effective date: 15 December 2026 · Version: 2026-12-15
+
 

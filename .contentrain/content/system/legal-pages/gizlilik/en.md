@@ -59,7 +59,7 @@ We share it only with the following parties we work with to provide the service,
 - **iyzico:** payment processing,
 - **Contentrain Studio:** storing submissions from the site's forms,
 - **Cloudflare:** hosting the cloud app and business data (EU jurisdiction),
-- **Google Firebase:** sign-in, notifications and hosting data of dedicated installations (Europe region),
+- **Google Firebase (Google Cloud EMEA Limited):** sign-in (processed in the USA), notifications and hosting data of dedicated installations (Europe region),
 - **Resend:** sending invoice and account notification e-mails,
 - **Turkcell e-Şirket:** issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB),
 - **Google Analytics:** site statistics, only with your consent,
@@ -86,7 +86,7 @@ Please do not share your password with anyone, and sign out of shared devices in
 - **Form submissions:** Up to 2 years after our last contact.
 - **Waiting list:** Until the product goes on sale or you leave the list.
 - **Sales and invoice records:** For the period required by tax and commercial laws (up to 10 years).
-- **App data:** For as long as the contract continues. When the contract ends, we hand your data over to you if you wish, and then delete it within a reasonable time.
+- **App data:** For as long as the contract continues. When the contract ends, we hand your data over to you if you wish, and then delete it within the periods in Article 12 of the [Terms of Use](/en/legal/kullanim-kosullari/).
 - **Analytics data:** Up to 14 months.
 
 ## 7. Children's privacy
@@ -109,6 +109,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Phone: {{telefon}}
 Email: info@lanista.com.tr
+
 
 
 
