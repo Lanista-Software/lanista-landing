@@ -30,45 +30,23 @@ GA'nın kendi ölçtükleri (geliştirilmiş ölçüm): sayfa görüntüleme, ka
 
 Durum (2026-11-29): 1–3 numaralı adımlar Admin API ile yapıldı (önemli etkinlikler, 11 özel boyut, 14 ay saklama); 4 (Search Console bağlantısı) kullanıcı tarafından panelden yapıldı. 5 isteğe bağlı, yapılmadı.
 
-API erişimi: `ga-admin@lanista-parca-katalog.iam.gserviceaccount.com` servis hesabı mülkte Düzenleyici; anahtar dosyası yok, kimliğe bürünme ile token alınır:
+API erişimi (2026-12-08'den beri): veriyi `Lanista/.internal/scripts/analytics-rapor.mjs` çeker. Repo dışında duran, bağımlılıksız bir Node script'i; ayrı bir servis hesabının anahtarıyla token alır, gcloud oturumu ya da tarayıcı girişi gerekmez. Anahtar ve ayarlar `.internal` altında durur; repoya girmez, sohbete yazdırılmaz.
 
-```
-gcloud auth print-access-token --impersonate-service-account=ga-admin@lanista-parca-katalog.iam.gserviceaccount.com --scopes=https://www.googleapis.com/auth/analytics.edit
-```
+Servis hesabı GA4 mülkünde "Görüntüleyen", Search Console'da (`sc-domain:lanista.com.tr`) "Kısıtlı" kullanıcıdır; yalnızca okur (`analytics.readonly`, `webmasters.readonly`). Panel ayarı değiştirmek (özel boyut, önemli etkinlik) bu hesapla yapılamaz, panelden elle yapılır.
 
-Aynı servis hesabı Search Console'da (`sc-domain:lanista.com.tr`) Kısıtlı kullanıcı: `--scopes=https://www.googleapis.com/auth/webmasters.readonly` ile site haritası, arama performansı ve URL denetimi okunur. GA verisi için `analytics.readonly` (Data API).
+Eski yol kaldırıldı: `ga-admin@lanista-parca-katalog` servis hesabı, proje silindiği için yok; `scripts/rapor.sh` bu yüzden silindi.
 
-(gcloud'un varsayılan giriş uygulaması `analytics.edit` iznini artık vermiyor; bu yüzden servis hesabı.)
+### Hızlı durum raporu
 
-### Hızlı durum raporu (API)
-
-`--scopes` uyarısına ("may not work as expected") rağmen flag gereklidir: onsuz alınan token GA'da "insufficient authentication scopes" hatası verir. GA için `analytics.readonly`, Search Console için `webmasters.readonly` ile ayrı token al.
-
-**zsh tuzağı:** `"…/$P:runReport"` yazma; zsh `$P:r` ifadesini değişken düzenleyicisi sayar ve URL bozulur (yanıt JSON değil HTML 404 olur, `jq` "Invalid numeric literal" verir). Değişkeni süslü parantezle yaz: `"${U}:runReport"`.
+`Lanista` klasöründen:
 
 ```sh
-SA=ga-admin@lanista-parca-katalog.iam.gserviceaccount.com
-T=$(gcloud auth print-access-token --impersonate-service-account=$SA --scopes=https://www.googleapis.com/auth/analytics.readonly 2>/dev/null)
-TS=$(gcloud auth print-access-token --impersonate-service-account=$SA --scopes=https://www.googleapis.com/auth/webmasters.readonly 2>/dev/null)
-U="https://analyticsdata.googleapis.com/v1beta/properties/252432555"
-run(){ curl -s -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/json" "${U}:runReport" -d "$1"; }
-
-# GA: son 14 gün günlük kullanıcı / oturum / görüntüleme / önemli etkinlik
-run '{"dateRanges":[{"startDate":"14daysAgo","endDate":"today"}],"dimensions":[{"name":"date"}],"metrics":[{"name":"activeUsers"},{"name":"sessions"},{"name":"screenPageViews"},{"name":"keyEvents"}],"orderBys":[{"dimension":{"dimensionName":"date"}}]}' \
-  | jq -c '.rows[]? | [.dimensionValues[0].value, (.metricValues|map(.value))]'
-
-# GA: 7 gün CTA tıklamaları (Buton boyutu)
-run '{"dateRanges":[{"startDate":"7daysAgo","endDate":"today"}],"dimensions":[{"name":"customEvent:cta_name"}],"metrics":[{"name":"eventCount"}],"dimensionFilter":{"filter":{"fieldName":"eventName","stringFilter":{"value":"cta_click"}}}}' \
-  | jq -c '.rows[]? | [.dimensionValues[0].value, .metricValues[0].value]'
-
-# Search Console: günlük tıklama / gösterim (veri 2–3 gün gecikmeli)
-S="https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Alanista.com.tr"
-curl -s -X POST -H "Authorization: Bearer $TS" -H "Content-Type: application/json" "${S}/searchAnalytics/query" \
-  -d '{"startDate":"2026-11-16","endDate":"2026-11-30","dimensions":["date"]}' \
-  | jq -c '.rows[]? | [.keys[0], .clicks, .impressions, .position]'
+node .internal/scripts/analytics-rapor.mjs            # son 7 gün, Markdown özet
+node .internal/scripts/analytics-rapor.mjs --days 28  # başka dönem
+node .internal/scripts/analytics-rapor.mjs --json     # ham veri
 ```
 
-Sorgu ve sayfa kırılımı için `dimensions` değerini `["query"]` ya da `["page"]` yap. Site haritası durumu: `curl -s -H "Authorization: Bearer $TS" "${S}/sitemaps"`.
+Çıktı: GA4 (oturum, kullanıcı, etkileşim, önemli etkinlik; günlük, kanal, kaynak, sayfa, olay) ve Search Console (toplam ve önceki dönem, günlük, sorgu, sayfa). Search Console verisi 2–3 gün gecikmeli geldiği için dönem otomatik geri kaydırılır. Sorgu ve sayfa listeleri tıklamaya göre ilk 15 satırdır; gösterime göre daha uzun liste gerekirse script'teki `rowLimit` geçici olarak artırılır.
 
 GA yalnızca çerez onayı veren ziyaretçileri sayar; Search Console organik tıklamaları GA'daki organik oturumlardan yüksek görünür, bu beklenen durumdur.
 
