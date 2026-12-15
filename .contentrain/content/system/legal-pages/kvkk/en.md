@@ -4,7 +4,7 @@ description: Why and on what legal basis we process personal data under KVKK (La
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 reviewed: "true"
 slug: kvkk
 ---
@@ -77,10 +77,10 @@ We transfer your data only for the purposes above, and only as much as necessary
 |---|---|
 | iyzico | Processing payments |
 | Contentrain Studio | Storing submissions from the site's forms (contact, demo, waiting list) |
-| Google Firebase (Google) | Hosting app data and accounts (Europe region) |
+| Google Firebase (Google) | Sign-in (authentication), notifications and hosting app data of dedicated installations (dedicated installation data in the Europe region) |
 | Google Analytics (Google) | Measuring site usage, only if you consent |
 | İleti Merkezi | Sending reminder SMS messages from businesses to their customers |
-| Cloudflare | Hosting the Lanista hub and the cloud app, database and file storage |
+| Cloudflare | Hosting the Lanista hub and the cloud app (app.lanista.com.tr): business data, database and file storage (EU jurisdiction) |
 | Resend | Sending invoice and account notification e-mails (Europe region servers) |
 | Turkcell e-Şirket | Issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB) (private integrator) |
 | Accountant | Invoicing, accounting and tax matters |
@@ -90,7 +90,7 @@ We do not sell or rent your data to third parties for marketing purposes.
 
 ## 4. Transfers abroad
 
-The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare, Resend and the form infrastructure) may be located abroad. App data is stored on Google Firebase servers in the Europe region. E-mails are sent from Resend servers in the Europe region; Resend and Cloudflare are US-based companies. Transfers made because of these services are carried out under KVKK Art. 9 by signing the standard contracts announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) and notifying the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority) of these contracts within the period set out in the legislation. Transfers relating to Google Analytics additionally require your cookie consent.
+The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare, Resend and the form infrastructure) may be located abroad. Business data of the cloud app (app.lanista.com.tr) is stored on Cloudflare servers in the EU jurisdiction. Data of dedicated installations is stored on Google Firebase servers in the Europe region. Sign-in and notification services run on Google Firebase. E-mails are sent from Resend servers in the Europe region; Resend and Cloudflare are US-based companies. Transfers made because of these services are carried out under KVKK Art. 9 by signing the standard contracts announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) and notifying the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority) of these contracts within the period set out in the legislation. Transfers relating to Google Analytics additionally require your cookie consent.
 
 ## 5. How do we collect data?
 
@@ -140,6 +140,7 @@ You can submit your application, in accordance with the Veri Sorumlusuna Başvur
 In your application, clearly state your full name, T.C. identity number (or, if you are a foreign national, your nationality and passport number), your address for notifications, your email address and phone number if any, and your request.
 
 We will conclude your application free of charge within **30 days** at the latest. If the process involves an additional cost, the fee schedule set by the Board may apply. If your application is rejected or you find our response insufficient, you can file a complaint with the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board).
+
 
 
 
