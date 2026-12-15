@@ -85,11 +85,11 @@ kabul ve taahhüt eder.
 
 7.3. **Uygun güvence.** Aktarılan ülke hakkında Kişisel Verileri Koruma Kurulu'nun yeterlilik kararı bulunmadıkça Lanista, KVKK md. 9/4-c uyarınca Kurulun ilan ettiği **"veri işleyenden veri işleyene" standart sözleşmeyi**, metninde değişiklik yapmadan, her yurt dışı alt işleyenle imzalar.
 
-7.4. **Kurula bildirim Lanista'nın yükümlülüğüdür.** Lanista, imzalanan her standart sözleşmeyi, imzaların tamamlanmasından başlayarak **5 iş günü içinde** Kişisel Verileri Koruma Kurumu'na (fiziki olarak, KEP ile ya da Standart Sözleşme Bildirim Modülü üzerinden) bildirir. Sözleşmenin taraflarında ya da içeriğinde değişiklik olursa ya da sözleşme sona ererse bu bildirimi aynı sürede yeniler. Müşteri'nin bu aktarım için ayrıca standart sözleşme imzalaması ya da Kurula bildirim yapması gerekmez.
+7.4. **Kurula bildirim Lanista'nın yükümlülüğüdür.** Lanista, imzalanan her standart sözleşmeyi, imzaların tamamlanmasından başlayarak **5 iş günü içinde** Kişisel Verileri Koruma Kurumu'na (fiziki olarak, KEP ile ya da Standart Sözleşme Bildirim Modülü üzerinden) bildirir. Sözleşmenin taraflarında ya da içeriğinde değişiklik olursa ya da sözleşme sona ererse bu bildirimi aynı sürede yeniler. Müşteri'nin bu aktarım için ayrıca standart sözleşme imzalaması ya da Kurula bildirim yapması gerekmez; Müşteri'nin kendi aydınlatma yükümlülüğü (aktarımı ilgili kişilere bildirmesi) saklıdır.
 
 7.5. Lanista, istendiğinde Müşteri'ye her yurt dışı alt işleyen için uygulanan güvenceyi ve bildirim tarihini yazılı olarak bildirir. Alt işleyenin sonraki aktarımları için de KVKK md. 9/8 uyarınca aynı güvencelerin sağlanmasını ister.
 
-7.6. Bir yurt dışı alt işleyenle standart sözleşme imzalanamaz ya da güvence ortadan kalkarsa Lanista, Müşteri'yi gecikmeksizin bilgilendirir ve aktarımı (a) güvence sağlanan başka bir alt işleyene taşır ya da (b) ilgili özelliği (ör. e-posta gönderimi) güvence sağlanana kadar kapatır. Lanista, KVKK md. 9/6'daki arızi aktarım hallerini Ek-C'deki sürekli aktarımlar için güvence olarak kullanmaz.
+7.6. Bir yurt dışı alt işleyenle standart sözleşme imzalanamaz ya da güvence ortadan kalkarsa Lanista, Müşteri'yi gecikmeksizin bilgilendirir ve güvence sağlanan başka bir alt işleyene geçiş dahil makul alternatifleri değerlendirir. Lanista, KVKK md. 9/6'daki arızi aktarım hallerini Ek-C'deki sürekli aktarımlar için güvence olarak kullanmaz.
 
 ## Madde 8 – Veri ihlali bildirimi
 
