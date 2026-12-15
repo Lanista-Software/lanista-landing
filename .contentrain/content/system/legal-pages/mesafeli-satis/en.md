@@ -4,7 +4,7 @@ description: "Distance sales contract for buying Lanista products online: partie
 group: legal
 order: 1
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-15
 reviewed: "true"
 slug: mesafeli-satis
 ---
@@ -42,7 +42,7 @@ Purchased in this order:
 - Plan: {{paket}}
 - Total price (VAT included): {{tutar}}
 
-The product is a cloud-based business application that runs in a web browser and can be added to a phone like an app (PWA). No separate software needs to be installed on a computer or phone. Data is kept on Google Firebase infrastructure, on servers in the Europe region. The scope of the plan (setup, customer list import, term of use, maintenance, updates and support) is as shown on the product page and the confirmation page at the time of the order.
+The product is a cloud-based business application that runs in a web browser and can be added to a phone like an app (PWA). No separate software needs to be installed on a computer or phone. In the cloud app (app.lanista.com.tr), data is kept on Cloudflare infrastructure, on servers in the EU jurisdiction; in dedicated installations, data is kept on Google Firebase infrastructure, on servers in the Europe region. The scope of the plan (setup, customer list import, term of use, maintenance, updates and support) is as shown on the product page and the confirmation page at the time of the order.
 
 Lanista takes payment only for products that are on sale. No payment is taken for products shown as "Coming soon" or "Pilot"; for these products, only waiting list registration is available.
 
@@ -68,7 +68,7 @@ Lanista takes payment only for products that are on sale. No payment is taken fo
 
 4.4. Charges to a saved card, including the automatic renewal in Article 7.3, are single payments; no instalments apply.
 
-4.4. After payment, Lanista issues an e-Arşiv invoice (electronic archive invoice) in the Buyer's name and sends it to the Buyer's email address.
+4.5. After payment, Lanista issues an e-Arşiv invoice (electronic archive invoice) in the Buyer's name and sends it to the Buyer's email address.
 
 ## Article 5 – Delivery and account activation
 
@@ -154,6 +154,7 @@ In correspondence between the parties, email and Lanista's system records (appro
 ## Article 13 – Entry into force
 
 On the confirmation page, the Buyer confirms with separate checkboxes that they have read the Pre-Contractual Information Form and this contract, and clicks "Confirm and proceed to payment". The contract is formed and enters into force upon completion of payment. A copy of the contract is sent to the Buyer's email address. This contract consists of 13 articles.
+
 
 
 
