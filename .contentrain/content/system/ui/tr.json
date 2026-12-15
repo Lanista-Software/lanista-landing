@@ -115,6 +115,7 @@
   "kontor.consent_business": "Kontörü ticari veya mesleki faaliyetim için satın alıyorum.",
   "kontor.consent_contract": "{preinfo}’nu ve {contract}’ni okudum, onaylıyorum.",
   "kontor.consent_waiver": "Kontörün hesabıma yüklenmesiyle cayma hakkımın sona ereceğini kabul ediyorum.",
+  "kontor.consents": "Satın alma onayları",
   "kontor.contract_link": "Mesafeli Satış Sözleşmesi",
   "kontor.description": "Turkcell e-Şirket kontörünü (e-Fatura, e-Arşiv, e-İrsaliye) Lanista panel hesabı olmadan, kartla güvenli ödemeyle satın alın.",
   "kontor.error.buyer_address": "Adresi yazın (en az 5 karakter).",
