@@ -45,6 +45,7 @@ Bu siparişte satın alınan:
 Ürün, internet tarayıcısından çalışan ve telefona uygulama gibi eklenebilen (PWA) bulut tabanlı bir iş uygulamasıdır. Bilgisayara ya da telefona ayrıca program kurulması gerekmez. Bulut uygulamasında (app.lanista.com.tr) veriler Cloudflare altyapısında, AB yargı bölgesindeki sunucularda tutulur; işletmeye özel (ayrılmış) kurulumlarda veriler Google Firebase altyapısında, Avrupa bölgesindeki sunucularda tutulur. Paketin kapsamı (kurulum, müşteri listesinin aktarımı, kullanım süresi, bakım, güncelleme ve destek) sipariş sırasında ürün sayfasında ve onay sayfasında gösterildiği gibidir.
 
 Lanista yalnız satışa açık ürünler için ödeme alır. "Yakında" ya da "pilot" olarak gösterilen ürünler için ödeme alınmaz; bu ürünlerde yalnız bekleme listesine kayıt yapılır.
+Kontör paketi satışında ayrıca Madde 14 uygulanır.
 
 ## Madde 3 – Fiyat
 
@@ -157,7 +158,21 @@ Taraflar arasındaki yazışmalarda e-posta ve Lanista'nın sistem kayıtları (
 
 Alıcı, onay sayfasında Ön Bilgilendirme Formu'nu ve bu sözleşmeyi okuduğunu ayrı onay kutularıyla onaylar ve "Onayla ve ödemeye geç" düğmesine basar. Sözleşme, ödemenin tamamlanmasıyla kurulur ve yürürlüğe girer. Sözleşmenin bir örneği Alıcı'nın e-posta adresine gönderilir. Bu sözleşme 13 maddeden oluşur.
 
+## Madde 14 – Kontör paketi satışı
 
+14.1. **Konu.** Bu madde, Alıcı'nın lanista.com.tr/kontor/ sayfasından Turkcell e-Şirket hesabı için satın aldığı kontör paketine uygulanır. Kontör; e-Fatura, e-Arşiv, e-İrsaliye ve e-SMM gibi e-belge işlemlerinde kullanılan ön ödemeli birimdir. Gönderilen ve Alıcı'ya gelen her belge bir kontör kullanır. Diğer maddeler bu maddeye aykırı olmadıkça uygulanır. Madde 5 (kurulum) ve Madde 7 (yenileme) kontör satışına uygulanmaz.
 
+14.2. **Bedel.** Paketin kontör miktarı ve KDV dahil bedeli, sipariş anında kontör sayfasında ve iyzico ödeme sayfasında gösterilir. Kontör paketi tek seferlik satıştır; kendiliğinden yenilenmez, karttan tekrar çekim yapılmaz.
 
+14.3. **İfa (yükleme).** Lanista, ödemenin onaylanmasından sonra kontörü Alıcı'nın VKN/TCKN'sine bağlı Turkcell e-Şirket hesabına yükler. Yükleme otomatik yapılır; genellikle 15 dakika, en geç 1 saat içinde tamamlanır. Turkcell kaynaklı bir kesintide yükleme, kesinti bitince yapılır ve Alıcı'ya e-postayla bildirilir.
+
+14.4. **Geçerlilik.** Kontör, hesaba yüklendiği tarihten başlayarak 12 ay geçerlidir. Süresi dolan kontör kullanılamaz ve iade edilmez. Kontörler yüklenme sırasıyla kullanılır ve başka bir hesaba devredilemez.
+
+14.5. **İade.** Kontör hesaba yüklendikten sonra bedeli iade edilmez. Yükleme yapılmadan önce yapılan iptal taleplerinde bedelin tamamı, talebin Lanista'ya ulaştığı günden başlayarak en geç 14 gün içinde ödemenin yapıldığı karta iade edilir.
+
+14.6. **Ticari amaç beyanı.** Alıcı, sipariş sırasında ayrı bir kutuyla kontörü ticari veya mesleki faaliyeti için satın aldığını beyan eder. Bu durumda Madde 6.6 uygulanır.
+
+14.7. **Cayma hakkı.** Alıcı'nın tüketici sayıldığı haller için: kontör, elektronik ortamda anında ifa edilen hizmet ve tüketiciye anında teslim edilen gayrimaddi mal niteliğindedir (Mesafeli Sözleşmeler Yönetmeliği md. 15/1-ğ). Alıcı sipariş sırasında ayrı bir kutuyla, kontörün hesabına yüklenmesiyle cayma hakkının sona ereceğini kabul eder. Kontör yüklenene kadar Alıcı Madde 6.2'deki yolla cayabilir ve Madde 14.5'e göre bedelin tamamını geri alır.
+
+14.8. **Fatura.** Lanista, ödemeden sonra Alıcı'nın formda verdiği fatura bilgileriyle e-Fatura ya da e-Arşiv fatura düzenler ve e-posta adresine gönderir.
 
