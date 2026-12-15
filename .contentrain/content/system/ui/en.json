@@ -143,7 +143,6 @@
   "kontor.packages": "Package",
   "kontor.packages_failed": "Packages could not be loaded. Refresh the page or write to us.",
   "kontor.packages_loading": "Loading packages…",
-  "kontor.payment": "Payment",
   "kontor.preinfo_link": "Pre-Contractual Information Form",
   "kontor.redirecting": "Redirecting you to the iyzico secure payment page…",
   "kontor.result_checking": "Checking the payment result…",
