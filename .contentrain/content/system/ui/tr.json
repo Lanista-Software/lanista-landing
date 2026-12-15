@@ -128,6 +128,7 @@
   "kontor.error.buyer_title": "Unvanı ya da adınızı soyadınızı yazın.",
   "kontor.error.buyer_waiver": "Devam etmek için cayma hakkı beyanını onaylayın.",
   "kontor.error.captcha": "Güvenlik doğrulaması tamamlanmadı. Doğrulamayı tamamlayıp yeniden deneyin.",
+  "kontor.error.documents_changed": "Sözleşme metinleri güncellendi. Sayfayı yenileyip metinleri yeniden onaylayın.",
   "kontor.error.generic": "Bir sorun oluştu. Biraz sonra yeniden deneyin ya da bize yazın.",
   "kontor.error.iyzico": "Ödeme sayfası açılamadı. Biraz sonra yeniden deneyin.",
   "kontor.error.unknown_package": "Bir paket seçin.",
