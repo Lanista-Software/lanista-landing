@@ -176,3 +176,4 @@ Alıcı, onay sayfasında Ön Bilgilendirme Formu'nu ve bu sözleşmeyi okuduğu
 
 14.8. **Fatura.** Lanista, ödemeden sonra Alıcı'nın formda verdiği fatura bilgileriyle e-Fatura ya da e-Arşiv fatura düzenler ve e-posta adresine gönderir.
 
+

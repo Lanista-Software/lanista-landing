@@ -174,3 +174,4 @@ On the confirmation page, the Buyer confirms with separate checkboxes that they 
 
 14.8. **Invoice.** After payment, Lanista issues an e-Invoice or e-Archive invoice with the billing details the Buyer gave in the form and sends it to their e-mail address.
 
+

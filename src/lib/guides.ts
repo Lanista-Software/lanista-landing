@@ -2,8 +2,8 @@
  * Guide articles (Contentrain `guides`, Turkish only) at /rehber/{slug}/.
  * Body is markdown; headings get ids and form the table of contents.
  */
-import { query } from '#contentrain'
 import { renderMarkdown } from './legal'
+import { query } from './publish'
 
 export const GUIDES_PATH = '/rehber'
 
