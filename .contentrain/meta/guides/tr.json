@@ -1,26 +1,26 @@
 {
   "gd01gecis2026": {
     "source": "agent",
-    "status": "draft",
-    "updated_at": "2026-11-30T23:08:36.998Z",
+    "status": "published",
+    "updated_at": "2026-12-15T02:23:21.890Z",
     "updated_by": "contentrain-mcp"
   },
   "gd02kontor": {
     "source": "agent",
-    "status": "draft",
-    "updated_at": "2026-11-30T23:08:36.998Z",
+    "status": "published",
+    "updated_at": "2026-12-15T02:23:21.890Z",
     "updated_by": "contentrain-mcp"
   },
   "gd03entegrator": {
     "source": "agent",
-    "status": "draft",
-    "updated_at": "2026-11-30T23:08:36.998Z",
+    "status": "published",
+    "updated_at": "2026-12-15T02:23:21.890Z",
     "updated_by": "contentrain-mcp"
   },
   "gd04earsiv": {
     "source": "agent",
-    "status": "draft",
-    "updated_at": "2026-11-30T23:08:36.996Z",
+    "status": "published",
+    "updated_at": "2026-12-15T02:23:21.890Z",
     "updated_by": "contentrain-mcp"
   }
 }
