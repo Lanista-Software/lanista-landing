@@ -1,20 +1,18 @@
 {
   "lastOperation": {
     "entries": [
-      "kullanim-kosullari",
-      "kullanim-kosullari",
       "veri-isleme-sozlesmesi",
       "veri-isleme-sozlesmesi"
     ],
     "locale": "tr",
     "model": "legal-pages",
     "source": "mcp-local",
-    "timestamp": "2026-12-15T09:27:36.260Z",
+    "timestamp": "2026-12-15T09:33:49.605Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 333,
-    "lastSync": "2026-12-15T09:27:36.260Z",
+    "lastSync": "2026-12-15T09:33:49.605Z",
     "locales": [
       "tr",
       "en"
