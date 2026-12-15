@@ -19,6 +19,8 @@ const [consentBefore, consentAfter] = s('kontor.consent').split('{link}')
 const version = (slug: string) => String(getLegalPage(slug, 'tr')?.last_updated ?? '').slice(0, 20)
 const kvkkVersion = version('kvkk')
 const contractVersion = version('mesafeli-satis')
+// Ön bilgilendirme formu aynı kutuyla onaylanır; sürümü ayrıca yazılır (merkez göçü 0050)
+const preinfoVersion = version('on-bilgilendirme')
 // "{preinfo}’nu ve {contract}’ni okudum…": iki bağlantı, yeni sekmede
 const contractParts = s('kontor.consent_contract').split(/(\{preinfo\}|\{contract\})/)
 const contractLinks: Record<string, { href: string, text: string }> = {
@@ -26,7 +28,7 @@ const contractLinks: Record<string, { href: string, text: string }> = {
   '{contract}': { href: legalHref('mesafeli-satis'), text: s('kontor.contract_link') },
 }
 // Anahtar yoksa satış kapalı (merkezin gizli anahtarıyla eşleşmeyen bir anahtara düşülmez)
-const configured = !!KONTOR_TURNSTILE_SITE_KEY && !!kvkkVersion && !!contractVersion
+const configured = !!KONTOR_TURNSTILE_SITE_KEY && !!kvkkVersion && !!contractVersion && !!preinfoVersion
 // Merkezin hata kodları → ileti (src/lib/kontor.ts › kontorError); var olan form iletileri yeniden kullanılır
 const reuse: Record<string, string> = {
   'kontor.error.buyer_email': s('form.v.email'),
@@ -40,6 +42,7 @@ const config = {
   locale,
   kvkkVersion,
   contractVersion,
+  preinfoVersion,
   configured,
   fields: KONTOR_FIELDS.map(f => ({ name: f.name, label: label(f.name) })),
   messages: {

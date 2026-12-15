@@ -26,7 +26,10 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
     - ticari/mesleki amaç beyanı;
     - cayma hakkı istisnası (MSY md. 15/1-ğ);
     - KVKK aydınlatma (sürüm: `kvkk` `last_updated`).
-  - **Onayların tutulduğu yer:** KVKK sürümü ve zamanı `kontor_customers.kvkk_version`/`kvkk_at`'te. Sözleşme sürümü ve üç onay zamanı sipariş başına `kontor_customer_orders.contract_version`, `contract_at`, `business_purpose_at`, `waiver_at`'te (merkez göçü 0056, lanista-platform #565). Kontöre özgü hükümler: mesafeli satış sözleşmesi Madde 14, ön bilgilendirme §14.
+  - **Onayların tutulduğu yer:** KVKK sürümü ve zamanı `kontor_customers.kvkk_version`/`kvkk_at`'te. Sipariş başına `kontor_customer_orders`'ta (merkez göçü 0050, lanista-platform #565): mesafeli satış ve ön bilgilendirme sürümleri (`contract_version`, `preinfo_version`), üç onayın zamanı (`contract_at`, `business_purpose_at`, `waiver_at`), KVKK onayı (`kvkk_version`, `kvkk_at`) ve alıcının anlık görüntüsü (`buyer_json`). Müşteri kaydı (`kontor_customers`) yalnız ödeme alınınca güncellenir; fatura alıcısı siparişten okunur.
+  - **Sözleşme sürümü merkezde sabittir** (`hub/src/kontorSales.ts › KONTOR_DOCUMENT_VERSIONS`): `mesafeli-satis` ya da `on-bilgilendirme` metni değişince (`last_updated`) bu değerler aynı yayında güncellenir. Uyuşmazsa merkez `documents_changed` (409) döner ve satış durur.
+  - VKN/TCKN denetim haneleri hem formda hem merkezde denetlenir (`src/lib/kontor.ts › isValidTaxIdChecksum`, merkezdeki kopyası `app/utils/validation.ts`).
+  - Merkezde Turkcell dağıtıcı anahtarı (`TURKCELL_DISTRIBUTOR_API_KEY`) yoksa satış kapalıdır: otomatik yükleme olmadan sözleşmedeki "en geç 1 saat" tutulamaz. Kontöre özgü hükümler: mesafeli satış sözleşmesi Madde 14, ön bilgilendirme §14.
   - **CORS:** yalnız merkezin `KONTOR_LANDING_ORIGINS` listesindeki adreslere açık; önizleme adresinden form çalışmaz.
   - **Kontör kartları:** Türkçe kartların `checkout_url` değeri `https://lanista.com.tr/kontor/?paket=K…`. İngilizce kartlarda bağlantı yok (sayfa yalnız Türkçe; "bize yazın"). "100.000 kontörün üzeri" kartı "bize yazın" olarak kalır.
   - **GA:** kontör sayfasında yüklenmez (`data-no-analytics`; sipariş parametresi).

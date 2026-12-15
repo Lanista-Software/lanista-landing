@@ -1,5 +1,5 @@
 import type { KontorField } from '~/lib/kontor'
-import { isIyzicoPage, KONTOR_API, KONTOR_CONSENTS, KONTOR_FIELDS, KONTOR_TURNSTILE_SITE_KEY, kontorError, kontorResultKey, kontorReturnOrder } from '~/lib/kontor'
+import { isIyzicoPage, isValidTaxIdChecksum, KONTOR_API, KONTOR_CONSENTS, KONTOR_FIELDS, KONTOR_TURNSTILE_SITE_KEY, kontorError, kontorResultKey, kontorReturnOrder } from '~/lib/kontor'
 import { track } from './analytics'
 import { loadTurnstile } from './lead-form'
 
@@ -17,6 +17,7 @@ interface Config {
   locale: string
   kvkkVersion: string
   contractVersion: string
+  preinfoVersion: string
   configured: boolean
   fields: { name: KontorField, label: string }[]
   messages: Record<string, string>
@@ -165,7 +166,7 @@ export function initKontorCheckout() {
       let msg = ''
       if (!v && required)
         msg = fill(m.required, label(f.name))
-      else if (v && f.type === 'taxId' && !/^\d{10,11}$/.test(digits))
+      else if (v && f.type === 'taxId' && !isValidTaxIdChecksum(digits))
         msg = m['kontor.error.buyer_tax_id']!
       else if (v && f.type === 'email' && !EMAIL_RE.test(v))
         msg = m.email
@@ -216,6 +217,7 @@ export function initKontorCheckout() {
           kvkkVersion: c.kvkkVersion,
           contractAccepted: true,
           contractVersion: c.contractVersion,
+          preinfoVersion: c.preinfoVersion,
           businessPurpose: true,
           waiverAccepted: true,
           turnstileToken: captchaToken,
