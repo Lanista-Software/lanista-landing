@@ -7,9 +7,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | Command | Purpose |
 |---------|---------|
 | `yarn dev` | Start dev server on http://localhost:4321 |
-| `yarn build` | `contentrain generate` → `astro check` → static build into `dist/` |
+| `yarn build` | `contentrain generate` → `yarn test` → `astro check` → static build into `dist/` |
 | `yarn preview` | Preview production build |
 | `yarn lint` / `yarn lint:fix` | ESLint (`@antfu/eslint-config` with Astro support) |
+| `yarn test` | Unit tests (`node --test`, `src/lib/*.test.ts`); also run by `yarn build` |
 
 ## Architecture
 
@@ -24,7 +25,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Content System (Contentrain)
 - Content lives in `.contentrain/` (models, content, meta). Edit only through the Contentrain MCP tools (see `.claude/rules/`); never hand-edit `.contentrain/` JSON, `meta/`, `client/` or `context.json`.
-- **Publish step:** MCP saves every new or changed entry as `draft` in `meta/`. When the content is ready for the site, run `contentrain_bulk` `update_status` → `published` for those entries (collections: `entry_ids`; singletons and dictionaries: whole model) in the same batch, before the PR to main. Unpublished meta must mean "not ready" (a build filter is planned). MCP 3.1.x cannot set the status of document models (`legal-pages`); see `docs/CHECKLIST.md`.
+- **Publish step:** MCP saves every new or changed entry as `draft` in `meta/`. When the content is ready for the site, run `contentrain_bulk` `update_status` → `published` for those entries (collections: `entry_ids`; singletons and dictionaries: whole model) in the same batch, before the PR to main. The build drops unpublished **collection** entries: import `query` from `src/lib/publish.ts`, never from `#contentrain` (the only status reader; unknown meta shape → treated as published with a `[contentrain]` build warning). Singletons, dictionaries and documents are not filtered; MCP 3.1.x cannot set the status of document models (`legal-pages`), see `docs/CHECKLIST.md`.
 - **MCP sürümü ve taban dal (tuzak, 14 Ara 2026):** bu repoda `node_modules` yoksa (`yarn install` Node motor denetiminde düşebiliyor) `npx contentrain` genel önbellekteki yeni bir sürümü (0.18.x) açar. O sürüm `contentrain_status`'ta `content_branch.base` olarak `main`'i seçer; auto-merge iş akışında kayıt **landing `main`'ini doğrudan ilerletip uzağa gönderir**. Yazmadan önce:
   1. `origin/contentrain`'den geçici bir çalışma kopyası açın (geçici dal, ör. `tmp/<oturum>-<konu>`);
   2. MCP'yi bilinen bir sürümle çalıştırın (lanista-platform'un `node_modules`'ı, contentrain 0.12.2, ya da bu repoda `yarn install --ignore-engines`);

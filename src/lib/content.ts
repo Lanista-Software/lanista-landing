@@ -4,8 +4,9 @@
  */
 import type { Workitems } from '#contentrain'
 import type { Locale } from './i18n'
-import { dictionary, query } from '#contentrain'
+import { dictionary } from '#contentrain'
 import { localePath, ROUTES } from './i18n'
+import { query } from './publish'
 
 /** Content image fields hold Studio CDN URLs; tolerate legacy site paths with a "public/" prefix. */
 export function imagePath(path?: string): string {
