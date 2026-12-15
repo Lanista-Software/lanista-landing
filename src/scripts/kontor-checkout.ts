@@ -1,5 +1,5 @@
 import type { KontorField } from '~/lib/kontor'
-import { KONTOR_API, KONTOR_FIELDS, KONTOR_TURNSTILE_SITE_KEY, kontorError, kontorResult } from '~/lib/kontor'
+import { isIyzicoPage, KONTOR_API, KONTOR_CONSENTS, KONTOR_FIELDS, KONTOR_TURNSTILE_SITE_KEY, kontorError, kontorResultKey, kontorReturnOrder } from '~/lib/kontor'
 import { track } from './analytics'
 import { loadTurnstile } from './lead-form'
 
@@ -7,13 +7,17 @@ import { loadTurnstile } from './lead-form'
  * Kontör satın alma formu (src/lib/kontor.ts; merkez › kontorSales.ts):
  *   1. paketler merkezden canlı okunur (fiyat tek kaynak: merkez D1); satış kapalıysa form kapanır,
  *   2. alanlar denetlenir, Turnstile jetonu alınır,
- *   3. POST /public/kontor/checkout → iyzico ödeme formu sayfada açılır,
- *   4. iyzico dönüşü /kontor/?durum=basarili|hata&siparis=… ile sonucu gösterir.
+ *   3. POST /public/kontor/checkout → iyzico'nun ödeme sayfasına (paymentPageUrl) gidilir;
+ *      kart verisi ve iyzico betiği bu sayfaya hiç değmez,
+ *   4. dönüşte (/kontor/?siparis=…) sonuç URL'den değil merkezden okunur
+ *      (GET /public/kontor/orders/:id).
  * Merkezin hata kodları alanlara ya da genel iletiye eşlenir (kontorError).
  */
 interface Config {
   locale: string
   kvkkVersion: string
+  contractVersion: string
+  configured: boolean
   fields: { name: KontorField, label: string }[]
   messages: Record<string, string>
 }
@@ -25,17 +29,6 @@ const fill = (tpl: string, label: string, n?: number) => tpl.replace('{label}', 
 
 function formatTry(kurus: number, locale: string): string {
   return new Intl.NumberFormat(locale === 'en' ? 'en-US' : 'tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 }).format(kurus / 100)
-}
-
-/** iyzico formu <script> içerir: innerHTML ile eklenen betik çalışmaz, yeniden oluşturulur */
-function mountIyzico(host: HTMLElement, html: string) {
-  host.innerHTML = html
-  for (const old of host.querySelectorAll('script')) {
-    const script = document.createElement('script')
-    for (const attr of old.attributes) script.setAttribute(attr.name, attr.value)
-    script.textContent = old.textContent
-    old.replaceWith(script)
-  }
 }
 
 export function initKontorCheckout() {
@@ -52,22 +45,34 @@ export function initKontorCheckout() {
   const packages = form.querySelector<HTMLElement>('[data-part="packages"]')!
   const closed = root.querySelector<HTMLElement>('[data-part="closed"]')!
   const result = root.querySelector<HTMLElement>('[data-part="result"]')!
-  const payment = root.querySelector<HTMLElement>('[data-part="payment"]')!
   const panelHint = form.querySelector<HTMLElement>('[data-part="use-panel"]')!
   const captchaBox = form.querySelector<HTMLElement>('[data-part="captcha"]')
   const label = (name: string) => c.fields.find(f => f.name === name)?.label ?? name
 
-  // 4. Dönüş: sonucu göster; başarılıysa form gizlenir
-  const back = kontorResult(window.location.search)
-  if (back.state) {
+  // 4. Dönüş: sonuç merkezden (durum parametresine güvenilmez); ödendiyse form gizlenir
+  const TONES = {
+    success: 'rounded-lg border border-success-200 bg-success-50 p-4 text-sm text-success-800',
+    neutral: 'rounded-lg border border-border-color bg-white p-4 text-sm text-body-text',
+    danger: 'rounded-lg border border-danger-200 bg-danger-50 p-4 text-sm text-danger-800',
+  }
+  const order = kontorReturnOrder(window.location.search)
+  let paid = false
+  if (order) {
     result.hidden = false
-    result.className = back.state === 'success'
-      ? 'rounded-lg border border-success-200 bg-success-50 p-4 text-sm text-success-800'
-      : 'rounded-lg border border-danger-200 bg-danger-50 p-4 text-sm text-danger-800'
-    result.textContent = (back.state === 'success' ? m.result_success : m.result_failed).replace('{order}', back.order)
-    if (back.state === 'success')
-      form.hidden = true
-    track('kontor_return', { state: back.state })
+    result.className = TONES.neutral
+    result.textContent = m.result_checking!
+    fetch(`${KONTOR_API}/public/kontor/orders/${order}`)
+      .then(res => (res.ok ? res.json() : null))
+      .catch(() => null)
+      .then((view) => {
+        const { key, tone } = kontorResultKey(view)
+        result.className = TONES[tone]
+        result.textContent = m[key]!.replace('{order}', order)
+        paid = tone === 'success'
+        if (paid)
+          form.hidden = true
+        track('kontor_return', { state: key.replace('result_', '') })
+      })
   }
 
   const setError = (name: string, msg: string) => {
@@ -101,12 +106,14 @@ export function initKontorCheckout() {
     .then(res => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
     .then((body: { packages?: PackageView[], purchase?: { enabled?: boolean } }) => {
       const items = (body.packages ?? []).filter(p => p && typeof p.code === 'string')
-      salesOpen = body.purchase?.enabled === true && items.length > 0
+      salesOpen = c.configured && body.purchase?.enabled === true && items.length > 0
       if (!salesOpen) {
         closed.hidden = false
-        form.hidden = !back.state || back.state === 'failed' ? true : form.hidden
+        form.hidden = true
         return
       }
+      if (paid)
+        return
       const chosen = items.some(p => p.code === preselect) ? preselect : items[0]!.code
       packages.replaceChildren(...items.map((p) => {
         const wrap = document.createElement('label')
@@ -137,7 +144,10 @@ export function initKontorCheckout() {
   if (KONTOR_TURNSTILE_SITE_KEY && captchaBox) {
     form.addEventListener('focusin', () => loadTurnstile(captchaBox, c.locale, (token) => {
       captchaToken = token
-    }, KONTOR_TURNSTILE_SITE_KEY), { once: true })
+    }, KONTOR_TURNSTILE_SITE_KEY, () => {
+      status.className = 'text-sm font-medium text-danger-700'
+      status.textContent = m['kontor.error.captcha']!
+    }), { once: true })
   }
 
   form.addEventListener('submit', async (e) => {
@@ -169,16 +179,19 @@ export function initKontorCheckout() {
       if (msg)
         errors.push({ name: f.name, message: msg })
     }
-    const kvkk = data.get('kvkk') === 'on'
-    setError('kvkk', kvkk ? '' : m['kontor.error.buyer_kvkk']!)
-    if (!kvkk)
-      errors.push({ name: 'kvkk', message: m['kontor.error.buyer_kvkk']! })
-    if (KONTOR_TURNSTILE_SITE_KEY && !captchaToken)
+    for (const name of KONTOR_CONSENTS) {
+      const msg = data.get(name) === 'on' ? '' : m[`kontor.error.buyer_${name}`]!
+      setError(name, msg)
+      if (msg)
+        errors.push({ name, message: msg })
+    }
+    if (!captchaToken)
       errors.push({ name: 'captcha', message: m['kontor.error.captcha']! })
     showSummary(errors)
     if (errors.length)
       return
 
+    let redirecting = false
     btn.disabled = true
     btn.textContent = btn.dataset.sending!
     status.className = 'text-sm'
@@ -201,36 +214,44 @@ export function initKontorCheckout() {
           contactName: value('contactName'),
           kvkkAccepted: true,
           kvkkVersion: c.kvkkVersion,
+          contractAccepted: true,
+          contractVersion: c.contractVersion,
+          businessPurpose: true,
+          waiverAccepted: true,
           turnstileToken: captchaToken,
         }),
       })
-      const body = await res.json().catch(() => ({})) as { error?: string, checkoutFormContent?: string, orderId?: string }
-      if (res.ok && body.checkoutFormContent) {
+      const body = await res.json().catch(() => ({})) as { error?: string, paymentPageUrl?: string }
+      if (res.ok && isIyzicoPage(body.paymentPageUrl)) {
         track('kontor_checkout', { package: packageCode })
-        form.hidden = true
-        payment.hidden = false
-        mountIyzico(payment.querySelector<HTMLElement>('[data-part="iyzico"]')!, body.checkoutFormContent)
-        payment.focus()
+        status.className = 'text-sm'
+        status.textContent = m.redirecting!
+        redirecting = true
+        window.location.assign(body.paymentPageUrl)
         return
       }
-      const view = kontorError(body.error)
+      const view = kontorError(res.ok ? 'iyzico' : body.error)
       const msg = m[view.key] ?? m['kontor.error.generic']!
-      if (body.error === 'use_panel')
+      track('kontor_checkout_error', { code: body.error ?? `http_${res.status}` })
+      // VKN panelde kayıtlı: yalnız panel bağlantılı ipucu (ileti iki kez çıkmasın)
+      if (body.error === 'use_panel') {
         panelHint.hidden = false
+        panelHint.focus()
+        return
+      }
       if (view.field && view.field !== 'package') {
         setError(view.field, msg)
         showSummary([{ name: view.field, message: msg }])
       }
       status.className = 'text-sm font-medium text-danger-700'
       status.textContent = msg
-      track('kontor_checkout_error', { code: body.error ?? `http_${res.status}` })
     }
     catch {
       status.className = 'text-sm font-medium text-danger-700'
       status.textContent = m['kontor.error.generic']!
     }
     finally {
-      if (!form.hidden) {
+      if (!redirecting) {
         btn.disabled = false
         btn.textContent = btn.dataset.label!
         // Jeton tek kullanımlık: yeniden denemede yenisi alınır

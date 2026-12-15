@@ -1,7 +1,7 @@
 ---
 import type { Locale } from '~/lib/i18n'
 import { localePath, ROUTES, t } from '~/lib/i18n'
-import { KONTOR_ERROR_KEYS, KONTOR_FIELDS } from '~/lib/kontor'
+import { KONTOR_ERROR_KEYS, KONTOR_FIELDS, KONTOR_TURNSTILE_SITE_KEY } from '~/lib/kontor'
 import { getLegalPage } from '~/lib/legal'
 
 interface Props {
@@ -13,10 +13,20 @@ const fid = (f: string) => `kontor-${f}`
 // Var olan metinler yeniden kullanılır (Contentrain: yinelenen değer olmaz)
 const SHARED: Record<string, string> = { email: 'form.label.email', phone: 'form.label.phone', address: 'company.address', taxOffice: 'company.tax_office' }
 const label = (f: string) => s(SHARED[f] ?? `kontor.label.${f}`)
-const kvkkHref = localePath(`${ROUTES.legal[locale]}/kvkk`, locale)
+const legalHref = (slug: string) => localePath(`${ROUTES.legal[locale]}/${slug}`, locale)
 const [consentBefore, consentAfter] = s('kontor.consent').split('{link}')
-// Merkez KVKK onayının sürümünü müşteriye yazar: aydınlatma metninin son güncelleme tarihi
-const kvkkVersion = String(getLegalPage('kvkk', 'tr')?.last_updated ?? '').slice(0, 20)
+// Merkez onayların sürümünü yazar: belgelerin son güncelleme tarihi (KVKK müşteriye, sözleşme siparişe)
+const version = (slug: string) => String(getLegalPage(slug, 'tr')?.last_updated ?? '').slice(0, 20)
+const kvkkVersion = version('kvkk')
+const contractVersion = version('mesafeli-satis')
+// "{preinfo}’nu ve {contract}’ni okudum…": iki bağlantı, yeni sekmede
+const contractParts = s('kontor.consent_contract').split(/(\{preinfo\}|\{contract\})/)
+const contractLinks: Record<string, { href: string, text: string }> = {
+  '{preinfo}': { href: legalHref('on-bilgilendirme'), text: s('kontor.preinfo_link') },
+  '{contract}': { href: legalHref('mesafeli-satis'), text: s('kontor.contract_link') },
+}
+// Anahtar yoksa satış kapalı (merkezin gizli anahtarıyla eşleşmeyen bir anahtara düşülmez)
+const configured = !!KONTOR_TURNSTILE_SITE_KEY && !!kvkkVersion && !!contractVersion
 // Merkezin hata kodları → ileti (src/lib/kontor.ts › kontorError); var olan form iletileri yeniden kullanılır
 const reuse: Record<string, string> = {
   'kontor.error.buyer_email': s('form.v.email'),
@@ -29,6 +39,8 @@ const reuse: Record<string, string> = {
 const config = {
   locale,
   kvkkVersion,
+  contractVersion,
+  configured,
   fields: KONTOR_FIELDS.map(f => ({ name: f.name, label: label(f.name) })),
   messages: {
     required: s('form.v.required'),
@@ -37,15 +49,15 @@ const config = {
     tel: s('form.v.tel'),
     package_credits: s('kontor.package_credits'),
     packages_failed: s('kontor.packages_failed'),
-    result_success: s('kontor.result_success'),
-    result_failed: s('kontor.result_failed'),
+    ...Object.fromEntries(['result_checking', 'result_success', 'result_loaded', 'result_pending', 'result_failed', 'result_unknown', 'redirecting'].map(k => [k, s(`kontor.${k}`)])),
     ...Object.fromEntries(KONTOR_ERROR_KEYS.map(k => [k, reuse[k] ?? s(k)])),
   },
 }
 const panelHref = 'https://app.lanista.com.tr/panel/ayarlar#kontor'
 ---
 
-<div data-kontor class="flex flex-col gap-6">
+<!-- Ödeme iyzico'nun kendi sayfasında (paymentPageUrl): kart verisi bu sayfaya değmez. GA yüklenmez (sipariş parametresi). -->
+<div data-kontor data-no-analytics class="flex flex-col gap-6">
   <p data-part="result" role="status" aria-live="polite" hidden></p>
 
   <div data-part="closed" hidden class="rounded-lg border border-warning-200 bg-warning-50 p-4 text-sm text-warning-800">
@@ -90,20 +102,44 @@ const panelHref = 'https://app.lanista.com.tr/panel/ayarlar#kontor'
       </div>
     ))}
 
+    <fieldset class="flex flex-col gap-4">
+      <legend class="sr-only">{s('kontor.consents')}</legend>
+      <div class="flex flex-col gap-2">
+        <div class="flex items-start gap-3">
+          <input id={fid('contract')} name="contract" type="checkbox" class="checkbox" required aria-describedby={`${fid('contract')}-error`} />
+          <label for={fid('contract')} class="text-sm text-body-text">
+            {contractParts.map(part => (contractLinks[part]
+              ? <a href={contractLinks[part].href} class="link" target="_blank" rel="noopener">{contractLinks[part].text}<span class="sr-only"> {s('a11y.opens_new_tab')}</span></a>
+              : part))}
+            <span aria-hidden="true" class="text-danger-700"> *</span>
+          </label>
+        </div>
+        <p id={`${fid('contract')}-error`} class="field-error" data-error-for="contract"></p>
+      </div>
+      {(['business', 'waiver'] as const).map(name => (
+        <div class="flex flex-col gap-2">
+          <div class="flex items-start gap-3">
+            <input id={fid(name)} name={name} type="checkbox" class="checkbox" required aria-describedby={`${fid(name)}-error`} />
+            <label for={fid(name)} class="text-sm text-body-text">{s(`kontor.consent_${name}`)}<span aria-hidden="true" class="text-danger-700"> *</span></label>
+          </div>
+          <p id={`${fid(name)}-error`} class="field-error" data-error-for={name}></p>
+        </div>
+      ))}
     <div class="flex flex-col gap-2">
       <div class="flex items-start gap-3">
         <input id={fid('kvkk')} name="kvkk" type="checkbox" class="checkbox" required aria-describedby={`${fid('kvkk')}-error`} />
         <label for={fid('kvkk')} class="text-sm text-body-text">
-          {consentBefore}<a href={kvkkHref} class="link" target="_blank" rel="noopener">{s('form.consent_link')}<span class="sr-only"> {s('a11y.opens_new_tab')}</span></a>{consentAfter}
+          {consentBefore}<a href={legalHref('kvkk')} class="link" target="_blank" rel="noopener">{s('form.consent_link')}<span class="sr-only"> {s('a11y.opens_new_tab')}</span></a>{consentAfter}
           <span aria-hidden="true" class="text-danger-700"> *</span>
         </label>
       </div>
       <p id={`${fid('kvkk')}-error`} class="field-error" data-error-for="kvkk"></p>
     </div>
+    </fieldset>
 
     <div id={fid('captcha')} data-part="captcha"></div>
 
-    <p data-part="use-panel" hidden class="rounded-lg border border-primary-200 bg-primary-50 p-4 text-sm text-primary-800">
+    <p data-part="use-panel" tabindex="-1" hidden class="rounded-lg border border-primary-200 bg-primary-50 p-4 text-sm text-primary-800">
       {s('kontor.use_panel_hint')} <a href={panelHref} class="link">{s('kontor.use_panel_link')}</a>
     </p>
 
@@ -112,12 +148,6 @@ const panelHref = 'https://app.lanista.com.tr/panel/ayarlar#kontor'
     </div>
     <p data-part="status" role="status" aria-live="polite" class="text-sm"></p>
   </form>
-
-  <!-- iyzico ödeme formu (merkezin döndürdüğü checkoutFormContent) buraya açılır -->
-  <section data-part="payment" tabindex="-1" hidden aria-label={s('kontor.payment')}>
-    <div data-part="iyzico"></div>
-    <div id="iyzipay-checkout-form" class="responsive"></div>
-  </section>
 </div>
 
 <script>

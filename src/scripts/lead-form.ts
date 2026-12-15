@@ -173,12 +173,20 @@ declare global {
 }
 
 /** Turnstile'ı ilk kullanımda yükler; kontör formu kendi site anahtarıyla da çağırır (kontor-checkout.ts) */
-export function loadTurnstile(box: HTMLElement, locale: string, onToken: (token: string) => void, siteKey: string = TURNSTILE_SITE_KEY) {
+export function loadTurnstile(box: HTMLElement, locale: string, onToken: (token: string) => void, siteKey: string = TURNSTILE_SITE_KEY, onError?: () => void) {
   const render = () => window.turnstile?.render(box, {
     'sitekey': siteKey,
     'language': locale,
     'callback': onToken,
     'expired-callback': () => onToken(''),
+    ...(onError
+      ? {
+          'error-callback': () => {
+            onToken('')
+            onError()
+          },
+        }
+      : {}),
   })
   if (window.turnstile)
     return render()

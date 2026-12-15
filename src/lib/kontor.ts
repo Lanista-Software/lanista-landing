@@ -11,11 +11,11 @@
 export const KONTOR_API = (import.meta.env.PUBLIC_LANISTA_API || 'https://api.lanista.com.tr').replace(/\/+$/, '')
 
 /**
- * Turnstile site anahtarı. Merkezdeki TURNSTILE_SECRET ile aynı Cloudflare
- * widget'ına ait olmalı; Studio formlarınınkinden farklıysa
- * PUBLIC_KONTOR_TURNSTILE_SITE_KEY verilir.
+ * Turnstile site anahtarı: merkezdeki TURNSTILE_SECRET ile aynı Cloudflare widget'ı.
+ * Studio formlarının anahtarına düşülmez (yanlış anahtar her denemede sessizce
+ * `captcha` döndürürdü); anahtar yoksa form "satış kapalı" gösterir.
  */
-export const KONTOR_TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_KONTOR_TURNSTILE_SITE_KEY || import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || ''
+export const KONTOR_TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_KONTOR_TURNSTILE_SITE_KEY || ''
 
 export type KontorField = 'taxId' | 'title' | 'taxOffice' | 'address' | 'district' | 'city' | 'email' | 'phone' | 'contactName'
 
@@ -44,11 +44,15 @@ export const KONTOR_FIELDS: readonly KontorFieldRule[] = [
 
 /** Merkezin hata kodu → ilgili alan ve ileti anahtarı (ui sözlüğü › kontor.error.*) */
 export interface KontorErrorView {
-  field?: KontorField | 'kvkk' | 'package'
+  field?: KontorField | KontorConsent | 'package'
   key: string
 }
 
-const BUYER_FIELD: Record<string, KontorField | 'kvkk'> = {
+/** Zorunlu onay kutuları (merkez › parseExternalBuyer) */
+export const KONTOR_CONSENTS = ['contract', 'business', 'waiver', 'kvkk'] as const
+export type KontorConsent = typeof KONTOR_CONSENTS[number]
+
+const BUYER_FIELD: Record<string, KontorField | KontorConsent> = {
   buyer_tax_id: 'taxId',
   buyer_title: 'title',
   buyer_tax_office: 'taxOffice',
@@ -58,6 +62,9 @@ const BUYER_FIELD: Record<string, KontorField | 'kvkk'> = {
   buyer_phone: 'phone',
   buyer_contact_name: 'contactName',
   buyer_kvkk: 'kvkk',
+  buyer_contract: 'contract',
+  buyer_business: 'business',
+  buyer_waiver: 'waiver',
 }
 
 /** Bilinen genel kodlar; bilinmeyen kod `kontor.error.generic` */
@@ -83,10 +90,36 @@ export const KONTOR_ERROR_KEYS = [
   'kontor.error.generic',
 ] as const
 
-/** Dönüş adresindeki sonuç (merkez › /pay/kontor/callback → /kontor/?durum=…&siparis=…) */
-export function kontorResult(search: string): { state: 'success' | 'failed' | null, order: string } {
-  const q = new URLSearchParams(search)
-  const durum = q.get('durum')
-  const order = (q.get('siparis') ?? '').replace(/[^\w-]/g, '').slice(0, 40)
-  return { state: durum === 'basarili' ? 'success' : durum === 'hata' ? 'failed' : null, order }
+/**
+ * Dönüş adresindeki sipariş (merkez › /pay/kontor/callback → /kontor/?durum=…&siparis=kd-…).
+ * `durum` parametresine güvenilmez: sonuç merkezden okunur (kontorResultKey).
+ */
+export function kontorReturnOrder(search: string): string | null {
+  const order = new URLSearchParams(search).get('siparis') ?? ''
+  return /^kd-[0-9a-f]{20}$/.test(order) ? order : null
+}
+
+/** Merkezin sipariş durumu (GET /public/kontor/orders/:id) → sonuç iletisi; okunamazsa "e-postayla bildireceğiz" */
+export function kontorResultKey(view: unknown): { key: string, tone: 'success' | 'neutral' | 'danger' } {
+  const v = (view ?? {}) as { status?: unknown, loaded?: unknown }
+  if (v.status === 'paid')
+    return { key: v.loaded === true ? 'result_loaded' : 'result_success', tone: 'success' }
+  if (v.status === 'failed')
+    return { key: 'result_failed', tone: 'danger' }
+  if (v.status === 'pending')
+    return { key: 'result_pending', tone: 'neutral' }
+  return { key: 'result_unknown', tone: 'neutral' }
+}
+
+/** iyzico ödeme sayfası (merkezin döndürdüğü paymentPageUrl): yalnız https *.iyzipay.com */
+export function isIyzicoPage(url: unknown): url is string {
+  if (typeof url !== 'string')
+    return false
+  try {
+    const u = new URL(url)
+    return u.protocol === 'https:' && (u.hostname === 'iyzipay.com' || u.hostname.endsWith('.iyzipay.com'))
+  }
+  catch {
+    return false
+  }
 }

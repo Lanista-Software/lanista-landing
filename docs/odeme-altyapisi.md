@@ -18,10 +18,21 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 - **Landing'de ödeme kodu yoktur (karar, 2026-11-19).** Sözleşme onayları, ödeme, abonelik, fatura ve kurulum talebi her ürünün kendi backend'inde kurgulanır. Landing yalnız ürünü tanıtır ve "Satın al" ile ürünün satın alma sayfasına yönlendirir.
 - **Tek istisna: kontör sayfası `/kontor/` (2026-12-15, iş 225).**
   - Panel hesabı olmayan alıcı Turkcell e-Şirket kontörünü buradan alır. Sayfa yalnız formu barındırır: paketler `GET https://api.lanista.com.tr/public/kontor/packages` ile canlı okunur, sipariş `POST …/public/kontor/checkout` ile açılır.
-  - Fiyat, indirim, Turnstile, hız sınırı, KVKK sürümü ve "VKN panelde kayıtlı" (`use_panel`) denetimini Lanista Merkezi yapar. Merkezin döndürdüğü iyzico formu sayfaya yerleştirilir. Fatura da merkezde kesilir.
-  - Ödeme dönüşü `/kontor/?durum=basarili|hata&siparis=…`. CORS yalnız merkezin `KONTOR_LANDING_ORIGINS` listesindeki adreslere açık; önizleme adresinden form çalışmaz.
-  - Kontör kartlarının `checkout_url` değeri `https://lanista.com.tr/kontor/?paket=K…`; "100.000 kontörün üzeri" kartı "bize yazın" olarak kalır.
-  - Ortam: `PUBLIC_LANISTA_API` (varsayılan api.lanista.com.tr), `PUBLIC_KONTOR_TURNSTILE_SITE_KEY` (merkezin `TURNSTILE_SECRET` çiftinin site anahtarı; yoksa `PUBLIC_TURNSTILE_SITE_KEY`).
+  - Fiyat, indirim, Turnstile, hız sınırı, onay sürümleri ve "VKN panelde kayıtlı" (`use_panel`) denetimini Lanista Merkezi yapar. Fatura da merkezde kesilir.
+  - **Ödeme iyzico'nun kendi sayfasında:** merkez `paymentPageUrl` döndürür (yalnız `https://*.iyzipay.com`), sayfa oraya yönlendirir. Kart verisi ve iyzico betiği landing'e değmez (PCI SAQ A); landing'de iyzico HTML'i gömülmez.
+  - **Dönüş:** `/kontor/?durum=…&siparis=kd-…`. `durum` parametresine güvenilmez; sonuç `GET /public/kontor/orders/:id` ile merkezden okunur (yalnız `{status, loaded}`, hız sınırlı). Okunamazsa "sonucu e-postayla bildireceğiz" yazar.
+  - **Onaylar** (dördü de zorunlu, işaretsiz başlar):
+    - Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi (sürüm: `mesafeli-satis` `last_updated`);
+    - ticari/mesleki amaç beyanı;
+    - cayma hakkı istisnası (MSY md. 15/1-ğ);
+    - KVKK aydınlatma (sürüm: `kvkk` `last_updated`).
+  - **Onayların tutulduğu yer:** KVKK sürümü ve zamanı `kontor_customers.kvkk_version`/`kvkk_at`'te. Sözleşme sürümü ve üç onay zamanı sipariş başına `kontor_customer_orders.contract_version`, `contract_at`, `business_purpose_at`, `waiver_at`'te (merkez göçü 0056, lanista-platform #565). Kontöre özgü hükümler: mesafeli satış sözleşmesi Madde 14, ön bilgilendirme §14.
+  - **CORS:** yalnız merkezin `KONTOR_LANDING_ORIGINS` listesindeki adreslere açık; önizleme adresinden form çalışmaz.
+  - **Kontör kartları:** Türkçe kartların `checkout_url` değeri `https://lanista.com.tr/kontor/?paket=K…`. İngilizce kartlarda bağlantı yok (sayfa yalnız Türkçe; "bize yazın"). "100.000 kontörün üzeri" kartı "bize yazın" olarak kalır.
+  - **GA:** kontör sayfasında yüklenmez (`data-no-analytics`; sipariş parametresi).
+  - **Ortam:**
+    - `PUBLIC_LANISTA_API` (varsayılan api.lanista.com.tr);
+    - `PUBLIC_KONTOR_TURNSTILE_SITE_KEY` (merkezin `TURNSTILE_SECRET` çiftinin site anahtarı). **Geri düşüş yok:** anahtar yoksa sayfa "satış kapalı" gösterir.
 
 ## 1. Mimari
 | Katman | Görev |
