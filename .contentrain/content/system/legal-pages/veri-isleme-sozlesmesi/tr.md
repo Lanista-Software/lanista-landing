@@ -40,7 +40,7 @@ Bu VİS'te KVKK md. 3'teki tanımlar kullanılır. Ayrıca:
 
 - a) Hizmet'e girdiği kişisel verileri KVKK md. 4'teki ilkelere ve md. 5 ya da md. 6'daki işleme şartlarından birine dayanarak işlediğini,
 - b) İlgili kişileri KVKK md. 10 uyarınca aydınlattığını; aydınlatma metninde bu veriler için yazılım ve barındırma hizmeti alındığını, Ek-C'deki alt işleyenlere ve yurt dışına aktarım yapıldığını alıcı grupları olarak belirttiğini,
-- c) Gereken hallerde ilgili kişinin açık rızasını aldığını (ör. yurt dışı aktarımın uygun güvenceyle yapılamadığı arızi hallerde KVKK md. 9/6-a),
+- c) Gereken hallerde ilgili kişinin açık rızasını aldığını,
 - d) Kendi müşterilerine SMS ve e-posta göndermek için gereken izinleri aldığını ve bu iletileri reklam amacıyla kullanmayacağını,
 - e) Hizmet'i amacı gerektirmedikçe özel nitelikli kişisel veri (sağlık, ceza mahkûmiyeti, biyometrik veri, din, dernek üyeliği gibi; KVKK md. 6) işlemek için kullanmayacağını; belge ekleri ve serbest metin alanlarına bu tür veriyi gerekmedikçe yazmayacağını,
 - f) Gerekiyorsa Veri Sorumluları Sicili'ne kendisi kayıt olacağını
@@ -154,7 +154,7 @@ kabul ve taahhüt eder.
 | İlgili kişi grupları | Müşteri'nin müşterileri ve tedarikçileri (gerçek kişi ya da tüzel kişinin yetkilisi), müşterilerin araç sahipleri ve sürücüleri, e-Belge alıcı ve gönderenleri, çek ve senet tarafları, Müşteri'nin çalışanları, Müşteri'nin kullanıcıları (uygulama içindeki işlem kayıtları bakımından). |
 | Kişisel veri kategorileri | **Kimlik:** ad-soyad, unvan, T.C. kimlik numarası, vergi numarası. **İletişim:** telefon, e-posta, adres. **Müşteri işlem:** satış, alış, sipariş, iş emri, fatura ve irsaliye içerikleri, borç-alacak ve tahsilat kayıtları, mutabakat. **Finans:** banka adı, IBAN, banka ekstresi satırları, çek ve senet bilgileri. **Araç:** plaka, şasi numarası, marka-model, kilometre, servis geçmişi. **Çalışan (Müşteri işlerse):** maaş, avans, tahakkuk, işe giriş-çıkış bilgileri. **İşlem güvenliği:** kullanıcıların uygulamadaki işlem kayıtları (kim, ne zaman, hangi kaydı değiştirdi). **Belge ekleri:** Müşteri'nin yüklediği dosyalardaki bilgiler. |
 | Özel nitelikli veri | Amaçlanmaz. Müşteri, Madde 4.1-e uyarınca gerekmedikçe girmez. |
-| İşleme yerleri | Bulut uygulaması: Cloudflare'ın Avrupa Birliği yargı bölgesine sabitlenmiş veritabanı ve depolama hizmetleri. Ayrılmış kurulumlar: Google Cloud/Firebase'in Avrupa bölgeleri (Firestore `eur3`, sunucu işlevleri `europe-west1`). Ayrıntı Ek-C'de. |
+| İşleme yerleri | Bulut uygulaması: Cloudflare'ın Avrupa Birliği yargı bölgesine sabitlenmiş veritabanı ve depolama hizmetleri. Ayrılmış kurulumlar: Google Cloud/Firebase'in Avrupa bölgeleri (Firestore `eur3`, sunucu işlevleri `europe-west1`). Bulut uygulamasında kullanıcı girişi (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de işlenir. Ayrıntı Ek-C'de. |
 | Saklama süresi | Kullanım Koşulları süresince; sona ermeden sonra Madde 12'deki süreler. Paylaşım için oluşturulan PDF bağlantıları 30 gün sonra kendiliğinden silinir. Müşteri'nin müşterilerine gönderilen e-postaların alıcı adresi, konusu, metni ve eki Lanista sistemlerinde saklanmaz; yalnız gönderim sayısı tutulur. |
 
 ## Ek-B – Teknik ve idari tedbirler
@@ -197,4 +197,5 @@ Güncelleme: 15 Aralık 2026
 | İleti Merkezi (Türkiye) | SMS gönderimi | Alıcı telefon numarası, ileti metni | Türkiye | Hayır | Yazılı veri işleme koşulları |
 
 Bu listede yer almayanlar: Ödeme kuruluşu (iyzico), Lanista'nın kendi satışları için kullanılır ve Müşteri verisini işlemez. Lanista'nın internet sitesindeki analiz ve form hizmetleri Müşteri verisini işlemez.
+
 

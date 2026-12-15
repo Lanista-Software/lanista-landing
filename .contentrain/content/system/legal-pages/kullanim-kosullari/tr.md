@@ -9,7 +9,7 @@ reviewed: "true"
 slug: kullanim-kosullari
 ---
 
-Bu Kullanım Koşulları, Lanista'nın bulut yazılımlarının ve bunlara bağlı hizmetlerin kullanılmasına ilişkin sözleşmedir. Hesap açarak, sipariş vererek ya da hizmeti kullanarak bu koşulları kabul etmiş olursunuz. Lütfen kabul etmeden önce okuyun. Sözleşmenin bir örneğini bu sayfadan her zaman indirebilir ya da yazdırabilirsiniz.
+Bu Kullanım Koşulları, Lanista'nın bulut yazılımlarının ve bunlara bağlı hizmetlerin kullanılmasına ilişkin sözleşmedir. Bu sözleşme Madde 19.4'te yazılan yollarla kabul edilir. Lütfen kabul etmeden önce okuyun. Sözleşmenin bir örneğini bu sayfadan her zaman indirebilir ya da yazdırabilirsiniz.
 
 ## Madde 1 – Taraflar
 
@@ -46,12 +46,13 @@ Hesap açarken ya da sipariş verirken bilgilerini giren gerçek veya tüzel ki�
 
 3.1. Bu sözleşme, Hizmet'in Müşteri'ye sunulmasına ve tarafların hak ve yükümlülüklerine ilişkindir.
 
-3.2. Aşağıdaki belgeler bu sözleşmenin ekidir ve birlikte uygulanır:
+3.2. Aşağıdaki belgeler bu sözleşmeyle birlikte uygulanır:
 
 - **[Veri İşleme Sözleşmesi](/yasal/veri-isleme-sozlesmesi/)** (Ek-1): Müşteri verisindeki kişisel verilerin işlenmesi.
-- **KVKK Aydınlatma Metni**, **Gizlilik Politikası** ve **Çerez Politikası**: Lanista'nın veri sorumlusu olarak işlediği veriler.
 - Siparişe özgü belgeler: **Ön Bilgilendirme Formu** ve **Mesafeli Satış Sözleşmesi** (internet üzerinden yapılan siparişler), sipariş onay sayfası ve varsa yazılı teklif.
 - **Güncel Fiyat Listesi**.
+
+Lanista'nın veri sorumlusu olarak işlediği veriler için bilgi: **KVKK Aydınlatma Metni**, **Gizlilik Politikası** ve **Çerez Politikası**. Bunlar bilgilendirme metinleridir; bu sözleşmenin eki değildir ve kabule bağlanmaz.
 
 3.3. Belgeler arasında çelişki olursa şu sıra uygulanır: (a) kişisel verilerin işlenmesi konusunda Veri İşleme Sözleşmesi; (b) belirli bir siparişin bedeli, süresi ve kapsamı konusunda o siparişin onay sayfası, Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi; (c) diğer bütün konularda bu sözleşme.
 
@@ -279,7 +280,8 @@ Bu kuralların ağır ya da tekrarlanan ihlalinde Madde 13.3 uygulanır.
 
 19.3. Taraflar bağımsız sözleşme taraflarıdır; bu sözleşme aralarında ortaklık, temsil ya da işçi-işveren ilişkisi kurmaz.
 
-19.4. Bu sözleşme, Müşteri'nin hesap açarken ya da sipariş verirken ayrı bir onay kutusuyla kabul etmesiyle kurulur. Kabul edilen sürüm, tarih ve saatiyle kaydedilir. Sözleşme 19 madde ve Ek-1 Veri İşleme Sözleşmesi'nden oluşur.
+19.4. Bu sözleşme şu yollardan biriyle kabul edilir ve kurulur: (a) bulut uygulamasında hesap açarken kayıt ekranındaki ayrı onay kutusuyla; (b) işletmeye özel (ayrılmış) kurulumlarda teklif ya da sipariş belgesi üzerinde yazılı kabulle; (c) bu sözleşmenin yayımından önce Hizmet'i kullanan Müşteri için, Madde 16'daki usulle bildirim yapıldıktan sonra uygulama içindeki ayrı onayla. Kabul edilen sürüm, tarih ve saatiyle kaydedilir. Sözleşme 19 madde ve Ek-1 Veri İşleme Sözleşmesi'nden oluşur; Madde 3.2'deki siparişe özgü belgeler ve Güncel Fiyat Listesi onunla birlikte uygulanır.
 
 Yürürlük tarihi: 15 Aralık 2026 · Sürüm: 2026-12-15
+
 

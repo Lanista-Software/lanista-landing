@@ -40,7 +40,7 @@ The definitions in Article 3 of KVKK are used in this DPA. In addition:
 
 - a) it processes the personal data it enters into the Service in accordance with the principles in Article 4 of KVKK and on the basis of one of the processing conditions in Article 5 or Article 6,
 - b) it has informed the data subjects under Article 10 of KVKK and, in its privacy notice, has stated as recipient groups that software and hosting services are used for this data and that data is transferred to the sub-processors in Annex C and abroad,
-- c) where required, it has obtained the data subject's explicit consent (e.g. under Article 9/6-a of KVKK in incidental cases where a transfer abroad cannot be made with appropriate safeguards),
+- c) where required, it has obtained the data subject's explicit consent,
 - d) it has obtained the permissions needed to send SMS and email to its own customers and will not use these messages for advertising,
 - e) unless the purpose requires it, it will not use the Service to process special categories of personal data (such as health, criminal convictions, biometric data, religion, association membership; Article 6 of KVKK), and will not write such data into document attachments and free-text fields unless necessary,
 - f) if required, it will itself register with the Veri Sorumluları Sicili (Data Controllers' Registry).
@@ -152,7 +152,7 @@ The definitions in Article 3 of KVKK are used in this DPA. In addition:
 | Data subject groups | The Customer's customers and suppliers (natural persons or representatives of legal entities), customers' vehicle owners and drivers, e-Document recipients and senders, parties to cheques and promissory notes, the Customer's employees, the Customer's users (with regard to activity records in the app). |
 | Personal data categories | **Identity:** full name, legal name, T.C. identity number (Turkish national ID number), tax number. **Contact:** phone, email, address. **Customer transaction:** contents of sales, purchases, orders, work orders, invoices and waybills, debit-credit and collection records, reconciliation. **Finance:** bank name, IBAN, bank statement lines, cheque and promissory note details. **Vehicle:** licence plate, chassis number, make and model, mileage, service history. **Employee (if the Customer processes it):** salary, advances, accruals, hire and termination details. **Transaction security:** users' activity records in the app (who changed which record and when). **Document attachments:** information in files uploaded by the Customer. |
 | Special categories of data | Not intended. The Customer does not enter such data unless necessary, under Article 4.1-e. |
-| Processing locations | Cloud app: Cloudflare's database and storage services pinned to the European Union jurisdiction. Dedicated installations: Google Cloud/Firebase European regions (Firestore `eur3`, server functions `europe-west1`). Details in Annex C. |
+| Processing locations | Cloud app: Cloudflare's database and storage services pinned to the European Union jurisdiction. Dedicated installations: Google Cloud/Firebase European regions (Firestore `eur3`, server functions `europe-west1`). In the cloud app, user sign-in (authentication) is processed in the USA through Google Firebase Authentication. Details in Annex C. |
 | Retention period | For the term of the Terms of Use; after they end, the periods in Article 12. PDF links created for sharing are deleted automatically after 30 days. The recipient address, subject, body and attachment of emails sent to the Customer's customers are not stored in Lanista's systems; only the number of messages sent is kept. |
 
 ## Annex B – Technical and organisational measures
@@ -195,4 +195,5 @@ Updated: 15 December 2026
 | İleti Merkezi (Türkiye) | SMS sending | Recipient phone number, message text | Türkiye | No | Written data processing terms |
 
 Not on this list: the payment institution (iyzico) is used for Lanista's own sales and does not process Customer data. Analytics and form services on Lanista's website do not process Customer data.
+
 
