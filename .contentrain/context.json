@@ -1,17 +1,24 @@
 {
   "lastOperation": {
     "entries": [
-      "en"
+      "kullanim-kosullari",
+      "kullanim-kosullari",
+      "veri-isleme-sozlesmesi",
+      "veri-isleme-sozlesmesi",
+      "kvkk",
+      "kvkk",
+      "gizlilik",
+      "gizlilik"
     ],
-    "locale": "en",
-    "model": "ui",
+    "locale": "tr",
+    "model": "legal-pages",
     "source": "mcp-local",
-    "timestamp": "2026-12-15T10:22:20.366Z",
+    "timestamp": "2026-12-15T13:24:20.591Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 333,
-    "lastSync": "2026-12-15T10:22:20.366Z",
+    "lastSync": "2026-12-15T13:24:20.591Z",
     "locales": [
       "tr",
       "en"
