@@ -16,6 +16,12 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 - Kullanıcıya görünen hiçbir metin kodda yazılmaz. Metinler Contentrain'de durur: `ui` sözlüğü (TR + EN) ya da ilgili model.
 - `.contentrain/` dosyaları yalnız Contentrain MCP araçlarıyla değiştirilir. Kurallar `.claude/rules/contentrain-essentials.md` dosyasında.
 - **Landing'de ödeme kodu yoktur (karar, 2026-11-19).** Sözleşme onayları, ödeme, abonelik, fatura ve kurulum talebi her ürünün kendi backend'inde kurgulanır. Landing yalnız ürünü tanıtır ve "Satın al" ile ürünün satın alma sayfasına yönlendirir.
+- **Tek istisna: kontör sayfası `/kontor/` (2026-12-15, iş 225).**
+  - Panel hesabı olmayan alıcı Turkcell e-Şirket kontörünü buradan alır. Sayfa yalnız formu barındırır: paketler `GET https://api.lanista.com.tr/public/kontor/packages` ile canlı okunur, sipariş `POST …/public/kontor/checkout` ile açılır.
+  - Fiyat, indirim, Turnstile, hız sınırı, KVKK sürümü ve "VKN panelde kayıtlı" (`use_panel`) denetimini Lanista Merkezi yapar. Merkezin döndürdüğü iyzico formu sayfaya yerleştirilir. Fatura da merkezde kesilir.
+  - Ödeme dönüşü `/kontor/?durum=basarili|hata&siparis=…`. CORS yalnız merkezin `KONTOR_LANDING_ORIGINS` listesindeki adreslere açık; önizleme adresinden form çalışmaz.
+  - Kontör kartlarının `checkout_url` değeri `https://lanista.com.tr/kontor/?paket=K…`; "100.000 kontörün üzeri" kartı "bize yazın" olarak kalır.
+  - Ortam: `PUBLIC_LANISTA_API` (varsayılan api.lanista.com.tr), `PUBLIC_KONTOR_TURNSTILE_SITE_KEY` (merkezin `TURNSTILE_SECRET` çiftinin site anahtarı; yoksa `PUBLIC_TURNSTILE_SITE_KEY`).
 
 ## 1. Mimari
 | Katman | Görev |

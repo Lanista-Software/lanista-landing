@@ -55,6 +55,11 @@ export function getOgCards(): Record<string, OgCard> {
     cards[key(ROUTES.process[locale], locale)] = { label: SITE_NAME, title: u('process.page_title'), description: clampDescription(u('process.page_description'), 130) }
     cards[key(ROUTES.contact[locale], locale)] = { label: SITE_NAME, title: u('nav.contact'), description: clampDescription(u('contact.description'), 130) }
   }
+  // Kontör satın alma (Turkish-only, iş 225)
+  {
+    const u = t('tr')
+    cards[key('/kontor', 'tr')] = { label: SITE_NAME, title: u('kontor.title'), description: clampDescription(u('kontor.description'), 130) }
+  }
   // Legal and corporate pages (Hakkımızda, KVKK, …): one card each, labelled by group.
   for (const locale of LOCALES) {
     const u = t(locale)
