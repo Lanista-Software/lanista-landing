@@ -77,7 +77,7 @@ Verilerinizi yalnız yukarıdaki amaçlar için ve gerektiği kadar şu taraflar
 |---|---|
 | iyzico | Ödeme işleminin yapılması |
 | Contentrain Studio | Site formlarından (iletişim, demo, bekleme listesi) gelen başvuruların saklanması |
-| Google Firebase (Google) | Giriş (kimlik doğrulama), bildirimler ve işletmeye özel (ayrılmış) kurulumların uygulama verilerinin barındırılması (ayrılmış kurulum verileri Avrupa bölgesi) |
+| Google Cloud EMEA Limited (İrlanda; alt işleyeni Google LLC, ABD), Google Firebase | Giriş (kimlik doğrulama; ABD'de işlenir), bildirimler ve işletmeye özel (ayrılmış) kurulumların uygulama verilerinin barındırılması (ayrılmış kurulum verileri Avrupa bölgesi) |
 | Google Analytics (Google) | Yalnız onay verirseniz site kullanım ölçümü |
 | İleti Merkezi | İşletmelerin müşterilerine hatırlatma SMS'lerinin gönderilmesi |
 | Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının (app.lanista.com.tr) barındırılması: işletme verileri, veritabanı ve dosya depolama (AB yargı bölgesi) |
@@ -90,7 +90,7 @@ Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız veya kiralamayı
 
 ## 4. Yurt dışına aktarım
 
-Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş ve bildirim hizmetleri Google Firebase üzerinden çalışır. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
+Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de, bildirimler Google'ın küresel altyapısında işlenir. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
 
 ## 5. Verileri nasıl topluyoruz?
 
@@ -108,7 +108,7 @@ Verilerinizi şu yollarla, otomatik veya kısmen otomatik yöntemlerle toplarız
 - Form başvuruları: Son iletişimden sonra en fazla 2 yıl. Talep etmeniz halinde daha önce silinir.
 - Bekleme listesi: Ürün satışa açılana veya listeden çıkana kadar.
 - Satış, fatura ve sözleşme kayıtları: Vergi ve ticaret mevzuatındaki saklama süreleri boyunca (10 yıla kadar).
-- Uygulama verileri: Sözleşme süresince. Sözleşme bitince, işletmenin talebiyle dışa aktarılır ve makul süre içinde silinir.
+- Uygulama verileri: Sözleşme süresince. Sözleşme bitince, işletmenin talebiyle dışa aktarılır ve [Kullanım Koşulları](/yasal/kullanim-kosullari/) Madde 12'deki sürelerle silinir.
 - Analitik veriler: Google Analytics'te en fazla 14 ay.
 
 Süre dolunca veriler silinir, yok edilir veya anonim hale getirilir.
@@ -140,6 +140,7 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 
 
