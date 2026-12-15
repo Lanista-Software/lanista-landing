@@ -1,20 +1,17 @@
 {
   "lastOperation": {
     "entries": [
-      "mesafeli-satis",
-      "mesafeli-satis",
-      "on-bilgilendirme",
-      "on-bilgilendirme"
+      "tr"
     ],
     "locale": "tr",
-    "model": "legal-pages",
+    "model": "ui",
     "source": "mcp-local",
-    "timestamp": "2026-12-15T02:35:11.714Z",
+    "timestamp": "2026-12-15T02:35:18.233Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 329,
-    "lastSync": "2026-12-15T02:35:11.714Z",
+    "lastSync": "2026-12-15T02:35:18.233Z",
     "locales": [
       "tr",
       "en"
