@@ -58,7 +58,7 @@ Yalnız hizmeti sunmak için çalıştığımız şu taraflarla, gerektiği kada
 
 - **iyzico:** ödeme işlemleri,
 - **Contentrain Studio:** site formlarından gelen başvuruların saklanması,
-- **Cloudflare:** bulut uygulamasının ve işletme verilerinin barındırılması (AB yargı bölgesi), fatura ve hesap bildirimi e-postalarının gönderilmesi,
+- **Cloudflare:** bulut uygulamasının ve işletme verilerinin barındırılması (AB yargı bölgesi); fatura ve hesap bildirimi e-postalarının gönderilmesi (gönderim yeri sağlayıcı belgesinde belirtilmez),
 - **Google Firebase (Google Cloud EMEA Limited):** giriş (ABD'de işlenir), bildirimler ve işletmeye özel kurulumların verilerinin barındırılması (Avrupa bölgesi),
 - **Turkcell e-Şirket:** e-Fatura, e-Arşiv ve e-İrsaliye belgelerinin düzenlenmesi ve GİB'e iletilmesi,
 - **Google Analytics:** yalnız onayınızla site istatistikleri,
@@ -108,6 +108,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Telefon: {{telefon}}
 E-posta: info@lanista.com.tr
+
 
 
 

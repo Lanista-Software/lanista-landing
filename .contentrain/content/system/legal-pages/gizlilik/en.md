@@ -58,7 +58,7 @@ We share it only with the following parties we work with to provide the service,
 
 - **iyzico:** payment processing,
 - **Contentrain Studio:** storing submissions from the site's forms,
-- **Cloudflare:** hosting the cloud app and business data (EU jurisdiction), sending invoice and account notification e-mails,
+- **Cloudflare:** hosting the cloud app and business data (EU jurisdiction); sending invoice and account notification emails (the place of sending is not specified in the provider's documentation),
 - **Google Firebase (Google Cloud EMEA Limited):** sign-in (processed in the USA), notifications and hosting data of dedicated installations (Europe region),
 - **Turkcell e-Şirket:** issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB),
 - **Google Analytics:** site statistics, only with your consent,
@@ -108,6 +108,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Phone: {{telefon}}
 Email: info@lanista.com.tr
+
 
 
 
