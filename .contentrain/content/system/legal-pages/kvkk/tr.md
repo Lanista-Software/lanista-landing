@@ -4,7 +4,7 @@ description: 6698 sayılı KVKK kapsamında kişisel verilerin hangi amaçla, ha
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: kvkk
 ---
@@ -57,7 +57,7 @@ Kart numaranız Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart
 
 İşletme isterse, vadesi geçen borç için müşterisine SMS hatırlatması gönderilir. Bu SMS'ler İleti Merkezi aracılığıyla gönderilir. Hatırlatma SMS'leri bilgilendirme amaçlıdır, reklam içermez.
 
-İşletme isterse faturasını müşterisine e-postayla gönderir. Bu e-postalar Resend aracılığıyla, işletmenin adıyla gönderilir. Alıcı adresi, konu, metin ve ek yalnız gönderim sırasında işlenir; Lanista'nın sistemlerinde saklanmaz, yalnız gönderim sayısı tutulur.
+İşletme isterse faturasını müşterisine e-postayla gönderir. Bu e-postalar Cloudflare Email Service aracılığıyla, işletmenin adıyla ve bildirim@bildirim.lanista.com.tr adresinden gönderilir. Alıcı adresi, konu, metin ve ek yalnız gönderim sırasında işlenir; Lanista'nın sistemlerinde saklanmaz, yalnız gönderim sayısı tutulur.
 
 Bir işletmenin müşterisiyseniz ve verilerinizle ilgili talebiniz varsa öncelikle o işletmeye başvurmalısınız. Bize ulaşan talepleri ilgili işletmeye iletiriz.
 
@@ -80,8 +80,7 @@ Verilerinizi yalnız yukarıdaki amaçlar için ve gerektiği kadar şu taraflar
 | Google Cloud EMEA Limited (İrlanda; alt işleyeni Google LLC, ABD), Google Firebase | Giriş (kimlik doğrulama; ABD'de işlenir), bildirimler ve işletmeye özel (ayrılmış) kurulumların uygulama verilerinin barındırılması (ayrılmış kurulum verileri Avrupa bölgesi) |
 | Google Analytics (Google) | Yalnız onay verirseniz site kullanım ölçümü |
 | İleti Merkezi | İşletmelerin müşterilerine hatırlatma SMS'lerinin gönderilmesi |
-| Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının (app.lanista.com.tr) barındırılması: işletme verileri, veritabanı ve dosya depolama (AB yargı bölgesi) |
-| Resend | Fatura ve hesap bildirimi e-postalarının gönderilmesi (Avrupa bölgesi sunucu) |
+| Cloudflare | Lanista Merkezi'nin ve bulut uygulamasının (app.lanista.com.tr) barındırılması: işletme verileri, veritabanı ve dosya depolama (AB yargı bölgesi); fatura ve hesap bildirimi e-postalarının gönderilmesi (Cloudflare Email Service) |
 | Turkcell e-Şirket | e-Fatura, e-Arşiv ve e-İrsaliye belgelerinin düzenlenmesi ve GİB'e iletilmesi (özel entegratör) |
 | Mali müşavir | Fatura, muhasebe ve vergi işlemleri |
 | Yetkili kamu kurum ve kuruluşları, mahkemeler | Kanuni yükümlülükler ve hukuki talepler |
@@ -90,7 +89,7 @@ Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız veya kiralamayı
 
 ## 4. Yurt dışına aktarım
 
-Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare, Resend ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de, bildirimler Google'ın küresel altyapısında işlenir. E-postalar Resend'in Avrupa bölgesindeki sunucularından gönderilir; Resend ve Cloudflare ABD merkezli şirketlerdir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9 uyarınca Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeler imzalanarak ve bu sözleşmeler mevzuatta öngörülen sürede Kurum'a bildirilerek yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
+Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de, bildirimler Google'ın küresel altyapısında işlenir. E-postalar Cloudflare Email Service ile gönderilir; gönderimin işlendiği yer sağlayıcının küresel ağıdır ve sağlayıcı belgesinde bir bölgeye sabitlenmez. Cloudflare ABD merkezli bir şirkettir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9'da öngörülen usullere (Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşme ve Kurum'a bildirim) uygun olarak yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
 
 ## 5. Verileri nasıl topluyoruz?
 
@@ -140,6 +139,7 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 
 

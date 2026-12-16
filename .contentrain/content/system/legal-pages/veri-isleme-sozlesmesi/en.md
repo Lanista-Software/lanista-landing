@@ -4,7 +4,7 @@ description: Sets out roles under KVKK, sub-processors, transfers abroad, securi
 group: legal
 order: 9
 show_in_footer: "false"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: veri-isleme-sozlesmesi
 ---
@@ -184,16 +184,16 @@ These are based on the Board's "Kişisel Veri Güvenliği Rehberi (Teknik ve İd
 
 ## Annex C – Sub-processors
 
-Updated: 15 December 2026
+Updated: 16 December 2026
 
 | Sub-processor | Service | Data processed | Data location | Transfer abroad | Safeguard |
 |---|---|---|---|---|---|
-| Cloudflare, Inc. (USA) | Hosting of the cloud app: server workloads, business databases, central database, file storage, network security | All categories in Annex A (cloud app) | Database and file storage: EU jurisdiction. Requests are processed at the network location closest to the user. | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
+| Cloudflare, Inc. (USA) | Hosting of the cloud app: server workloads, business databases, central database, file storage, network security; sending invoice, reconciliation and statement emails on the Customer's behalf (Cloudflare Email Service) | All categories in Annex A (cloud app); for email, recipient address, subject, body, attachment (PDF) | Database and file storage: EU jurisdiction. Requests are processed at the network location closest to the user. Email sending is processed on the provider's global network; no region is specified. | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
 | Google Cloud EMEA Limited (Ireland); its sub-processor Google LLC (USA) (Google Cloud / Firebase) | User sign-in (authentication), push notifications; in dedicated installations, database, server functions and file storage | User identity and sign-in details; notification content; in dedicated installations, all categories in Annex A | In dedicated installations, EU (Firestore `eur3`, `europe-west1`); authentication only in US data centres; push notifications on global infrastructure | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
-| Plus Five Five, Inc. ("Resend") (USA) | Sending invoice, reconciliation and statement emails on the Customer's behalf | Recipient email address, subject, body, attachment (PDF) | EU region (Ireland) | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
 | Turkcell e-Şirket (Türkiye) | Issuing e-Invoices, e-Archive invoices and e-Waybills, transmission to the Revenue Administration (GİB); checking the recipient's e-Document taxpayer status | e-Document content: recipient/sender identity and contact details, goods/services and amount details | Türkiye | No | Written data processing terms. Note: the private integrator fulfils its own obligations under tax legislation regarding e-Document retention and transmission to GİB. |
 | İleti Merkezi (Türkiye) | SMS sending | Recipient phone number, message text | Türkiye | No | Written data processing terms |
 
 Not on this list: the payment institution (iyzico) is used for Lanista's own sales and does not process Customer data. Analytics and form services on Lanista's website do not process Customer data.
+
 
 

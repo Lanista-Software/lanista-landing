@@ -4,7 +4,7 @@ description: KVKK kapsamında rolleri, alt işleyenleri, yurt dışı aktarımı
 group: legal
 order: 9
 show_in_footer: "false"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: veri-isleme-sozlesmesi
 ---
@@ -186,16 +186,16 @@ Kurulun "Kişisel Veri Güvenliği Rehberi (Teknik ve İdari Tedbirler)" esas al
 
 ## Ek-C – Alt işleyenler
 
-Güncelleme: 15 Aralık 2026
+Güncelleme: 16 Aralık 2026
 
 | Alt işleyen | Hizmet | İşlenen veri | Veri yeri | Yurt dışı aktarım | Güvence |
 |---|---|---|---|---|---|
-| Cloudflare, Inc. (ABD) | Bulut uygulamasının barındırılması: sunucu işleri, işletme veritabanları, merkez veritabanı, dosya depolama, ağ güvenliği | Ek-A'daki bütün kategoriler (bulut uygulaması) | Veritabanı ve dosya depolama: AB yargı bölgesi. İstekler kullanıcıya en yakın ağ noktasında işlenir. | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
+| Cloudflare, Inc. (ABD) | Bulut uygulamasının barındırılması: sunucu işleri, işletme veritabanları, merkez veritabanı, dosya depolama, ağ güvenliği; fatura, mutabakat ve ekstre e-postalarının Müşteri adına gönderimi (Cloudflare Email Service) | Ek-A'daki bütün kategoriler (bulut uygulaması); e-postada alıcı adresi, konu, metin, ek (PDF) | Veritabanı ve dosya depolama: AB yargı bölgesi. İstekler kullanıcıya en yakın ağ noktasında işlenir. E-posta gönderimi sağlayıcının küresel ağında işlenir; bölge belirtilmez. | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
 | Google Cloud EMEA Limited (İrlanda); alt işleyeni Google LLC (ABD) (Google Cloud / Firebase) | Kullanıcı girişi (kimlik doğrulama), anlık bildirim; ayrılmış kurulumlarda veritabanı, sunucu işlevleri ve dosya depolama | Kullanıcı kimlik ve giriş bilgileri; bildirim içerikleri; ayrılmış kurulumlarda Ek-A'daki bütün kategoriler | Ayrılmış kurulumlarda AB (Firestore `eur3`, `europe-west1`); kimlik doğrulama yalnız ABD veri merkezlerinde; anlık bildirim küresel altyapıda | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
-| Plus Five Five, Inc. ("Resend") (ABD) | Fatura, mutabakat ve ekstre e-postalarının Müşteri adına gönderimi | Alıcı e-posta adresi, konu, metin, ek (PDF) | AB bölgesi (İrlanda) | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
 | Turkcell e-Şirket (Türkiye) | e-Fatura, e-Arşiv, e-İrsaliye düzenleme, GİB'e iletim; alıcının e-Belge mükellefiyet sorgusu | e-Belge içeriği: alıcı/gönderen kimlik ve iletişim, mal-hizmet ve tutar bilgileri | Türkiye | Hayır | Yazılı veri işleme koşulları. Not: özel entegratör e-Belge saklama ve GİB'e iletim bakımından vergi mevzuatından doğan kendi yükümlülüklerini yerine getirir. |
 | İleti Merkezi (Türkiye) | SMS gönderimi | Alıcı telefon numarası, ileti metni | Türkiye | Hayır | Yazılı veri işleme koşulları |
 
 Bu listede yer almayanlar: Ödeme kuruluşu (iyzico), Lanista'nın kendi satışları için kullanılır ve Müşteri verisini işlemez. Lanista'nın internet sitesindeki analiz ve form hizmetleri Müşteri verisini işlemez.
+
 
 
