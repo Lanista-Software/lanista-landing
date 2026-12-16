@@ -4,7 +4,7 @@ description: What information we collect on the Lanista website and in our apps,
 group: legal
 order: 5
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: gizlilik
 ---
@@ -58,9 +58,8 @@ We share it only with the following parties we work with to provide the service,
 
 - **iyzico:** payment processing,
 - **Contentrain Studio:** storing submissions from the site's forms,
-- **Cloudflare:** hosting the cloud app and business data (EU jurisdiction),
+- **Cloudflare:** hosting the cloud app and business data (EU jurisdiction), sending invoice and account notification e-mails,
 - **Google Firebase (Google Cloud EMEA Limited):** sign-in (processed in the USA), notifications and hosting data of dedicated installations (Europe region),
-- **Resend:** sending invoice and account notification e-mails,
 - **Turkcell e-Şirket:** issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB),
 - **Google Analytics:** site statistics, only with your consent,
 - **İleti Merkezi:** sending reminder SMS messages,
@@ -109,6 +108,7 @@ LANİSTA YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 Bardakçı Mah. Teknokent Sk. No: 1 İç Kapı No: 9 Tuşba / Van
 Phone: {{telefon}}
 Email: info@lanista.com.tr
+
 
 
 

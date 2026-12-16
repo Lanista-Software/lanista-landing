@@ -4,7 +4,7 @@ description: Why and on what legal basis we process personal data under KVKK (La
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: kvkk
 ---
@@ -57,7 +57,7 @@ Businesses enter their own customers' names, phone numbers, vehicle licence plat
 
 If the business chooses, SMS reminders are sent to its customers about overdue debts. These SMS messages are sent through İleti Merkezi. Reminder SMS messages are informational and contain no advertising.
 
-If the business chooses, it sends its invoices to its customers by e-mail. These e-mails are sent through Resend, in the name of the business. The recipient address, subject, text and attachment are processed only while sending; they are not stored in Lanista's systems, only the number of messages sent is kept.
+If the business chooses, it sends its invoices to its customers by e-mail. These e-mails are sent through Cloudflare Email Service, in the name of the business, from bildirim@bildirim.lanista.com.tr. The recipient address, subject, text and attachment are processed only while sending; they are not stored in Lanista's systems, only the number of messages sent is kept.
 
 If you are a customer of one of these businesses and have a request about your data, you should first contact that business. We forward any requests we receive to the relevant business.
 
@@ -80,8 +80,7 @@ We transfer your data only for the purposes above, and only as much as necessary
 | Google Cloud EMEA Limited (Ireland; sub-processor Google LLC, USA), Google Firebase | Sign-in (authentication; processed in the USA), notifications and hosting app data of dedicated installations (dedicated installation data in the Europe region) |
 | Google Analytics (Google) | Measuring site usage, only if you consent |
 | İleti Merkezi | Sending reminder SMS messages from businesses to their customers |
-| Cloudflare | Hosting the Lanista hub and the cloud app (app.lanista.com.tr): business data, database and file storage (EU jurisdiction) |
-| Resend | Sending invoice and account notification e-mails (Europe region servers) |
+| Cloudflare | Hosting the Lanista hub and the cloud app (app.lanista.com.tr): business data, database and file storage (EU jurisdiction); sending invoice and account notification e-mails (Cloudflare Email Service) |
 | Turkcell e-Şirket | Issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB) (private integrator) |
 | Accountant | Invoicing, accounting and tax matters |
 | Competent public authorities and courts | Legal obligations and legal claims |
@@ -90,7 +89,7 @@ We do not sell or rent your data to third parties for marketing purposes.
 
 ## 4. Transfers abroad
 
-The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare, Resend and the form infrastructure) may be located abroad. Business data of the cloud app (app.lanista.com.tr) is stored on Cloudflare servers in the EU jurisdiction. Data of dedicated installations is stored on Google Firebase servers in the Europe region. Sign-in (authentication) is processed in the USA through Google Firebase Authentication, and notifications on Google's global infrastructure. E-mails are sent from Resend servers in the Europe region; Resend and Cloudflare are US-based companies. Transfers made because of these services are carried out under KVKK Art. 9 by signing the standard contracts announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) and notifying the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority) of these contracts within the period set out in the legislation. Transfers relating to Google Analytics additionally require your cookie consent.
+The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare and the form infrastructure) may be located abroad. Business data of the cloud app (app.lanista.com.tr) is stored on Cloudflare servers in the EU jurisdiction. Data of dedicated installations is stored on Google Firebase servers in the Europe region. Sign-in (authentication) is processed in the USA through Google Firebase Authentication, and notifications on Google's global infrastructure. E-mails are sent through Cloudflare Email Service; sending is processed on the provider's global network and is not pinned to a region in the provider's documentation. Cloudflare is a US-based company. Transfers made because of these services are carried out in accordance with the procedures set out in KVKK Art. 9 (the standard contract announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) and notification to the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority)). Transfers relating to Google Analytics additionally require your cookie consent.
 
 ## 5. How do we collect data?
 
@@ -140,6 +139,7 @@ You can submit your application, in accordance with the Veri Sorumlusuna Başvur
 In your application, clearly state your full name, T.C. identity number (or, if you are a foreign national, your nationality and passport number), your address for notifications, your email address and phone number if any, and your request.
 
 We will conclude your application free of charge within **30 days** at the latest. If the process involves an additional cost, the fee schedule set by the Board may apply. If your application is rejected or you find our response insufficient, you can file a complaint with the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board).
+
 
 
 
