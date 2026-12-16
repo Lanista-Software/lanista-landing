@@ -57,7 +57,7 @@ Kart numaranız Lanista'ya iletilmez. Ödeme işlemini iyzico yürütür ve kart
 
 İşletme isterse, vadesi geçen borç için müşterisine SMS hatırlatması gönderilir. Bu SMS'ler İleti Merkezi aracılığıyla gönderilir. Hatırlatma SMS'leri bilgilendirme amaçlıdır, reklam içermez.
 
-İşletme isterse faturasını müşterisine e-postayla gönderir. Bu e-postalar Cloudflare Email Service aracılığıyla, işletmenin adıyla ve bildirim@bildirim.lanista.com.tr adresinden gönderilir. Alıcı adresi, konu, metin ve ek yalnız gönderim sırasında işlenir; Lanista'nın sistemlerinde saklanmaz, yalnız gönderim sayısı tutulur.
+İşletme isterse faturasını müşterisine e-postayla gönderir. Bu e-postalar Cloudflare Email Service aracılığıyla, işletmenin adıyla ve bildirim@bildirim.lanista.com.tr adresinden gönderilir. Alıcı adresi, konu, metin ve ek Lanista'nın sistemlerinde saklanmaz, yalnız gönderim sayısı tutulur; gönderim kaydı (alıcı adresi, konu) sağlayıcıda yaklaşık 31 gün tutulur; içerik ve ek saklanmaz.
 
 Bir işletmenin müşterisiyseniz ve verilerinizle ilgili talebiniz varsa öncelikle o işletmeye başvurmalısınız. Bize ulaşan talepleri ilgili işletmeye iletiriz.
 
@@ -89,7 +89,7 @@ Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız veya kiralamayı
 
 ## 4. Yurt dışına aktarım
 
-Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de, bildirimler Google'ın küresel altyapısında işlenir. E-postalar Cloudflare Email Service ile gönderilir; gönderimin işlendiği yer sağlayıcının küresel ağıdır ve sağlayıcı belgesinde bir bölgeye sabitlenmez. Cloudflare ABD merkezli bir şirkettir. Bu hizmetler nedeniyle yapılan aktarımlar, KVKK md.9'da öngörülen usullere (Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşme ve Kurum'a bildirim) uygun olarak yapılır. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
+Kullandığımız bazı hizmet sağlayıcıların (Google Firebase, Google Analytics, Cloudflare ve form altyapısı gibi) sunucuları veya grup şirketleri yurt dışında bulunabilir. Bulut uygulamasının (app.lanista.com.tr) işletme verileri Cloudflare'ın AB yargı bölgesindeki sunucularında tutulur. İşletmeye özel (ayrılmış) kurulumların verileri Google Firebase'in Avrupa bölgesindeki sunucularında tutulur. Giriş (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de, bildirimler Google'ın küresel altyapısında işlenir. E-postalar Cloudflare Email Service ile gönderilir. Sağlayıcının belgesinde gönderimin işlendiği yer ya da bölge belirtilmez; Cloudflare'ın yurt dışındaki altyapısında işlenebilir. Cloudflare ABD merkezli bir şirkettir. Bu aktarımlar için KVKK md.9/4-c uyarınca Kurul'un ilan ettiği standart sözleşmeye dayanılır; sözleşmeler sağlayıcılara imzaya sunulur ve imzalandıktan sonra 5 iş günü içinde Kurum'a bildirilir. Aktarım için açık rızanıza başvurulmaz. Google Analytics'e ilişkin aktarım için ayrıca çerez onayınız aranır.
 
 ## 5. Verileri nasıl topluyoruz?
 
@@ -139,6 +139,7 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+
 
 
 
