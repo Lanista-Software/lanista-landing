@@ -4,7 +4,7 @@ description: "Sipariş öncesi bilgilendirme: satıcı, ürünün nitelikleri, f
 group: legal
 order: 2
 show_in_footer: "true"
-last_updated: 2026-12-05
+last_updated: 2026-12-15
 reviewed: "true"
 slug: on-bilgilendirme
 ---
@@ -119,6 +119,13 @@ Bu form ve Mesafeli Satış Sözleşmesi, ödemeden sonra e-posta adresinize PDF
 
 Bu formu okuduğunuzu ve onayladığınızı onay sayfasındaki kutuyu işaretleyerek beyan edersiniz. Onay kaydınız (tarih, saat ve metin sürümü) Lanista tarafından saklanır.
 
+## 14. Kontör paketi satın alıyorsanız
 
-
+- **Ne satın alıyorsunuz:** Turkcell e-Şirket hesabınızda kullanılan kontör. Kontör; e-Fatura, e-Arşiv, e-İrsaliye ve e-SMM gibi e-belge işlemlerinde kullanılan ön ödemeli birimdir. Gönderdiğiniz ve size gelen her belge bir kontör kullanır.
+- **Bedel:** Paketin kontör miktarı ve KDV dahil bedeli sipariş anında gösterilir. Tek seferlik ödemedir, yenilenmez.
+- **Yükleme:** Ödemeniz onaylanınca kontör VKN/TCKN'nize bağlı Turkcell e-Şirket hesabınıza otomatik yüklenir; genellikle 15 dakika, en geç 1 saat sürer. Turkcell kaynaklı bir kesintide yükleme kesinti bitince yapılır ve size e-postayla bildirilir.
+- **Geçerlilik:** Yüklendiği tarihten başlayarak 12 ay. Süresi dolan kontör kullanılamaz ve iade edilmez.
+- **İade:** Yüklenen kontörün bedeli iade edilmez. Yükleme yapılmadan önce iptal ederseniz bedelin tamamı en geç 14 gün içinde kartınıza iade edilir.
+- **Cayma hakkı:** Kontör elektronik ortamda anında ifa edilen bir hizmettir (Mesafeli Sözleşmeler Yönetmeliği md. 15/1-ğ). Sipariş sırasında ayrı bir kutuyla, kontörün yüklenmesiyle cayma hakkınızın sona ereceğini kabul edersiniz. Yükleme yapılana kadar cayabilirsiniz.
+- **Ticari amaç:** Kontörü işletmeniz için satın aldığınızı ayrı bir kutuyla beyan edersiniz (bkz. bölüm 9).
 

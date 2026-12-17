@@ -43,7 +43,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Working docs
 - `docs/CHECKLIST.md` — every request and its status; keep it current.
-- `docs/odeme-altyapisi.md` — payments: the landing has no payment code; "Satın al" links to `plans.checkout_url` (each product backend handles contracts, iyzico payment and subscriptions). Read before any payment work.
+- `docs/odeme-altyapisi.md` — payments: "Satın al" links to `plans.checkout_url` (each product backend handles contracts, iyzico payment and subscriptions). One exception: `/kontor/` (`KontorPage`, `KontorForm`, `src/scripts/kontor-checkout.ts`) hosts the Turkcell e-Şirket credit form; Lanista Merkezi (`api.lanista.com.tr/public/kontor/*`) prices the order, records the consents and issues the invoice; the page redirects to iyzico's own payment page (`paymentPageUrl`, no card data or iyzico script on the site) and reads the result back from the hub, never from the URL. Read before any payment work.
 - `docs/iyzico-gereksinimleri.md`, `docs/kararlar-arama-verisi.md`, `docs/illustration-style.md`.
 
 ### Accessibility rules (WCAG 2.2 AA)
