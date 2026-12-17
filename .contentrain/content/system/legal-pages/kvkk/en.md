@@ -4,7 +4,7 @@ description: Why and on what legal basis we process personal data under KVKK (La
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: kvkk
 ---
@@ -40,7 +40,7 @@ We obtain your separate, optional consent before sending commercial electronic m
 ### 2.3. Sales, payment and invoicing
 
 - **Data:** Full name or company name, T.C. identity number (Turkish national ID number) or tax number, tax office, address, phone number, email address, order details, payment result, approval records (date, time, document version), automatic renewal consent (date, consenting user, IP address), saved card summary (iyzico card key, last four digits, card type, bank name), billing details.
-- **Purpose:** Taking the order, forming and performing the contract, carrying out the setup, issuing invoices, sending invoices and account notifications by e-mail, sending renewal reminders, providing support, meeting legal retention obligations and protecting our rights in any dispute.
+- **Purpose:** Taking the order, forming and performing the contract, carrying out the setup, issuing invoices, sending invoices and account notifications by email, sending renewal reminders, providing support, meeting legal retention obligations and protecting our rights in any dispute.
 - **Legal basis:** Formation and performance of a contract (Art. 5/2-c), compliance with our legal obligations (Art. 5/2-ç; tax and commercial legislation), and the establishment, exercise or protection of a right (Art. 5/2-e).
 
 Your card number is not passed to Lanista. Payments are processed by iyzico, which processes card data, including saved cards, under its own responsibility.
@@ -57,7 +57,7 @@ Businesses enter their own customers' names, phone numbers, vehicle licence plat
 
 If the business chooses, SMS reminders are sent to its customers about overdue debts. These SMS messages are sent through İleti Merkezi. Reminder SMS messages are informational and contain no advertising.
 
-If the business chooses, it sends its invoices to its customers by e-mail. These e-mails are sent through Resend, in the name of the business. The recipient address, subject, text and attachment are processed only while sending; they are not stored in Lanista's systems, only the number of messages sent is kept.
+If the business chooses, it sends its invoices to its customers by email. These emails are sent through Cloudflare Email Service, in the name of the business, from bildirim@bildirim.lanista.com.tr. The recipient address, subject, text and attachment are not stored in Lanista's systems, only the number of messages sent is kept; the sending record (recipient address, subject) is kept by the provider for about 31 days; the content and attachment are not stored.
 
 If you are a customer of one of these businesses and have a request about your data, you should first contact that business. We forward any requests we receive to the relevant business.
 
@@ -80,8 +80,7 @@ We transfer your data only for the purposes above, and only as much as necessary
 | Google Cloud EMEA Limited (Ireland; sub-processor Google LLC, USA), Google Firebase | Sign-in (authentication; processed in the USA), notifications and hosting app data of dedicated installations (dedicated installation data in the Europe region) |
 | Google Analytics (Google) | Measuring site usage, only if you consent |
 | İleti Merkezi | Sending reminder SMS messages from businesses to their customers |
-| Cloudflare | Hosting the Lanista hub and the cloud app (app.lanista.com.tr): business data, database and file storage (EU jurisdiction) |
-| Resend | Sending invoice and account notification e-mails (Europe region servers) |
+| Cloudflare | Hosting the Lanista hub and the cloud app (app.lanista.com.tr): business data, database and file storage (EU jurisdiction); sending invoice and account notification emails (Cloudflare Email Service) |
 | Turkcell e-Şirket | Issuing e-Invoice, e-Archive and e-Waybill documents and sending them to the Revenue Administration (GİB) (private integrator) |
 | Accountant | Invoicing, accounting and tax matters |
 | Competent public authorities and courts | Legal obligations and legal claims |
@@ -90,7 +89,7 @@ We do not sell or rent your data to third parties for marketing purposes.
 
 ## 4. Transfers abroad
 
-The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare, Resend and the form infrastructure) may be located abroad. Business data of the cloud app (app.lanista.com.tr) is stored on Cloudflare servers in the EU jurisdiction. Data of dedicated installations is stored on Google Firebase servers in the Europe region. Sign-in (authentication) is processed in the USA through Google Firebase Authentication, and notifications on Google's global infrastructure. E-mails are sent from Resend servers in the Europe region; Resend and Cloudflare are US-based companies. Transfers made because of these services are carried out under KVKK Art. 9 by signing the standard contracts announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) and notifying the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority) of these contracts within the period set out in the legislation. Transfers relating to Google Analytics additionally require your cookie consent.
+The servers or group companies of some service providers we use (such as Google Firebase, Google Analytics, Cloudflare and the form infrastructure) may be located abroad. Business data of the cloud app (app.lanista.com.tr) is stored on Cloudflare servers in the EU jurisdiction. Data of dedicated installations is stored on Google Firebase servers in the Europe region. Sign-in (authentication) is processed in the USA through Google Firebase Authentication, and notifications on Google's global infrastructure. Emails are sent through Cloudflare Email Service. The provider's documentation does not specify where or in which region sending is processed; it may be processed on Cloudflare's infrastructure abroad. Cloudflare is a US-based company. These transfers rely on the standard contract announced by the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board) under KVKK Art. 9/4-c; the contracts are submitted to the providers for signature and, once signed, notified to the Kişisel Verileri Koruma Kurumu (Personal Data Protection Authority) within 5 business days. Your explicit consent is not relied on for the transfer. Transfers relating to Google Analytics additionally require your cookie consent.
 
 ## 5. How do we collect data?
 
@@ -140,6 +139,8 @@ You can submit your application, in accordance with the Veri Sorumlusuna Başvur
 In your application, clearly state your full name, T.C. identity number (or, if you are a foreign national, your nationality and passport number), your address for notifications, your email address and phone number if any, and your request.
 
 We will conclude your application free of charge within **30 days** at the latest. If the process involves an additional cost, the fee schedule set by the Board may apply. If your application is rejected or you find our response insufficient, you can file a complaint with the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board).
+
+
 
 
 

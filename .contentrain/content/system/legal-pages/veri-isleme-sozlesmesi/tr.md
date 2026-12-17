@@ -4,7 +4,7 @@ description: KVKK kapsamında rolleri, alt işleyenleri, yurt dışı aktarımı
 group: legal
 order: 9
 show_in_footer: "false"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: veri-isleme-sozlesmesi
 ---
@@ -154,8 +154,8 @@ kabul ve taahhüt eder.
 | İlgili kişi grupları | Müşteri'nin müşterileri ve tedarikçileri (gerçek kişi ya da tüzel kişinin yetkilisi), müşterilerin araç sahipleri ve sürücüleri, e-Belge alıcı ve gönderenleri, çek ve senet tarafları, Müşteri'nin çalışanları, Müşteri'nin kullanıcıları (uygulama içindeki işlem kayıtları bakımından). |
 | Kişisel veri kategorileri | **Kimlik:** ad-soyad, unvan, T.C. kimlik numarası, vergi numarası. **İletişim:** telefon, e-posta, adres. **Müşteri işlem:** satış, alış, sipariş, iş emri, fatura ve irsaliye içerikleri, borç-alacak ve tahsilat kayıtları, mutabakat. **Finans:** banka adı, IBAN, banka ekstresi satırları, çek ve senet bilgileri. **Araç:** plaka, şasi numarası, marka-model, kilometre, servis geçmişi. **Çalışan (Müşteri işlerse):** maaş, avans, tahakkuk, işe giriş-çıkış bilgileri. **İşlem güvenliği:** kullanıcıların uygulamadaki işlem kayıtları (kim, ne zaman, hangi kaydı değiştirdi). **Belge ekleri:** Müşteri'nin yüklediği dosyalardaki bilgiler. |
 | Özel nitelikli veri | Amaçlanmaz. Müşteri, Madde 4.1-e uyarınca gerekmedikçe girmez. |
-| İşleme yerleri | Bulut uygulaması: Cloudflare'ın Avrupa Birliği yargı bölgesine sabitlenmiş veritabanı ve depolama hizmetleri. Ayrılmış kurulumlar: Google Cloud/Firebase'in Avrupa bölgeleri (Firestore `eur3`, sunucu işlevleri `europe-west1`). Bulut uygulamasında kullanıcı girişi (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de işlenir. Ayrıntı Ek-C'de. |
-| Saklama süresi | Kullanım Koşulları süresince; sona ermeden sonra Madde 12'deki süreler. Paylaşım için oluşturulan PDF bağlantıları 30 gün sonra kendiliğinden silinir. Müşteri'nin müşterilerine gönderilen e-postaların alıcı adresi, konusu, metni ve eki Lanista sistemlerinde saklanmaz; yalnız gönderim sayısı tutulur. |
+| İşleme yerleri | Bulut uygulaması: Cloudflare'ın Avrupa Birliği yargı bölgesine sabitlenmiş veritabanı ve depolama hizmetleri. Ayrılmış kurulumlar: Google Cloud/Firebase'in Avrupa bölgeleri (Firestore `eur3`, sunucu işlevleri `europe-west1`). Bulut uygulamasında kullanıcı girişi (kimlik doğrulama) Google Firebase Authentication üzerinden ABD'de işlenir. E-posta gönderimi (Cloudflare Email Service): Sağlayıcının belgesinde gönderimin işlendiği yer ya da bölge belirtilmez; Cloudflare'ın yurt dışındaki altyapısında işlenebilir. Ayrıntı Ek-C'de. |
+| Saklama süresi | Kullanım Koşulları süresince; sona ermeden sonra Madde 12'deki süreler. Paylaşım için oluşturulan PDF bağlantıları 30 gün sonra kendiliğinden silinir. Müşteri'nin müşterilerine gönderilen e-postaların alıcı adresi, konusu, metni ve eki Lanista sistemlerinde saklanmaz; yalnız gönderim sayısı tutulur. E-posta sağlayıcısında gönderim kaydı (alıcı adresi, konu) sağlayıcıda yaklaşık 31 gün tutulur; içerik ve ek saklanmaz. |
 
 ## Ek-B – Teknik ve idari tedbirler
 
@@ -186,16 +186,17 @@ Kurulun "Kişisel Veri Güvenliği Rehberi (Teknik ve İdari Tedbirler)" esas al
 
 ## Ek-C – Alt işleyenler
 
-Güncelleme: 15 Aralık 2026
+Güncelleme: 16 Aralık 2026
 
 | Alt işleyen | Hizmet | İşlenen veri | Veri yeri | Yurt dışı aktarım | Güvence |
 |---|---|---|---|---|---|
-| Cloudflare, Inc. (ABD) | Bulut uygulamasının barındırılması: sunucu işleri, işletme veritabanları, merkez veritabanı, dosya depolama, ağ güvenliği | Ek-A'daki bütün kategoriler (bulut uygulaması) | Veritabanı ve dosya depolama: AB yargı bölgesi. İstekler kullanıcıya en yakın ağ noktasında işlenir. | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
-| Google Cloud EMEA Limited (İrlanda); alt işleyeni Google LLC (ABD) (Google Cloud / Firebase) | Kullanıcı girişi (kimlik doğrulama), anlık bildirim; ayrılmış kurulumlarda veritabanı, sunucu işlevleri ve dosya depolama | Kullanıcı kimlik ve giriş bilgileri; bildirim içerikleri; ayrılmış kurulumlarda Ek-A'daki bütün kategoriler | Ayrılmış kurulumlarda AB (Firestore `eur3`, `europe-west1`); kimlik doğrulama yalnız ABD veri merkezlerinde; anlık bildirim küresel altyapıda | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
-| Plus Five Five, Inc. ("Resend") (ABD) | Fatura, mutabakat ve ekstre e-postalarının Müşteri adına gönderimi | Alıcı e-posta adresi, konu, metin, ek (PDF) | AB bölgesi (İrlanda) | Evet | Yurt dışına aktarım KVKK md. 9'da öngörülen usullere (Kurulca ilan edilen standart sözleşme) uygun olarak yapılır. |
+| Cloudflare, Inc. (ABD) | Bulut uygulamasının barındırılması: sunucu işleri, işletme veritabanları, merkez veritabanı, dosya depolama, ağ güvenliği; fatura, mutabakat ve ekstre e-postalarının Müşteri adına gönderimi (Cloudflare Email Service) | Ek-A'daki bütün kategoriler (bulut uygulaması); e-postada alıcı adresi, konu, metin, ek (PDF) | Veritabanı ve dosya depolama: AB yargı bölgesi. İstekler kullanıcıya en yakın ağ noktasında işlenir. E-posta gönderimi: Sağlayıcının belgesinde gönderimin işlendiği yer ya da bölge belirtilmez; Cloudflare'ın yurt dışındaki altyapısında işlenebilir. | Evet | KVKK md.9/4-c: Kurul'un ilan ettiği standart sözleşmeye dayanılır; sözleşme sağlayıcıya imzaya sunulur, imzalandıktan sonra 5 iş günü içinde Kurum'a bildirilir. Açık rızaya başvurulmaz. |
+| Google Cloud EMEA Limited (İrlanda); alt işleyeni Google LLC (ABD) (Google Cloud / Firebase) | Kullanıcı girişi (kimlik doğrulama), anlık bildirim; ayrılmış kurulumlarda veritabanı, sunucu işlevleri ve dosya depolama | Kullanıcı kimlik ve giriş bilgileri; bildirim içerikleri; ayrılmış kurulumlarda Ek-A'daki bütün kategoriler | Ayrılmış kurulumlarda AB (Firestore `eur3`, `europe-west1`); kimlik doğrulama yalnız ABD veri merkezlerinde; anlık bildirim küresel altyapıda | Evet | KVKK md.9/4-c: Kurul'un ilan ettiği standart sözleşmeye dayanılır; sözleşme sağlayıcıya imzaya sunulur, imzalandıktan sonra 5 iş günü içinde Kurum'a bildirilir. Açık rızaya başvurulmaz. |
 | Turkcell e-Şirket (Türkiye) | e-Fatura, e-Arşiv, e-İrsaliye düzenleme, GİB'e iletim; alıcının e-Belge mükellefiyet sorgusu | e-Belge içeriği: alıcı/gönderen kimlik ve iletişim, mal-hizmet ve tutar bilgileri | Türkiye | Hayır | Yazılı veri işleme koşulları. Not: özel entegratör e-Belge saklama ve GİB'e iletim bakımından vergi mevzuatından doğan kendi yükümlülüklerini yerine getirir. |
 | İleti Merkezi (Türkiye) | SMS gönderimi | Alıcı telefon numarası, ileti metni | Türkiye | Hayır | Yazılı veri işleme koşulları |
 
 Bu listede yer almayanlar: Ödeme kuruluşu (iyzico), Lanista'nın kendi satışları için kullanılır ve Müşteri verisini işlemez. Lanista'nın internet sitesindeki analiz ve form hizmetleri Müşteri verisini işlemez.
+
+
 
 

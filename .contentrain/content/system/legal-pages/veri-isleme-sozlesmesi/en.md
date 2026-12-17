@@ -4,7 +4,7 @@ description: Sets out roles under KVKK, sub-processors, transfers abroad, securi
 group: legal
 order: 9
 show_in_footer: "false"
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 reviewed: "true"
 slug: veri-isleme-sozlesmesi
 ---
@@ -152,8 +152,8 @@ The definitions in Article 3 of KVKK are used in this DPA. In addition:
 | Data subject groups | The Customer's customers and suppliers (natural persons or representatives of legal entities), customers' vehicle owners and drivers, e-Document recipients and senders, parties to cheques and promissory notes, the Customer's employees, the Customer's users (with regard to activity records in the app). |
 | Personal data categories | **Identity:** full name, legal name, T.C. identity number (Turkish national ID number), tax number. **Contact:** phone, email, address. **Customer transaction:** contents of sales, purchases, orders, work orders, invoices and waybills, debit-credit and collection records, reconciliation. **Finance:** bank name, IBAN, bank statement lines, cheque and promissory note details. **Vehicle:** licence plate, chassis number, make and model, mileage, service history. **Employee (if the Customer processes it):** salary, advances, accruals, hire and termination details. **Transaction security:** users' activity records in the app (who changed which record and when). **Document attachments:** information in files uploaded by the Customer. |
 | Special categories of data | Not intended. The Customer does not enter such data unless necessary, under Article 4.1-e. |
-| Processing locations | Cloud app: Cloudflare's database and storage services pinned to the European Union jurisdiction. Dedicated installations: Google Cloud/Firebase European regions (Firestore `eur3`, server functions `europe-west1`). In the cloud app, user sign-in (authentication) is processed in the USA through Google Firebase Authentication. Details in Annex C. |
-| Retention period | For the term of the Terms of Use; after they end, the periods in Article 12. PDF links created for sharing are deleted automatically after 30 days. The recipient address, subject, body and attachment of emails sent to the Customer's customers are not stored in Lanista's systems; only the number of messages sent is kept. |
+| Processing locations | Cloud app: Cloudflare's database and storage services pinned to the European Union jurisdiction. Dedicated installations: Google Cloud/Firebase European regions (Firestore `eur3`, server functions `europe-west1`). In the cloud app, user sign-in (authentication) is processed in the USA through Google Firebase Authentication. Email sending (Cloudflare Email Service): The provider's documentation does not specify where or in which region sending is processed; it may be processed on Cloudflare's infrastructure abroad. Details in Annex C. |
+| Retention period | For the term of the Terms of Use; after they end, the periods in Article 12. PDF links created for sharing are deleted automatically after 30 days. The recipient address, subject, body and attachment of emails sent to the Customer's customers are not stored in Lanista's systems; only the number of messages sent is kept. At the email provider, the sending record (recipient address, subject) is kept by the provider for about 31 days; the content and attachment are not stored. |
 
 ## Annex B – Technical and organisational measures
 
@@ -184,16 +184,17 @@ These are based on the Board's "Kişisel Veri Güvenliği Rehberi (Teknik ve İd
 
 ## Annex C – Sub-processors
 
-Updated: 15 December 2026
+Updated: 16 December 2026
 
 | Sub-processor | Service | Data processed | Data location | Transfer abroad | Safeguard |
 |---|---|---|---|---|---|
-| Cloudflare, Inc. (USA) | Hosting of the cloud app: server workloads, business databases, central database, file storage, network security | All categories in Annex A (cloud app) | Database and file storage: EU jurisdiction. Requests are processed at the network location closest to the user. | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
-| Google Cloud EMEA Limited (Ireland); its sub-processor Google LLC (USA) (Google Cloud / Firebase) | User sign-in (authentication), push notifications; in dedicated installations, database, server functions and file storage | User identity and sign-in details; notification content; in dedicated installations, all categories in Annex A | In dedicated installations, EU (Firestore `eur3`, `europe-west1`); authentication only in US data centres; push notifications on global infrastructure | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
-| Plus Five Five, Inc. ("Resend") (USA) | Sending invoice, reconciliation and statement emails on the Customer's behalf | Recipient email address, subject, body, attachment (PDF) | EU region (Ireland) | Yes | Transfers abroad are carried out in accordance with the procedures set out in Article 9 of KVKK (the standard contract announced by the Board). |
+| Cloudflare, Inc. (USA) | Hosting of the cloud app: server workloads, business databases, central database, file storage, network security; sending invoice, reconciliation and statement emails on the Customer's behalf (Cloudflare Email Service) | All categories in Annex A (cloud app); for email, recipient address, subject, body, attachment (PDF) | Database and file storage: EU jurisdiction. Requests are processed at the network location closest to the user. Email sending: The provider's documentation does not specify where or in which region sending is processed; it may be processed on Cloudflare's infrastructure abroad. | Yes | KVKK Art. 9/4-c: relies on the standard contract announced by the Board; the contract is submitted to the provider for signature and, once signed, notified to the Authority within 5 business days. Explicit consent is not relied on. |
+| Google Cloud EMEA Limited (Ireland); its sub-processor Google LLC (USA) (Google Cloud / Firebase) | User sign-in (authentication), push notifications; in dedicated installations, database, server functions and file storage | User identity and sign-in details; notification content; in dedicated installations, all categories in Annex A | In dedicated installations, EU (Firestore `eur3`, `europe-west1`); authentication only in US data centres; push notifications on global infrastructure | Yes | KVKK Art. 9/4-c: relies on the standard contract announced by the Board; the contract is submitted to the provider for signature and, once signed, notified to the Authority within 5 business days. Explicit consent is not relied on. |
 | Turkcell e-Şirket (Türkiye) | Issuing e-Invoices, e-Archive invoices and e-Waybills, transmission to the Revenue Administration (GİB); checking the recipient's e-Document taxpayer status | e-Document content: recipient/sender identity and contact details, goods/services and amount details | Türkiye | No | Written data processing terms. Note: the private integrator fulfils its own obligations under tax legislation regarding e-Document retention and transmission to GİB. |
 | İleti Merkezi (Türkiye) | SMS sending | Recipient phone number, message text | Türkiye | No | Written data processing terms |
 
 Not on this list: the payment institution (iyzico) is used for Lanista's own sales and does not process Customer data. Analytics and form services on Lanista's website do not process Customer data.
+
+
 
 
