@@ -70,7 +70,6 @@
   },
   "6b68043ffa52": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K10000",
     "credits": 10000,
     "featured": false,
     "includes": [
@@ -139,7 +138,6 @@
   },
   "a1c0f7e20002": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K500",
     "credits": 500,
     "featured": false,
     "includes": [
@@ -156,7 +154,6 @@
   },
   "a1c0f7e20003": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K1000",
     "credits": 1000,
     "featured": true,
     "includes": [
@@ -173,7 +170,6 @@
   },
   "a1c0f7e20004": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K5000",
     "credits": 5000,
     "featured": false,
     "includes": [
@@ -190,7 +186,6 @@
   },
   "a1c0f7e20005": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K250",
     "credits": 250,
     "featured": false,
     "includes": [
@@ -207,7 +202,6 @@
   },
   "a1c0f7e20006": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K2500",
     "credits": 2500,
     "featured": false,
     "includes": [
@@ -224,7 +218,6 @@
   },
   "a1c0f7e20007": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K20000",
     "credits": 20000,
     "featured": false,
     "includes": [
@@ -241,7 +234,6 @@
   },
   "a1c0f7e20008": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K50000",
     "credits": 50000,
     "featured": false,
     "includes": [
@@ -258,7 +250,6 @@
   },
   "a1c0f7e20009": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K100000",
     "credits": 100000,
     "featured": false,
     "includes": [
