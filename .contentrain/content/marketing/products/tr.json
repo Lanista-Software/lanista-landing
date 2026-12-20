@@ -11,8 +11,8 @@
         "question": "Kontör nasıl düşer?"
       },
       {
-        "answer": "Evet. Kontör programdan bağımsızdır; mevcut programınızla çalışmaya devam edersiniz. Programınızın e-Fatura bağlantısını da birlikte kontrol ederiz.",
-        "question": "Kullandığım muhasebe programıyla olur mu?"
+        "answer": "Lanista panel hesabınızdan: Ayarlar › e-Fatura kontör bölümünde paketi seçip ödersiniz. Kontör yalnız panel hesabına satılır; hesabınız yoksa önce kayıt olun.",
+        "question": "Kontörü nereden alırım?"
       },
       {
         "answer": "Hesabınıza yüklendiği günden itibaren 12 ay. Kontörünüz azalınca ya da süresi dolmaya yaklaşınca haber veririz.",
@@ -25,14 +25,14 @@
           "Belge sayısına göre paketler",
           "Tek kontör havuzu: e-Fatura, e-Arşiv, e-İrsaliye ve diğer e-belgelerde ortak",
           "Kontör azalınca uyarı",
-          "Telefonla ya da çevrim içi yükleme",
+          "Panelden çevrim içi satın alma",
           "Fatura sayınıza göre paket önerisi"
         ],
         "title": "Kontör paketleri"
       }
     ],
     "group": "e-donusum",
-    "hero_text": "Her e-belge kontör kullanır. Fatura sayınıza uygun paketi seçin; kontörünüz azalınca haber verelim, yenisini tek telefonla yükleyelim.",
+    "hero_text": "Her e-belge kontör kullanır. Fatura sayınıza uygun paketi Lanista panel hesabınızdan alın; kontörünüz azalınca haber verelim.",
     "hero_title": "e-Fatura kontörünüz bitmeden yenisi hazır",
     "icon": "ri-coins-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/cceb8ee0-c4aa-490c-8b2c-e95f7e810924.svg",
@@ -45,7 +45,7 @@
     ],
     "launch_date": "2026-12-01",
     "link_to": "product",
-    "menu_text": "Hangi programı kullanırsanız kullanın e-belge kontörü",
+    "menu_text": "Lanista panelinde e-belge kontörü",
     "name": "Lanista Kontör",
     "order": 2,
     "pains": [
@@ -58,16 +58,16 @@
         "solution": "Aylık kestiğiniz ve aldığınız belge sayısına bakar, fazlasını değil ihtiyacınız kadarını öneririz."
       },
       {
-        "pain": "Programımı değiştirmek istemiyorum",
-        "solution": "Logo, Mikro, Zirve, DİA, Akınsoft ya da başka bir programla çalışmaya devam edersiniz; yalnız kontörü bizden alırsınız."
+        "pain": "Kontörü nereden alacağımı bilmiyorum",
+        "solution": "Lanista panel hesabınızda Ayarlar › e-Fatura kontör bölümünden paketi seçip ödersiniz; kontör hesabınıza yüklenir."
       }
     ],
     "sector": "e-Fatura kullanan herkes; Logo, Mikro, Zirve, DİA, Akınsoft kullananlar dahil",
-    "seo_description": "e-Fatura ve e-Arşiv kontör paketleri: 1 kontör = 1 e-belge. Logo, Mikro, Zirve, DİA, Akınsoft kullananlar dahil herkes için.",
+    "seo_description": "e-Fatura ve e-Arşiv kontör paketleri: 1 kontör = 1 e-belge. Lanista panel hesabınızdan, ihtiyacınız kadar alın.",
     "seo_title": "e-Fatura Kontör Paketleri | Lanista Kontör",
     "slug": "kontor",
     "status": "live",
-    "tagline": "e-Fatura, e-Arşiv ve diğer e-belgeler için kontör paketleri. Kullandığınız programı değiştirmeden, ihtiyacınız kadar alın."
+    "tagline": "e-Fatura, e-Arşiv ve diğer e-belgeler için kontör paketleri. Lanista panel hesabınızdan, ihtiyacınız kadar alın."
   },
   "57a440641db8": {
     "einvoice_note": "e-Fatura modülü eklenebilir",
