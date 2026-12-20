@@ -79,6 +79,19 @@ to = "/en/products/"
 status = 301
 force = true
 
+# Standalone kontör sales closed (2026-12-20): kontör is sold only in the panel. The old page points to the kontör product page (prices).
+[[redirects]]
+from = "/kontor"
+to = "/urunler/kontor/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/kontor/"
+to = "/urunler/kontor/"
+status = 301
+force = true
+
 [[redirects]]
 from = "/tr/*"
 to = "/:splat"

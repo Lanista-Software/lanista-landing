@@ -11,8 +11,8 @@
         "question": "How are credits used?"
       },
       {
-        "answer": "Yes. Credits don't depend on your software; you keep using it. We'll check its e-invoice connection with you too.",
-        "question": "Does it work with my accounting software?"
+        "answer": "From your Lanista panel account: choose a package under Settings › e-Invoice credits and pay. The section is shown to the Owner or a manager while e-Fatura is on. Credits are sold only to panel accounts; if you don't have one, sign up first.",
+        "question": "Where do I buy credits?"
       },
       {
         "answer": "12 months from the day they are loaded to your account. We let you know when your credits run low or are close to expiry.",
@@ -25,14 +25,14 @@
           "Packages by document volume",
           "One credit pool shared by e-Fatura, e-Arşiv, e-İrsaliye and other e-documents",
           "Low balance alerts",
-          "Top-up by phone or online",
+          "Buy online in the panel",
           "Package suggestion based on your invoice volume"
         ],
         "title": "Credit packages"
       }
     ],
     "group": "e-donusum",
-    "hero_text": "Every e-document uses credits. Pick a package that fits your invoice volume; we'll let you know when you're running low and top you up with one call.",
+    "hero_text": "Every e-document uses credits. Buy a package that fits your invoice volume from your Lanista panel account; we'll let you know when you're running low.",
     "hero_title": "New e-invoice credits before you run out",
     "icon": "ri-coins-line",
     "illustration": "https://studio.contentrain.io/api/cdn/v1/a73a9374-609c-459d-8a1b-b3478a3b0982/media/original/cceb8ee0-c4aa-490c-8b2c-e95f7e810924.svg",
@@ -43,29 +43,29 @@
     ],
     "launch_date": "2026-12-01",
     "link_to": "product",
-    "menu_text": "e-document credits, whatever software you use",
+    "menu_text": "e-document credits in the Lanista panel",
     "name": "Lanista Credits",
     "order": 2,
     "pains": [
       {
         "pain": "When credits run out, invoicing stops",
-        "solution": "We warn you before your balance runs low, and the next package is loaded before it's empty."
+        "solution": "You get a warning when your balance runs low, and you buy the next package in the panel."
       },
       {
         "pain": "I don't know how many credits to buy",
         "solution": "We look at how many documents you issue and receive each month and suggest what you need, not more."
       },
       {
-        "pain": "I don't want to change my accounting software",
-        "solution": "Keep working with Logo, Mikro, Zirve, DİA, Akınsoft or any other software; just buy your credits from us."
+        "pain": "I don't know where to buy credits",
+        "solution": "In your Lanista panel account, choose a package under Settings › e-Invoice credits and pay; the credits are loaded to your account."
       }
     ],
     "sector": "Every e-invoice user, including Logo, Mikro, Zirve, DİA and Akınsoft users",
-    "seo_description": "Credit (kontör) packages for e-Fatura and e-Arşiv in Turkey: 1 credit = 1 e-document. For Logo, Mikro, Zirve, DİA, Akınsoft users.",
+    "seo_description": "Credit (kontör) packages for e-Fatura and e-Arşiv in Turkey: 1 credit = 1 e-document. Buy what you need from your Lanista panel account.",
     "seo_title": "e-Invoice Credit Packages | Lanista Credits",
     "slug": "kontor",
     "status": "live",
-    "tagline": "Credit (kontör) packages for e-Fatura, e-Arşiv and other e-documents. Keep your software and buy only what you need."
+    "tagline": "Credit (kontör) packages for e-Fatura, e-Arşiv and other e-documents. Buy only what you need from your Lanista panel account."
   },
   "57a440641db8": {
     "einvoice_note": "e-Invoice module available",
@@ -789,7 +789,7 @@
         "question": "What happens when my credits run out?"
       },
       {
-        "answer": "In the panel under Settings › Credits, from the e-Fatura portal packages on this page. The packages on the Credits page are for use outside the e-Fatura portal (sector apps and your own software).",
+        "answer": "In the panel under Settings › e-Invoice credits, from the e-Fatura portal packages on this page. The section is shown to the Owner or a manager while e-Fatura is on. Credits are sold only in the panel.",
         "question": "Where do I buy more credits?"
       },
       {
