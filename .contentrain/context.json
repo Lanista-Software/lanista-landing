@@ -1,17 +1,25 @@
 {
   "lastOperation": {
     "entries": [
-      "a1c0f7e20001"
+      "6b68043ffa52",
+      "a1c0f7e20002",
+      "a1c0f7e20003",
+      "a1c0f7e20004",
+      "a1c0f7e20005",
+      "a1c0f7e20006",
+      "a1c0f7e20007",
+      "a1c0f7e20008",
+      "a1c0f7e20009"
     ],
     "locale": "tr",
     "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-12-20T18:59:49.844Z",
+    "timestamp": "2026-12-20T19:00:33.190Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 333,
-    "lastSync": "2026-12-20T18:59:49.845Z",
+    "lastSync": "2026-12-20T19:00:33.190Z",
     "locales": [
       "tr",
       "en"
