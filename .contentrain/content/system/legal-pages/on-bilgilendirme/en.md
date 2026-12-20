@@ -11,7 +11,6 @@ slug: on-bilgilendirme
 
 
 
-
 This form has been prepared under Article 5 of the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation) to inform you before your order is finalised. Please read it before making a payment.
 
 ## 1. Seller information

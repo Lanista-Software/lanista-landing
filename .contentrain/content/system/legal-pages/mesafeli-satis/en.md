@@ -11,7 +11,6 @@ slug: mesafeli-satis
 
 
 
-
 This contract has been prepared in accordance with 6502 sayılı Tüketicinin Korunması Hakkında Kanun (Consumer Protection Law No. 6502) and the Mesafeli Sözleşmeler Yönetmeliği (Distance Contracts Regulation). The contract is formed by the order the Buyer places on lanista.com.tr.
 
 ## Article 1 – Parties

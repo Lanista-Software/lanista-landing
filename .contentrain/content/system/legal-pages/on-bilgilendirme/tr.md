@@ -11,7 +11,6 @@ slug: on-bilgilendirme
 
 
 
-
 Bu form, Mesafeli Sözleşmeler Yönetmeliği'nin 5. maddesi uyarınca, siparişiniz kesinleşmeden önce sizi bilgilendirmek için hazırlanmıştır. Ödeme yapmadan önce lütfen okuyun.
 
 ## 1. Satıcı bilgileri

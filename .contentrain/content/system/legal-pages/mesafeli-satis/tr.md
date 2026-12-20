@@ -11,7 +11,6 @@ slug: mesafeli-satis
 
 
 
-
 Bu sözleşme, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği'ne uygun olarak hazırlanmıştır. Sözleşme, Alıcı'nın lanista.com.tr üzerinden verdiği sipariş ile kurulur.
 
 ## Madde 1 – Taraflar
