@@ -1,22 +1,17 @@
 {
   "lastOperation": {
     "entries": [
-      "kvkk",
-      "kvkk",
-      "gizlilik",
-      "gizlilik",
-      "veri-isleme-sozlesmesi",
-      "veri-isleme-sozlesmesi"
+      "a1c0f7e20001"
     ],
     "locale": "tr",
-    "model": "legal-pages",
+    "model": "plans",
     "source": "mcp-local",
-    "timestamp": "2026-12-16T05:07:40.377Z",
+    "timestamp": "2026-12-20T18:59:49.844Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 333,
-    "lastSync": "2026-12-16T05:07:40.377Z",
+    "lastSync": "2026-12-20T18:59:49.845Z",
     "locales": [
       "tr",
       "en"
