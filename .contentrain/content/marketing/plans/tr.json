@@ -123,7 +123,6 @@
   },
   "a1c0f7e20001": {
     "billing": "one_time",
-    "checkout_url": "https://lanista.com.tr/kontor/?paket=K100",
     "credits": 100,
     "featured": false,
     "includes": [
