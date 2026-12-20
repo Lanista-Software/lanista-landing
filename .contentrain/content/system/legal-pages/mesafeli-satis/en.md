@@ -4,10 +4,11 @@ description: "Distance sales contract for buying Lanista products online: partie
 group: legal
 order: 1
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-20
 reviewed: "true"
 slug: mesafeli-satis
 ---
+
 
 
 
@@ -45,7 +46,6 @@ Purchased in this order:
 The product is a cloud-based business application that runs in a web browser and can be added to a phone like an app (PWA). No separate software needs to be installed on a computer or phone. In the cloud app (app.lanista.com.tr), data is kept on Cloudflare infrastructure, on servers in the EU jurisdiction; in dedicated installations, data is kept on Google Firebase infrastructure, on servers in the Europe region. The scope of the plan (setup, customer list import, term of use, maintenance, updates and support) is as shown on the product page and the confirmation page at the time of the order.
 
 Lanista takes payment only for products that are on sale. No payment is taken for products shown as "Coming soon" or "Pilot"; for these products, only waiting list registration is available.
-Article 14 also applies to the sale of credit packages.
 
 ## Article 3 – Price
 
@@ -155,22 +155,4 @@ In correspondence between the parties, email and Lanista's system records (appro
 ## Article 13 – Entry into force
 
 On the confirmation page, the Buyer confirms with separate checkboxes that they have read the Pre-Contractual Information Form and this contract, and clicks "Confirm and proceed to payment". The contract is formed and enters into force upon completion of payment. A copy of the contract is sent to the Buyer's email address. This contract consists of 13 articles.
-
-## Article 14 – Sale of credit packages
-
-14.1. **Subject.** This article applies to credit packages the Buyer purchases for a Turkcell e-Şirket account on lanista.com.tr/kontor/. A credit is a prepaid unit used for e-document transactions such as e-Invoice, e-Archive, e-Waybill and e-SMM. Every document sent, and every document the Buyer receives, uses one credit. The other articles apply unless they conflict with this article. Article 5 (setup) and Article 7 (renewal) do not apply to credit sales.
-
-14.2. **Price.** The number of credits and the price including VAT are shown on the credit page and on the iyzico payment page at the time of order. A credit package is a one-time sale; it does not renew and the card is not charged again.
-
-14.3. **Performance (loading).** After the payment is confirmed, Lanista loads the credits to the Turkcell e-Şirket account linked to the Buyer's VKN/TCKN. Loading is automatic and usually completes within 15 minutes, at the latest within 1 hour. If Turkcell has an outage, loading is done when the outage ends and the Buyer is notified by e-mail.
-
-14.4. **Validity.** Credits are valid for 12 months from the date they are loaded to the account. Expired credits cannot be used and are not refunded. Credits are used in the order they were loaded and cannot be transferred to another account.
-
-14.5. **Refunds.** Once credits are loaded to the account, their price is not refunded. For cancellation requests made before loading, the full price is refunded to the card used for payment within 14 days of the request reaching Lanista.
-
-14.6. **Business purpose statement.** During the order, the Buyer states with a separate checkbox that the credits are purchased for their commercial or professional activity. In that case Article 6.6 applies.
-
-14.7. **Right of withdrawal.** Where the Buyer counts as a consumer: credits are a service performed instantly in electronic form and an intangible good delivered instantly (Distance Contracts Regulation Art. 15/1-ğ). During the order, the Buyer accepts with a separate checkbox that the right of withdrawal ends when the credits are loaded to their account. Until the credits are loaded, the Buyer may withdraw as described in Article 6.2 and receives the full price back under Article 14.5.
-
-14.8. **Invoice.** After payment, Lanista issues an e-Invoice or e-Archive invoice with the billing details the Buyer gave in the form and sends it to their e-mail address.
 

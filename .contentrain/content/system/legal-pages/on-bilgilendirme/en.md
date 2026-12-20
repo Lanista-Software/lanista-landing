@@ -4,10 +4,11 @@ description: "Information before you order: seller, product features, price and 
 group: legal
 order: 2
 show_in_footer: "true"
-last_updated: 2026-12-15
+last_updated: 2026-12-20
 reviewed: "true"
 slug: on-bilgilendirme
 ---
+
 
 
 
@@ -118,14 +119,4 @@ You can send your complaints to info@lanista.com.tr. If you are a consumer, you 
 This form and the Mesafeli Satış Sözleşmesi (Distance Sales Contract) are sent to your email address as PDFs after payment. The current versions of the documents are also published on our website.
 
 You declare that you have read and approved this form by ticking the box on the confirmation page. Your approval record (date, time and document version) is kept by Lanista.
-
-## 14. If you are buying a credit package
-
-- **What you buy:** credits used in your Turkcell e-Şirket account. A credit is a prepaid unit used for e-document transactions such as e-Invoice, e-Archive, e-Waybill and e-SMM. Every document you send and every document you receive uses one credit.
-- **Price:** The number of credits and the price including VAT are shown when you order. It is a one-time payment and does not renew.
-- **Loading:** Once your payment is confirmed, the credits are loaded automatically to the Turkcell e-Şirket account linked to your VKN/TCKN; this usually takes 15 minutes, at the latest 1 hour. If Turkcell has an outage, loading is done when it ends and you are notified by e-mail.
-- **Validity:** 12 months from the date of loading. Expired credits cannot be used and are not refunded.
-- **Refunds:** Loaded credits are not refunded. If you cancel before loading, the full price is refunded to your card within 14 days.
-- **Right of withdrawal:** Credits are a service performed instantly in electronic form (Distance Contracts Regulation Art. 15/1-ğ). During the order you accept with a separate checkbox that your right of withdrawal ends when the credits are loaded. You may withdraw until loading is done.
-- **Business purpose:** You state with a separate checkbox that you are buying the credits for your business (see section 9).
 
