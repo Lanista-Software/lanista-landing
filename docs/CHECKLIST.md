@@ -141,7 +141,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [ ] Rehberlerin yıllık kontrolü: her ocakta GİB'deki 509 güncel hâli; değişirse `checked_at` ve metin
 - [ ] Kontör paketleri sayfası + kontör hesaplayıcı: fiyatlar kesinleşince
 - [x] Kontör satın alma sayfası `/kontor/` (iş 225, 2026-12-15): panel hesabı olmadan Turkcell e-Şirket kontörü. Form landing'de; fiyat, iyzico ve fatura Lanista Merkezi'nde. Kontör kartlarının `checkout_url` değeri `/kontor/?paket=K…`
-- [x] Bağımsız kontör satışı kaldırıldı (karar 2026-12-20: kontör yalnız panelden, hesabı olmayana satılmaz). `/kontor/` sayfası ve form kodu silindi, 301 → `/urunler/kontor/`; fiyatlı kontör kartları "Panelden alın" → panel Ayarlar › e-Fatura kontör. Yasal metinlerdeki Madde 14 / §14: platform iş 294
+- [x] Bağımsız kontör satışı kaldırıldı (karar 2026-12-20: kontör yalnız panelden, hesabı olmayana satılmaz). `/kontor/` sayfası ve form kodu silindi, 301 → `/urunler/kontor/`; fiyatlı kontör kartları "Panelden alın" → panel Ayarlar › e-Fatura kontör. Mesafeli satış Madde 14 ve ön bilgilendirme §14 kaldırıldı (`last_updated` 2026-12-20)
 - [ ] Mali müşavir iş ortaklığı sayfası: program koşulları kesinleşince
 - [x] Turkcell / sağlayıcı adı: kullanıcı kararı 9 Ara 2026 ("Turkcell çözüm ortağı ibareleri eklensin, sorun yok")
 - [x] Search Console dizine ekleme isteği (2026-11-23, Claude/Chrome): /e-donusum/, /rehber/ + 4 rehber, /van-yazilim/, /dogu-anadolu-yazilim/, /ic-anadolu-yazilim/

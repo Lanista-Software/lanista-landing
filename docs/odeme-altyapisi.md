@@ -19,7 +19,7 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 - **Kontör yalnız panelden satılır (karar, 2026-12-20).** Hesabı olmayan kişiye kontör satılmaz. 15 Aralık'ta açılan bağımsız kontör sayfası (`/kontor/`, iş 225) kaldırıldı: form, Turnstile ve iyzico istemci kodu landing'de yok. `/kontor/` ve `/kontor` adresleri 301 ile `/urunler/kontor/` sayfasına gider (`netlify.toml`).
   - Merkezde satış da kapalı: `KONTOR_LANDING_ORIGINS` silindi, `/public/kontor/packages` `purchase.enabled: false` döner.
   - **Kontör kartları:** `checkout_url` yok. Fiyatlı kontör kartının düğmesi "Panelden alın" (`plan.buy_in_panel`) ve `https://app.lanista.com.tr/panel/ayarlar#kontor` adresine gider (`src/lib/app.ts › APP_KONTOR`; panelde Ayarlar › e-Fatura kontör bölümü, `EinvoiceCredits.vue` `id="kontor"`; bölüm Sahip ya da yönetici rolündeki kullanıcıya ve e-Fatura açıkken görünür; giriş yapmamış ziyaretçi girişten sonra oraya döner). "100.000 kontörün üzeri" (fiyatsız) kart "bize yazın" olarak kalır. GA: `plan_click` `destination: panel`.
-  - Mesafeli satış sözleşmesi Madde 14 ve ön bilgilendirme §14 hâlâ landing'deki kontör satışını anlatır; bu metinlerin güncellenmesi ayrı iş (platform iş listesi 294, kullanıcıyla).
+  - Mesafeli satış sözleşmesinin Madde 14'ü ve ön bilgilendirmenin §14'ü (landing kontör satışı) kaldırıldı (kullanıcı kararı 2026-12-20; `last_updated` 2026-12-20). Son maddelerdi; numara kayması yok, sözleşme yine 13 maddedir. Merkezdeki `KONTOR_DOCUMENT_VERSIONS` yalnız kapanan landing satışını denetler.
 
 ## 1. Mimari
 | Katman | Görev |
