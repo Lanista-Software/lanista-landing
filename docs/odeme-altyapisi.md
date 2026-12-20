@@ -16,26 +16,10 @@ _Son güncelleme: 19 Kasım 2026. Ödeme işine başlayan her oturum önce bu do
 - Kullanıcıya görünen hiçbir metin kodda yazılmaz. Metinler Contentrain'de durur: `ui` sözlüğü (TR + EN) ya da ilgili model.
 - `.contentrain/` dosyaları yalnız Contentrain MCP araçlarıyla değiştirilir. Kurallar `.claude/rules/contentrain-essentials.md` dosyasında.
 - **Landing'de ödeme kodu yoktur (karar, 2026-11-19).** Sözleşme onayları, ödeme, abonelik, fatura ve kurulum talebi her ürünün kendi backend'inde kurgulanır. Landing yalnız ürünü tanıtır ve "Satın al" ile ürünün satın alma sayfasına yönlendirir.
-- **Tek istisna: kontör sayfası `/kontor/` (2026-12-15, iş 225).**
-  - Panel hesabı olmayan alıcı Turkcell e-Şirket kontörünü buradan alır. Sayfa yalnız formu barındırır: paketler `GET https://api.lanista.com.tr/public/kontor/packages` ile canlı okunur, sipariş `POST …/public/kontor/checkout` ile açılır.
-  - Fiyat, indirim, Turnstile, hız sınırı, onay sürümleri ve "VKN panelde kayıtlı" (`use_panel`) denetimini Lanista Merkezi yapar. Fatura da merkezde kesilir.
-  - **Ödeme iyzico'nun kendi sayfasında:** merkez `paymentPageUrl` döndürür (yalnız `https://*.iyzipay.com`), sayfa oraya yönlendirir. Kart verisi ve iyzico betiği landing'e değmez (PCI SAQ A); landing'de iyzico HTML'i gömülmez.
-  - **Dönüş:** `/kontor/?durum=…&siparis=kd-…`. `durum` parametresine güvenilmez; sonuç `GET /public/kontor/orders/:id` ile merkezden okunur (yalnız `{status, loaded}`, hız sınırlı). Okunamazsa "sonucu e-postayla bildireceğiz" yazar.
-  - **Onaylar** (dördü de zorunlu, işaretsiz başlar):
-    - Ön Bilgilendirme Formu ve Mesafeli Satış Sözleşmesi (sürüm: `mesafeli-satis` `last_updated`);
-    - ticari/mesleki amaç beyanı;
-    - cayma hakkı istisnası (MSY md. 15/1-ğ);
-    - KVKK aydınlatma (sürüm: `kvkk` `last_updated`).
-  - **Onayların tutulduğu yer:** KVKK sürümü ve zamanı `kontor_customers.kvkk_version`/`kvkk_at`'te. Sipariş başına `kontor_customer_orders`'ta (merkez göçü 0050, lanista-platform #565): mesafeli satış ve ön bilgilendirme sürümleri (`contract_version`, `preinfo_version`), üç onayın zamanı (`contract_at`, `business_purpose_at`, `waiver_at`), KVKK onayı (`kvkk_version`, `kvkk_at`) ve alıcının anlık görüntüsü (`buyer_json`). Müşteri kaydı (`kontor_customers`) yalnız ödeme alınınca güncellenir; fatura alıcısı siparişten okunur.
-  - **Sözleşme sürümü merkezde sabittir** (`hub/src/kontorSales.ts › KONTOR_DOCUMENT_VERSIONS`): `mesafeli-satis` ya da `on-bilgilendirme` metni değişince (`last_updated`) bu değerler aynı yayında güncellenir. Uyuşmazsa merkez `documents_changed` (409) döner ve satış durur.
-  - VKN/TCKN denetim haneleri hem formda hem merkezde denetlenir (`src/lib/kontor.ts › isValidTaxIdChecksum`, merkezdeki kopyası `app/utils/validation.ts`).
-  - Merkezde Turkcell dağıtıcı anahtarı (`TURKCELL_DISTRIBUTOR_API_KEY`) yoksa satış kapalıdır: otomatik yükleme olmadan sözleşmedeki "en geç 1 saat" tutulamaz. Kontöre özgü hükümler: mesafeli satış sözleşmesi Madde 14, ön bilgilendirme §14.
-  - **CORS:** yalnız merkezin `KONTOR_LANDING_ORIGINS` listesindeki adreslere açık; önizleme adresinden form çalışmaz.
-  - **Kontör kartları:** Türkçe kartların `checkout_url` değeri `https://lanista.com.tr/kontor/?paket=K…`. İngilizce kartlarda bağlantı yok (sayfa yalnız Türkçe; "bize yazın"). "100.000 kontörün üzeri" kartı "bize yazın" olarak kalır.
-  - **GA:** kontör sayfasında yüklenmez (`data-no-analytics`; sipariş parametresi).
-  - **Ortam:**
-    - `PUBLIC_LANISTA_API` (varsayılan api.lanista.com.tr);
-    - `PUBLIC_KONTOR_TURNSTILE_SITE_KEY` (merkezin `TURNSTILE_SECRET` çiftinin site anahtarı). **Geri düşüş yok:** anahtar yoksa sayfa "satış kapalı" gösterir.
+- **Kontör yalnız panelden satılır (karar, 2026-12-20).** Hesabı olmayan kişiye kontör satılmaz. 15 Aralık'ta açılan bağımsız kontör sayfası (`/kontor/`, iş 225) kaldırıldı: form, Turnstile ve iyzico istemci kodu landing'de yok. `/kontor/` ve `/kontor` adresleri 301 ile `/urunler/kontor/` sayfasına gider (`netlify.toml`).
+  - Merkezde satış da kapalı: `KONTOR_LANDING_ORIGINS` silindi, `/public/kontor/packages` `purchase.enabled: false` döner.
+  - **Kontör kartları:** `checkout_url` yok. Fiyatlı kontör kartının düğmesi "Panelden alın" (`plan.buy_in_panel`) ve `https://app.lanista.com.tr/panel/ayarlar#kontor` adresine gider (`src/lib/app.ts › APP_KONTOR`; panelde `EinvoiceCredits.vue` `id="kontor"`, yalnız Sahip ve e-Fatura açıkken görünür; giriş yapmamış ziyaretçi girişten sonra oraya döner). "100.000 kontörün üzeri" (fiyatsız) kart "bize yazın" olarak kalır. GA: `plan_click` `destination: panel`.
+  - Mesafeli satış sözleşmesi Madde 14 ve ön bilgilendirme §14 hâlâ landing'deki kontör satışını anlatır; bu metinlerin güncellenmesi ayrı iş (platform iş listesi 294, kullanıcıyla).
 
 ## 1. Mimari
 | Katman | Görev |

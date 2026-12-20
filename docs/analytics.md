@@ -9,7 +9,7 @@
 | Olay | Ne zaman | Parametreler |
 |------|----------|--------------|
 | `generate_lead` | Form başarıyla gönderildi | `form_type` (contact / demo / quote / waitlist), `product` (e-Dönüşüm formu: `e-donusum`) |
-| `plan_click` | Paket kartındaki "Satın al" / "Satın almak için yazın" | `product`, `plan_name`, `billing`, `destination` (checkout / contact) |
+| `plan_click` | Paket kartındaki "Satın al" / "Panelden alın" / "Satın almak için yazın" | `product`, `plan_name`, `billing`, `destination` (checkout / panel / contact) |
 | `cta_click` | Ana butonlar | `cta_name`, ürün sayfasında `product` |
 | `contact_click` | Telefon, e-posta, WhatsApp linki | `method` (phone / email / whatsapp) |
 | `faq_toggled` | SSS sorusu açıldı/kapandı | `faq_title` |

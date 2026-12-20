@@ -141,6 +141,7 @@ _Sırayla ilerlenir. Her madde bittiğinde işaretlenir. Kullanıcı talepleri t
 - [ ] Rehberlerin yıllık kontrolü: her ocakta GİB'deki 509 güncel hâli; değişirse `checked_at` ve metin
 - [ ] Kontör paketleri sayfası + kontör hesaplayıcı: fiyatlar kesinleşince
 - [x] Kontör satın alma sayfası `/kontor/` (iş 225, 2026-12-15): panel hesabı olmadan Turkcell e-Şirket kontörü. Form landing'de; fiyat, iyzico ve fatura Lanista Merkezi'nde. Kontör kartlarının `checkout_url` değeri `/kontor/?paket=K…`
+- [x] Bağımsız kontör satışı kaldırıldı (karar 2026-12-20: kontör yalnız panelden, hesabı olmayana satılmaz). `/kontor/` sayfası ve form kodu silindi, 301 → `/urunler/kontor/`; fiyatlı kontör kartları "Panelden alın" → panel Ayarlar › Kontör. Yasal metinlerdeki Madde 14 / §14: platform iş 294
 - [ ] Mali müşavir iş ortaklığı sayfası: program koşulları kesinleşince
 - [x] Turkcell / sağlayıcı adı: kullanıcı kararı 9 Ara 2026 ("Turkcell çözüm ortağı ibareleri eklensin, sorun yok")
 - [x] Search Console dizine ekleme isteği (2026-11-23, Claude/Chrome): /e-donusum/, /rehber/ + 4 rehber, /van-yazilim/, /dogu-anadolu-yazilim/, /ic-anadolu-yazilim/
@@ -234,6 +235,6 @@ Kullanıcı talebi: "Aramalarda önceliğim, hizmet verdiğim ve ürettiğim her
 - [ ] Portal kartları yayına: portal listesi (`einvoice.portal_package_prices`) canlıda ✅ (8 Ara 23:35, yönetim); kalan şart platform 12.9-7'nin (PR #437, kayıt → ödeme) etiketlenip yayınlanması (9 Ara gecesi hedef)
 - [ ] Yasal metinler (abonelik koşulları, Mesafeli Satış/Ön Bilgilendirme): e-Fatura portalında otomatik yenileme ve kart çekimi yok; kullanıcı onayıyla ayrı iş
 - [x] Turkcell adı e-Fatura ürün metinlerinde (tr + en): "Lanista özel entegratör mü?" SSS'si, başvuru SSS'si ve "Kayıttan ilk faturaya" 4–5. adımlar (9 Ara 2026, kullanıcı kararı)
-- [ ] Kontör (sadece-kontör) kartlarında `checkout_url` yok: "Satın almak için yazın" forma gider. Hub `/public/kontor/checkout` hazır ama landing'de form yok (karar 2026-11-19: landing'de ödeme kodu yok; platform iş listesi 225). Kimliksiz online kontör satışı istenirse ayrı iş, kullanıcı kararı
+- [x] Kontör kartları: `checkout_url` yok; fiyatlı kartlar "Panelden alın" ile panele gider. Kimliksiz online kontör satışı yapılmaz (karar 2026-12-20)
 - [x] Contentrain meta durumu yayınla eşitlendi (2026-12-15): yayındaki collection/singleton/dictionary kayıtları `published`. Kalan: `legal-pages` (16 belge) draft, MCP 3.1.4 belgelerde `update_status` desteklemiyor; MCP 3.11 denemesinden sonra. `leads` (form modeli) dokunulmadı.
 - [x] Derlemede taslak süzgeci (2026-12-15): collection modellerinde `published` olmayan kayıt derlemeye girmez (`src/lib/publish.ts`, çekirdek ve test `publish-core*.ts`). Belgeler (legal-pages) için MCP 3.11 denemesi bekliyor.

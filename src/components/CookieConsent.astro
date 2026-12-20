@@ -56,8 +56,7 @@ function isInternal(): boolean {
 }
 function loadAnalytics() {
   const id = box?.dataset.gaId
-  // Pages that carry order or payment parameters opt out (e.g. /kontor/?siparis=…)
-  if (!id || (window as any).__gaLoaded || document.querySelector('[data-no-analytics]'))
+  if (!id || (window as any).__gaLoaded)
     return;
   (window as any).__gaLoaded = true
   const w = window as any

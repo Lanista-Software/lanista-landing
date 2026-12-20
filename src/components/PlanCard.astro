@@ -2,6 +2,7 @@
 import type { Plans } from '#contentrain'
 import type { Locale } from '~/lib/i18n'
 import Icon from '~/components/Icon.astro'
+import { APP_KONTOR } from '~/lib/app'
 import { t } from '~/lib/i18n'
 import { tl, tlUnit } from '~/lib/money'
 
@@ -9,7 +10,10 @@ interface Props { plan: Plans, ctaHref: string, product?: string, locale?: Local
 const { plan, ctaHref, product, locale = 'tr' } = Astro.props
 const priced = typeof plan.price_try === 'number'
 // Contracts and payment live in the product's own backend; the landing only links there.
-const buyHref = plan.checkout_url || ctaHref
+// Kontör packages are sold only to panel accounts (decision 2026-12-20): priced credit cards link to the panel.
+const inPanel = !plan.checkout_url && !!plan.credits && priced
+const buyHref = plan.checkout_url || (inPanel ? APP_KONTOR : ctaHref)
+const destination = plan.checkout_url ? 'checkout' : inPanel ? 'panel' : 'contact'
 const s = t(locale)
 const billing = s(`plan.billing.${plan.billing}`)
 // Kontör packages: price per credit and validity, as small tags under the price.
@@ -56,8 +60,8 @@ const validity = plan.credits && plan.validity_months ? s('plan.validity', { mon
     data-track-product={product}
     data-track-plan_name={plan.name}
     data-track-billing={plan.billing}
-    data-track-destination={plan.checkout_url ? 'checkout' : 'contact'}
+    data-track-destination={destination}
   >
-    {plan.checkout_url ? s('plan.buy') : s('plan.buy_contact')}
+    {plan.checkout_url ? s('plan.buy') : inPanel ? s('plan.buy_in_panel') : s('plan.buy_contact')}
   </a>
 </article>
