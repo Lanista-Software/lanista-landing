@@ -11,7 +11,7 @@
         "question": "Kontör nasıl düşer?"
       },
       {
-        "answer": "Lanista panel hesabınızdan: Ayarlar › e-Fatura kontör bölümünde paketi seçip ödersiniz. Kontör yalnız panel hesabına satılır; hesabınız yoksa önce kayıt olun.",
+        "answer": "Lanista panel hesabınızdan: Ayarlar › e-Fatura kontör bölümünde paketi seçip ödersiniz. Bölüm, Sahip ya da yönetici rolündeki kullanıcıya ve e-Fatura açıkken görünür. Kontör yalnız panel hesabına satılır; hesabınız yoksa önce kayıt olun.",
         "question": "Kontörü nereden alırım?"
       },
       {
@@ -51,7 +51,7 @@
     "pains": [
       {
         "pain": "Kontör bitince fatura kesilemiyor",
-        "solution": "Kontörünüz azaldığında önceden haber veririz; paket bitmeden yenisi yüklenir."
+        "solution": "Kontörünüz azalınca uyarı alırsınız; yeni paketi panelden alırsınız."
       },
       {
         "pain": "Ne kadar kontör alacağımı bilmiyorum",
@@ -802,7 +802,7 @@
         "question": "Kontörüm biterse ne olur?"
       },
       {
-        "answer": "Panelde Ayarlar › Kontör bölümünden, bu sayfadaki e-Fatura portalı paketlerinden alırsınız. Kontör sayfasındaki paketler, e-Fatura portalı dışındaki kullanımlar (sektör uygulamaları ve kendi programınız) içindir.",
+        "answer": "Panelde Ayarlar › e-Fatura kontör bölümünden, bu sayfadaki e-Fatura portalı paketlerinden alırsınız. Bölüm, Sahip ya da yönetici rolündeki kullanıcıya ve e-Fatura açıkken görünür. Kontör yalnız panelden satılır.",
         "question": "Ek kontörü nereden alırım?"
       },
       {

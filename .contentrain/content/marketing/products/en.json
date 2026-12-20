@@ -11,7 +11,7 @@
         "question": "How are credits used?"
       },
       {
-        "answer": "From your Lanista panel account: choose a package under Settings › e-Invoice credits and pay. Credits are sold only to panel accounts; if you don't have one, sign up first.",
+        "answer": "From your Lanista panel account: choose a package under Settings › e-Invoice credits and pay. The section is shown to the Owner or a manager while e-Fatura is on. Credits are sold only to panel accounts; if you don't have one, sign up first.",
         "question": "Where do I buy credits?"
       },
       {
@@ -49,7 +49,7 @@
     "pains": [
       {
         "pain": "When credits run out, invoicing stops",
-        "solution": "We warn you before your balance runs low, and the next package is loaded before it's empty."
+        "solution": "You get a warning when your balance runs low, and you buy the next package in the panel."
       },
       {
         "pain": "I don't know how many credits to buy",
@@ -789,7 +789,7 @@
         "question": "What happens when my credits run out?"
       },
       {
-        "answer": "In the panel under Settings › Credits, from the e-Fatura portal packages on this page. The packages on the Credits page are for use outside the e-Fatura portal (sector apps and your own software).",
+        "answer": "In the panel under Settings › e-Invoice credits, from the e-Fatura portal packages on this page. The section is shown to the Owner or a manager while e-Fatura is on. Credits are sold only in the panel.",
         "question": "Where do I buy more credits?"
       },
       {
