@@ -2,17 +2,19 @@
   "lastOperation": {
     "entries": [
       "0ef633950872",
-      "0ef633950872"
+      "d64d9430d051",
+      "0ef633950872",
+      "d64d9430d051"
     ],
     "locale": "tr",
     "model": "products",
     "source": "mcp-local",
-    "timestamp": "2026-12-20T19:01:00.052Z",
+    "timestamp": "2026-12-20T19:18:34.421Z",
     "tool": "contentrain_content_save"
   },
   "stats": {
     "entries": 333,
-    "lastSync": "2026-12-20T19:01:00.052Z",
+    "lastSync": "2026-12-20T19:18:34.421Z",
     "locales": [
       "tr",
       "en"
