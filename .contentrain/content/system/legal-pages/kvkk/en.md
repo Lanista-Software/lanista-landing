@@ -4,11 +4,10 @@ description: Why and on what legal basis we process personal data under KVKK (La
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-16
+last_updated: 2026-12-23
 reviewed: "true"
 slug: kvkk
 ---
-
 
 This notice has been prepared in accordance with Article 10 of 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK, Personal Data Protection Law No. 6698) and the Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ (Communiqué on the Procedures and Principles for Fulfilling the Obligation to Inform). It explains for what purposes, on what legal grounds and with whom we process your personal data.
 
@@ -108,6 +107,7 @@ We collect your data through the following channels, by automated or partly auto
 - Waiting list: Until the product goes on sale or you leave the list.
 - Sales, invoice and contract records: For the retention periods set out in tax and commercial legislation (up to 10 years).
 - App data: For the term of the contract. When the contract ends, it is exported at the business's request and deleted within the periods in Article 12 of the [Terms of Use](/en/legal/kullanim-kosullari/).
+- Administration records (actions our team takes on your account): Licence, credit, price and settings changes for 10 years; view-only and notification records and IP addresses for 2 years.
 - Analytics data: Up to 14 months in Google Analytics.
 
 When the period expires, the data is deleted, destroyed or anonymised.
@@ -139,11 +139,4 @@ You can submit your application, in accordance with the Veri Sorumlusuna Başvur
 In your application, clearly state your full name, T.C. identity number (or, if you are a foreign national, your nationality and passport number), your address for notifications, your email address and phone number if any, and your request.
 
 We will conclude your application free of charge within **30 days** at the latest. If the process involves an additional cost, the fee schedule set by the Board may apply. If your application is rejected or you find our response insufficient, you can file a complaint with the Kişisel Verileri Koruma Kurulu (Personal Data Protection Board).
-
-
-
-
-
-
-
 
