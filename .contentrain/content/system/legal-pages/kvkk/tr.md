@@ -4,11 +4,10 @@ description: 6698 sayılı KVKK kapsamında kişisel verilerin hangi amaçla, ha
 group: legal
 order: 4
 show_in_footer: "true"
-last_updated: 2026-12-16
+last_updated: 2026-12-23
 reviewed: "true"
 slug: kvkk
 ---
-
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") md.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca hazırlanmıştır. Kişisel verilerinizi hangi amaçla, hangi hukuki sebeple ve kimlerle paylaşarak işlediğimizi anlatır.
 
@@ -108,6 +107,7 @@ Verilerinizi şu yollarla, otomatik veya kısmen otomatik yöntemlerle toplarız
 - Bekleme listesi: Ürün satışa açılana veya listeden çıkana kadar.
 - Satış, fatura ve sözleşme kayıtları: Vergi ve ticaret mevzuatındaki saklama süreleri boyunca (10 yıla kadar).
 - Uygulama verileri: Sözleşme süresince. Sözleşme bitince, işletmenin talebiyle dışa aktarılır ve [Kullanım Koşulları](/yasal/kullanim-kosullari/) Madde 12'deki sürelerle silinir.
+- Yönetim kayıtları (hesabınızda ekibimizin yaptığı işlemler): Lisans, kontör, fiyat ve ayar değişiklikleri 10 yıl; yalnız görüntüleme ve bildirim kayıtları ile IP adresleri 2 yıl.
 - Analitik veriler: Google Analytics'te en fazla 14 ay.
 
 Süre dolunca veriler silinir, yok edilir veya anonim hale getirilir.
@@ -139,11 +139,4 @@ Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uy
 Başvurunuzda adınızı-soyadınızı, T.C. kimlik numaranızı (yabancıysanız uyruğunuzu ve pasaport numaranızı), tebligata esas adresinizi, varsa e-posta ve telefonunuzu ve talebinizi açıkça yazın.
 
 Başvurunuzu en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Başvurunuz reddedilirse veya yanıtı yetersiz bulursanız, Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
-
-
-
-
-
-
-
 
